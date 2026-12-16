@@ -1985,4 +1985,134 @@
                         </div>
                         <div class="p-6 text-center space-y-4 bg-white">
                             <div class="text-base font-extrabold text-[#007a78]">Formation Bac+3 Conseiller Clientèle des Particuliers en Banque Assurance (CFA DIFCAM)</div>
-                            <div class="inline-block bg-[#007a78] text-white font-extrabold text-xs px-3.5 py-1.5 rounded">au Crédit Agricole Alsace Vosges
+                                                        <div class="inline-block bg-[#007a78] text-white font-extrabold text-xs px-3.5 py-1.5 rounded">au Crédit Agricole Alsace Vosges à Colmar</div>
+                            <div class="text-sm font-extrabold text-slate-900">pour candidater : <a href="mailto:est@difcam.com" class="text-[#007a78] underline">est@difcam.com</a></div>
+                        </div>
+                    </div>
+                `;
+            }
+
+            return '';
+        }
+
+        // Génération et téléchargement PDF côté client
+        function downloadFormationPdf(id) {
+            const f = formationsData.find(item => item.id === id);
+            if (!f) return;
+
+            trackSiteEvent('Conversion', 'TelechargementPlaquettePDF', f.pdfFileName);
+
+            if (!window.jspdf || !window.jspdf.jsPDF) {
+                openInfoToast('Bibliothèque PDF en cours de chargement, veuillez réessayer dans un instant.');
+                return;
+            }
+
+            const { jsPDF } = window.jspdf;
+            const doc = new jsPDF({ orientation: 'portrait', unit: 'mm', format: 'a4' });
+            const pageW = 210;
+            const margin = 16;
+            const contentW = pageW - margin * 2;
+
+            doc.setFillColor(0, 0, 145);
+            doc.rect(0, 0, pageW, 38, 'F');
+            doc.setTextColor(255, 255, 255);
+            doc.setFont('helvetica', 'bold');
+            doc.setFontSize(13);
+            doc.text('CITÉ SCOLAIRE RAYMOND POINCARÉ — BAR-LE-DUC', margin, 17);
+            doc.setFontSize(9.5);
+            doc.text(`${f.categoryLabel.toUpperCase()}  |  ${f.rncp}`, margin, 26);
+
+            doc.setTextColor(0, 0, 145);
+            doc.setFontSize(15);
+            doc.text(doc.splitTextToSize(f.title, contentW), margin, 52);
+
+            doc.setFont('helvetica', 'normal');
+            doc.setFontSize(10);
+            doc.setTextColor(40, 40, 40);
+            const bodyText = `${f.subtitle}\n\nDurée : ${f.duree}\nStatut : ${f.statut}\n\nContenus & compétences :\n${f.competences}\n\nStages / Alternance :\n${f.stages}\n\nPoursuites d'études & Débouchés :\n${f.debouches}\n\nAdmission :\n${f.admission}\n\nContact : Secrétariat BTS (03 29 45 32 00) / Cité scolaire (03 29 79 15 44) — UAI 0550002D`;
+            doc.text(doc.splitTextToSize(bodyText, contentW), margin, 68);
+
+            doc.save(f.pdfFileName);
+            openInfoToast(`Plaquette PDF « ${f.pdfFileName} » téléchargée.`);
+        }
+
+        function closeFormationModal() {
+            document.getElementById('formation-modal').classList.add('hidden');
+        }
+
+        function openContactModal(subject = 'Contact établissement') {
+            document.getElementById('contact-subject-input').value = subject;
+            document.getElementById('contact-modal').classList.remove('hidden');
+            safeCreateIcons();
+        }
+
+        function closeContactModal() {
+            document.getElementById('contact-modal').classList.add('hidden');
+        }
+
+        function submitContactForm(event) {
+            event.preventDefault();
+            const subject = document.getElementById('contact-subject-input').value;
+            trackSiteEvent('Conversion', 'EnvoiFormulaireContact', subject);
+            closeContactModal();
+            openInfoToast('Votre demande a bien été transmise au secrétariat / bureau DDFPT.');
+        }
+
+        function submitOfferForm(event) {
+            event.preventDefault();
+            trackSiteEvent('ConversionEntreprise', 'DepotOffreStageAlternance', 'DDFPT');
+            event.target.reset();
+            openInfoToast('Votre offre de stage / alternance a été transmise au bureau DDFPT de la Cité scolaire.');
+        }
+
+        function openMbnModal() {
+            document.getElementById('mbn-modal').classList.remove('hidden');
+            safeCreateIcons();
+        }
+
+        function closeMbnModal() {
+            document.getElementById('mbn-modal').classList.add('hidden');
+        }
+
+        function toggleMobileMenu() {
+            document.getElementById('mobile-menu').classList.toggle('hidden');
+        }
+
+        let toastTimer;
+        function openInfoToast(message) {
+            const banner = document.getElementById('toast-banner');
+            document.getElementById('toast-message').textContent = message;
+            banner.classList.remove('hidden');
+            clearTimeout(toastTimer);
+            toastTimer = setTimeout(() => banner.classList.add('hidden'), 4500);
+        }
+
+        function safeCreateIcons() {
+            if (window.lucide && typeof window.lucide.createIcons === 'function') {
+                try { window.lucide.createIcons(); } catch (e) {}
+            }
+        }
+
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') {
+                closeFormationModal();
+                closeOriginalDocModal();
+                closeContactModal();
+                closeMbnModal();
+            }
+        });
+
+        function initPoincareSite() {
+            renderFormations();
+            renderResultsSection();
+            safeCreateIcons();
+        }
+
+        if (document.readyState === 'loading') {
+            document.addEventListener('DOMContentLoaded', initPoincareSite);
+        } else {
+            initPoincareSite();
+        }
+    </script>
+</body>
+</html>
