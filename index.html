@@ -53,7 +53,7 @@
                     Académie de Nancy-Metz
                 </span>
                 <span class="hidden md:inline text-white/40">|</span>
-                <span class="hidden md:inline text-white/85">Lycée Général, Technologique & Enseignement Supérieur • Bar-le-Duc (55)</span>
+                <span class="hidden md:inline text-white/85">Collège, Lycée Général, Technologique & Enseignement Supérieur • Bar-le-Duc (55)</span>
             </div>
 
             <!-- Accès Numériques Rapides -->
@@ -74,6 +74,32 @@
         </div>
     </div>
 
+    <!-- ==================== BANDEAU ÉVÉNEMENT : JOURNÉE PORTES OUVERTES 2027 ==================== -->
+    <div class="bg-gradient-to-r from-acad-marianne via-[#b8000c] to-acad-navy text-white px-4 py-2.5 shadow-sm border-b border-white/15">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-2.5 text-center md:text-left">
+            <div class="flex flex-wrap items-center justify-center md:justify-start gap-2 sm:gap-3">
+                <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-white text-acad-marianne text-[11px] font-extrabold uppercase tracking-wider shadow-sm">
+                    <i data-lucide="calendar-check" class="w-3.5 h-3.5"></i>
+                    <span>Portes Ouvertes</span>
+                </span>
+                <p class="text-xs sm:text-sm font-bold tracking-tight">
+                    Journée Portes Ouvertes — <span class="underline decoration-white/70 underline-offset-2">Samedi 13 février 2027 de 9h00 à 12h30</span>
+                    <span class="hidden lg:inline font-normal text-white/90"> • Collège, Lycée Général & Technologique, BTS, Bachelor & Internat</span>
+                </p>
+            </div>
+            <div class="flex items-center gap-2 flex-shrink-0">
+                <button onclick="downloadJpoIcs()" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/15 hover:bg-white hover:text-acad-navy text-white text-xs font-bold border border-white/30 transition-colors">
+                    <i data-lucide="calendar-plus" class="w-3.5 h-3.5"></i>
+                    <span>Ajouter à mon agenda (.ics)</span>
+                </button>
+                <a href="#actualites" class="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-white text-acad-navy hover:bg-acad-sky text-xs font-extrabold transition-colors">
+                    <span>Programme</span>
+                    <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+                </a>
+            </div>
+        </div>
+    </div>
+
     <!-- ==================== EN-TÊTE PRINCIPAL AVEC LOGO OFFICIEL (Logo LRP.PNG) ==================== -->
     <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200 shadow-sm">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -83,8 +109,9 @@
                 <a href="#" class="flex items-center gap-4 group focus:outline-none py-1.5">
                     <div class="relative flex-shrink-0 w-16 h-16 sm:w-[74px] sm:h-[74px] rounded-2xl bg-white p-1.5 shadow-inst border border-slate-200 group-hover:scale-105 group-hover:border-acad-azure transition-all duration-300 flex items-center justify-center overflow-hidden">
                         <img src="Logo%20LRP.PNG"
+                             data-fallbacks="Logo LRP.PNG|logo-lrp.png|logo%20lrp.png|Logo%20LRP.png"
                              alt="Logo officiel de la Cité Scolaire Raymond Poincaré - Bar-le-Duc"
-                             onerror="this.onerror=null;this.src='https://placehold.co/150x150/003366/FFFFFF?text=LRP';"
+                             onerror="handleLogoFallback(this)"
                              class="w-full h-full object-contain">
                     </div>
 
@@ -95,18 +122,18 @@
                         <span class="text-xs sm:text-sm font-semibold text-acad-azure mt-1 flex items-center gap-2">
                             <span>Bar-le-Duc • Meuse</span>
                             <span class="hidden sm:inline-block w-1.5 h-1.5 rounded-full bg-slate-300"></span>
-                            <span class="hidden sm:inline text-slate-600 font-medium">Lycée Général, Technologique & BTS</span>
+                            <span class="hidden sm:inline text-slate-600 font-medium">Collège, Lycée & Post-Bac</span>
                         </span>
                     </div>
                 </a>
 
                 <!-- Navigation Desktop -->
                 <nav class="hidden xl:flex items-center space-x-1">
-                    <a href="#etablissement" class="px-3.5 py-2 rounded-xl text-sm font-semibold text-acad-navy hover:bg-acad-sky transition-colors">L'Établissement</a>
-                    <a href="#formations" class="px-3.5 py-2 rounded-xl text-sm font-bold text-acad-azure bg-acad-sky hover:bg-blue-100 transition-colors">Formations & Plaquettes</a>
-                    <a href="#vie-lyceenne" class="px-3.5 py-2 rounded-xl text-sm font-semibold text-acad-navy hover:bg-acad-sky transition-colors">Vie Lycéenne & Internat</a>
-                    <a href="#entreprises" class="px-3.5 py-2 rounded-xl text-sm font-semibold text-acad-navy hover:bg-acad-sky transition-colors">Orientation & Entreprises</a>
-                    <a href="#actualites" class="px-3.5 py-2 rounded-xl text-sm font-semibold text-acad-navy hover:bg-acad-sky transition-colors">Actualités</a>
+                    <a href="#etablissement" class="px-3 py-2 rounded-xl text-sm font-semibold text-acad-navy hover:bg-acad-sky transition-colors">L'Établissement</a>
+                    <a href="#formations" class="px-3 py-2 rounded-xl text-sm font-bold text-acad-azure bg-acad-sky hover:bg-blue-100 transition-colors">Formations & Plaquettes</a>
+                    <a href="#decouvrir-barleduc" class="px-3 py-2 rounded-xl text-sm font-semibold text-acad-navy hover:bg-acad-sky transition-colors">Bar-le-Duc</a>
+                    <a href="#vie-lyceenne" class="px-3 py-2 rounded-xl text-sm font-semibold text-acad-navy hover:bg-acad-sky transition-colors">Vie Lycéenne</a>
+                    <a href="#actualites" class="px-3 py-2 rounded-xl text-sm font-bold text-acad-marianne hover:bg-red-50 transition-colors">JPO • 13 Fév. 2027</a>
                 </nav>
 
                 <!-- Bouton Contact & Menu Mobile -->
@@ -126,9 +153,10 @@
         <div id="mobile-menu" class="hidden xl:hidden bg-white border-t border-slate-200 px-4 pt-3 pb-6 space-y-2 shadow-xl">
             <a href="#etablissement" class="mobile-link block px-4 py-3 rounded-xl font-semibold text-acad-navy hover:bg-acad-sky">L'Établissement</a>
             <a href="#formations" class="mobile-link block px-4 py-3 rounded-xl font-bold text-acad-azure bg-acad-sky">Formations & Plaquettes PDF</a>
+            <a href="#decouvrir-barleduc" class="mobile-link block px-4 py-3 rounded-xl font-semibold text-acad-navy hover:bg-acad-sky">Découvrir Bar-le-Duc (Vidéo)</a>
             <a href="#vie-lyceenne" class="mobile-link block px-4 py-3 rounded-xl font-semibold text-acad-navy hover:bg-acad-sky">Vie Lycéenne & Internat</a>
             <a href="#entreprises" class="mobile-link block px-4 py-3 rounded-xl font-semibold text-acad-navy hover:bg-acad-sky">Orientation & Entreprises</a>
-            <a href="#actualites" class="mobile-link block px-4 py-3 rounded-xl font-semibold text-acad-navy hover:bg-acad-sky">Actualités</a>
+            <a href="#actualites" class="mobile-link block px-4 py-3 rounded-xl font-bold text-acad-marianne bg-red-50">Journée Portes Ouvertes (13 Fév. 2027)</a>
             <div class="pt-2">
                 <a href="#contact-acces" class="mobile-link flex items-center justify-center gap-2 w-full py-3 rounded-xl bg-acad-navy text-white font-semibold">
                     <i data-lucide="map-pin" class="w-4 h-4"></i>
@@ -156,15 +184,35 @@
                     </div>
 
                     <h1 class="font-display font-extrabold text-3xl sm:text-5xl lg:text-[3.2rem] text-acad-navy leading-[1.14] tracking-tight">
-                        Construire sa réussite de la Seconde au Post-Bac à la <span class="text-acad-azure">Cité Scolaire Poincaré</span>
+                        Construire sa réussite du Collège au Post-Bac à la <span class="text-acad-azure">Cité Scolaire Poincaré</span>
                     </h1>
 
                     <p class="text-base sm:text-lg text-slate-600 leading-relaxed max-w-2xl">
-                        Au cœur de Bar-le-Duc, la Cité scolaire Raymond Poincaré offre un cadre d'études exigeant et bienveillant : voie générale, filières technologiques (STMG, STI2D, STL), enseignement artistique, sections européennes et pôle supérieur (BTS & Bachelor).
+                        Au cœur de Bar-le-Duc, la Cité scolaire Raymond Poincaré offre un cadre d'études exigeant et bienveillant : collège, voie générale, filières technologiques (STMG, STI2D, STL), enseignement artistique, sections européennes et pôle supérieur (BTS & Bachelor).
                     </p>
 
+                    <!-- Encart dédié Journée Portes Ouvertes -->
+                    <div class="p-4 sm:p-5 rounded-2xl bg-white border-l-4 border-acad-marianne shadow-inst flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                        <div class="space-y-1">
+                            <div class="inline-flex items-center gap-1.5 text-xs font-extrabold uppercase tracking-wider text-acad-marianne">
+                                <i data-lucide="calendar-days" class="w-4 h-4"></i>
+                                <span>Prochain rendez-vous</span>
+                            </div>
+                            <div class="font-display font-extrabold text-base sm:text-lg text-acad-navy">
+                                Journée Portes Ouvertes : Samedi 13 février 2027
+                            </div>
+                            <p class="text-xs sm:text-sm text-slate-600">
+                                Accueil de <strong>9h00 à 12h30</strong> • Visite des filières, ateliers, laboratoires, internat et rencontre avec les équipes.
+                            </p>
+                        </div>
+                        <button onclick="downloadJpoIcs()" class="flex-shrink-0 inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-acad-marianne hover:bg-red-700 text-white text-xs font-bold shadow-sm transition-colors">
+                            <i data-lucide="calendar-plus" class="w-4 h-4"></i>
+                            <span>Noter la date</span>
+                        </button>
+                    </div>
+
                     <!-- Boutons d'action -->
-                    <div class="flex flex-wrap items-center gap-3 sm:gap-4 pt-2">
+                    <div class="flex flex-wrap items-center gap-3 sm:gap-4 pt-1">
                         <a href="#formations" class="inline-flex items-center gap-2.5 px-6 py-3.5 rounded-2xl bg-acad-navy hover:bg-acad-azure text-white font-bold text-sm sm:text-base shadow-inst transition-all">
                             <i data-lucide="book-open" class="w-5 h-5"></i>
                             <span>Découvrir nos formations & plaquettes</span>
@@ -202,11 +250,12 @@
                             </span>
                         </div>
 
-                        <!-- Encadré mettant en valeur Logo LRP.PNG -->
+                        <!-- Encadré mettant en valeur Logo LRP.PNG avec secours vectoriel fidèle -->
                         <div class="relative mx-auto w-60 h-60 sm:w-64 sm:h-64 rounded-2xl bg-white border border-slate-200 shadow-inner p-4 flex items-center justify-center my-2">
                             <img src="Logo%20LRP.PNG"
+                                 data-fallbacks="Logo LRP.PNG|logo-lrp.png|logo%20lrp.png|Logo%20LRP.png"
                                  alt="Emblème de la Cité Scolaire Raymond Poincaré - Bar-le-Duc"
-                                 onerror="this.onerror=null;this.src='https://placehold.co/320x320/003366/FFFFFF?text=Cit%C3%A9+Scolaire+Raymond+Poincar%C3%A9';"
+                                 onerror="handleLogoFallback(this)"
                                  class="w-full h-full object-contain">
                         </div>
 
@@ -215,15 +264,13 @@
                             <p class="text-xs text-slate-500 font-medium">55000 Bar-le-Duc • Région Grand Est</p>
                         </div>
 
-                        <div class="mt-5 pt-4 border-t border-slate-100 grid grid-cols-2 gap-2.5 text-xs">
-                            <div class="p-2.5 rounded-xl bg-slate-50 border border-slate-200/70 text-center">
-                                <span class="block font-bold text-acad-navy">Lycée Général</span>
-                                <span class="text-slate-500">& Technologique</span>
-                            </div>
-                            <div class="p-2.5 rounded-xl bg-slate-50 border border-slate-200/70 text-center">
-                                <span class="block font-bold text-acad-azure">Pôle Supérieur</span>
-                                <span class="text-slate-500">BTS & Bachelor</span>
-                            </div>
+                        <div class="mt-5 pt-4 border-t border-slate-100 grid grid-cols-2 gap-2.5 text-center">
+                            <a href="#formations" class="p-2.5 rounded-xl bg-acad-sky hover:bg-blue-100 text-acad-navy text-xs font-bold transition-colors">
+                                6 Plaquettes PDF
+                            </a>
+                            <a href="#decouvrir-barleduc" class="p-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-acad-navy text-xs font-bold transition-colors">
+                                Vidéo Bar-le-Duc
+                            </a>
                         </div>
                     </div>
                 </div>
@@ -232,40 +279,106 @@
         </div>
     </section>
 
-    <!-- ==================== FORMATIONS & PLAQUETTES TÉLÉCHARGEABLES ==================== -->
+    <!-- ==================== FORMATIONS & PLAQUETTES PDF ==================== -->
     <section id="formations" class="py-16 lg:py-24 bg-acad-slate">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center max-w-3xl mx-auto mb-12">
-                <span class="inline-block px-3.5 py-1.5 rounded-full bg-acad-sky text-acad-azure text-xs font-extrabold uppercase tracking-wider mb-3">
-                    Carte des Formations
-                </span>
-                <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-acad-navy">
-                    Nos parcours d'études & plaquettes officielles
-                </h2>
-                <p class="text-slate-600 mt-3 text-base sm:text-lg">
-                    Consultez nos filières du lycée et téléchargez directement les plaquettes de présentation des formations technologiques, BTS et Bachelor.
-                </p>
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+                <div>
+                    <span class="text-xs font-extrabold uppercase tracking-wider text-acad-azure">Parcours scolaires & étudiants</span>
+                    <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-acad-navy mt-1">
+                        Nos Formations & Plaquettes à Télécharger
+                    </h2>
+                    <p class="text-sm sm:text-base text-slate-600 mt-2 max-w-2xl">
+                        Consultez l'offre de formation complète de la Cité scolaire et téléchargez directement les plaquettes officielles des filières STMG, BTS et Bachelor.
+                    </p>
+                </div>
+
+                <!-- Filtres par cycle -->
+                <div class="flex flex-wrap gap-2">
+                    <button data-cat="all" class="formation-tab-btn px-4 py-2 rounded-xl bg-acad-navy text-white text-xs sm:text-sm font-bold border border-acad-navy transition-colors">
+                        Toutes les filières
+                    </button>
+                    <button data-cat="general" class="formation-tab-btn px-4 py-2 rounded-xl bg-white text-acad-navy text-xs sm:text-sm font-bold border border-slate-200 hover:border-acad-navy transition-colors">
+                        Seconde & Bac Général
+                    </button>
+                    <button data-cat="techno" class="formation-tab-btn px-4 py-2 rounded-xl bg-white text-acad-navy text-xs sm:text-sm font-bold border border-slate-200 hover:border-acad-navy transition-colors">
+                        Voie Technologique
+                    </button>
+                    <button data-cat="postbac" class="formation-tab-btn px-4 py-2 rounded-xl bg-white text-acad-navy text-xs sm:text-sm font-bold border border-slate-200 hover:border-acad-navy transition-colors">
+                        Post-Bac (BTS & Bachelor)
+                    </button>
+                </div>
             </div>
 
-            <!-- Onglets de filtrage -->
-            <div class="flex flex-wrap justify-center gap-2.5 mb-10" id="formation-tabs">
-                <button data-cat="all" class="formation-tab-btn px-5 py-2.5 rounded-2xl text-sm font-bold bg-acad-navy text-white shadow-sm transition-all">
-                    Tous les parcours
-                </button>
-                <button data-cat="general" class="formation-tab-btn px-5 py-2.5 rounded-2xl text-sm font-bold bg-white text-acad-navy border border-slate-200 hover:border-acad-azure transition-all">
-                    Voie Générale & Options
-                </button>
-                <button data-cat="techno" class="formation-tab-btn px-5 py-2.5 rounded-2xl text-sm font-bold bg-white text-acad-navy border border-slate-200 hover:border-acad-azure transition-all">
-                    Séries Technologiques (STMG, STI2D, STL)
-                </button>
-                <button data-cat="postbac" class="formation-tab-btn px-5 py-2.5 rounded-2xl text-sm font-bold bg-white text-acad-navy border border-slate-200 hover:border-acad-azure transition-all">
-                    Enseignement Supérieur (BTS & Bachelor)
-                </button>
+            <!-- Grille dynamique des formations -->
+            <div id="formations-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
+                <!-- Contenu généré par JavaScript -->
             </div>
+        </div>
+    </section>
 
-            <!-- Grille des formations -->
-            <div id="formations-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-                <!-- Généré dynamiquement via JS -->
+    <!-- ==================== DÉCOUVRIR BAR-LE-DUC & NOTRE ENVIRONNEMENT (VIDÉO LORÀNT DEUTSCH) ==================== -->
+    <section id="decouvrir-barleduc" class="py-16 lg:py-20 bg-white border-t border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center bg-gradient-to-br from-acad-sky/70 via-white to-slate-50 rounded-3xl p-6 sm:p-10 border border-slate-200 shadow-inst">
+                
+                <!-- Colonne Présentation Territoire & Cadre de Vie (5 colonnes) -->
+                <div class="lg:col-span-5 space-y-5">
+                    <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-acad-navy text-white text-xs font-extrabold uppercase tracking-wider">
+                        <i data-lucide="compass" class="w-3.5 h-3.5 text-sky-300"></i>
+                        <span>Cadre de vie & Patrimoine</span>
+                    </span>
+
+                    <h2 class="font-display font-extrabold text-2xl sm:text-3xl text-acad-navy leading-tight">
+                        Découvrir Bar-le-Duc & notre environnement
+                    </h2>
+
+                    <p class="text-sm sm:text-base text-slate-600 leading-relaxed">
+                        Capitale historique du duché de Bar, <strong>Bar-le-Duc</strong> offre aux élèves et étudiants de la Cité scolaire Raymond Poincaré un environnement paisible, culturellement riche (quartier Renaissance de la Ville Haute, berges de l'Ornain, médiathèque, scène nationale) et facilement accessible.
+                    </p>
+
+                    <div class="p-4 rounded-2xl bg-white border border-slate-200/80 space-y-1.5">
+                        <div class="text-xs font-extrabold uppercase tracking-wider text-acad-azure">Reportage historique</div>
+                        <div class="font-display font-bold text-sm text-acad-navy">
+                            « L'histoire de Bar-le-Duc… À Toute Berzingue ! » — Lorànt Deutsch
+                        </div>
+                        <p class="text-xs text-slate-500">
+                            Un parcours vivant à travers les siècles pour mieux connaître la ville où se situe l'établissement.
+                        </p>
+                    </div>
+
+                    <div class="pt-1">
+                        <a href="https://www.youtube.com/watch?v=h4yy3GySVm0"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="inline-flex items-center gap-2.5 px-5 py-3 rounded-2xl bg-acad-marianne hover:bg-red-700 text-white font-bold text-sm shadow-sm transition-all">
+                            <i data-lucide="play-circle" class="w-5 h-5"></i>
+                            <span>Regarder la vidéo sur YouTube</span>
+                            <i data-lucide="external-link" class="w-4 h-4 opacity-85"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Colonne Lecteur Vidéo YouTube Intégré (7 colonnes) -->
+                <div class="lg:col-span-7">
+                    <div class="relative rounded-2xl overflow-hidden shadow-xl border border-slate-200 bg-slate-900 aspect-video">
+                        <iframe class="w-full h-full"
+                                src="https://www.youtube-nocookie.com/embed/h4yy3GySVm0"
+                                title="L'histoire de Bar-le-Duc… A Toute Berzingue ! - Lorànt Deutsch"
+                                frameborder="0"
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                referrerpolicy="strict-origin-when-cross-origin"
+                                allowfullscreen>
+                        </iframe>
+                    </div>
+                    <div class="mt-2.5 flex items-center justify-between text-xs text-slate-500 px-1">
+                        <span>Vidéo YouTube • Chaîne <em>À Toute Berzingue</em> (Lorànt Deutsch)</span>
+                        <a href="https://www.youtube.com/watch?v=h4yy3GySVm0" target="_blank" rel="noopener noreferrer" class="font-semibold text-acad-azure hover:underline">
+                            Ouvrir dans un nouvel onglet
+                        </a>
+                    </div>
+                </div>
+
             </div>
         </div>
     </section>
@@ -283,7 +396,7 @@
                         </div>
                         <h3 class="font-display font-bold text-2xl text-acad-navy mb-3">L'Établissement</h3>
                         <p class="text-sm text-slate-600 leading-relaxed mb-4">
-                            Située au cœur de Bar-le-Duc, la Cité scolaire Raymond Poincaré associe patrimoine architectural et équipements pédagogiques modernes : laboratoires scientifiques, salles informatiques spécialisées et ateliers artistiques.
+                            Située au cœur de Bar-le-Duc, la Cité scolaire Raymond Poincaré réunit collège, lycée et enseignement supérieur en associant patrimoine architectural et équipements pédagogiques modernes : laboratoires scientifiques, salles informatiques spécialisées et ateliers artistiques.
                         </p>
                         <ul class="space-y-2 text-sm text-acad-navy font-medium">
                             <li class="flex items-center gap-2">
@@ -386,27 +499,33 @@
             </div>
 
             <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-                <!-- Actu 1 -->
-                <article class="bg-white rounded-3xl overflow-hidden shadow-inst border border-slate-200 flex flex-col group">
-                    <div class="h-44 bg-gradient-to-br from-acad-navy to-acad-azure p-6 flex flex-col justify-between">
-                        <span class="self-start px-3 py-1 rounded-full bg-white text-acad-navy text-xs font-extrabold">
-                            Orientation & Portes Ouvertes
+                <!-- Actu 1 : Journée Portes Ouvertes Samedi 13 février 2027 de 9h à 12h30 -->
+                <article class="bg-white rounded-3xl overflow-hidden shadow-inst border-2 border-acad-marianne/30 flex flex-col group">
+                    <div class="h-44 bg-gradient-to-br from-acad-marianne to-acad-navy p-6 flex flex-col justify-between">
+                        <span class="self-start px-3 py-1 rounded-full bg-white text-acad-marianne text-xs font-extrabold">
+                            Portes Ouvertes • Date officielle
                         </span>
-                        <div class="text-white font-display font-bold text-lg">
-                            Journée Portes Ouvertes de la Cité Scolaire
+                        <div class="text-white font-display font-bold text-lg leading-snug">
+                            Journée Portes Ouvertes<br>Samedi 13 février 2027
                         </div>
                     </div>
                     <div class="p-6 flex-1 flex flex-col justify-between">
                         <div>
-                            <div class="text-xs text-slate-400 font-semibold mb-2">Février 2027 • 9h00 - 16h00</div>
+                            <div class="text-xs text-acad-marianne font-extrabold mb-2">Samedi 13 février 2027 • 9h00 – 12h30</div>
                             <p class="text-sm text-slate-600 leading-relaxed">
-                                Rencontrez nos enseignants et étudiants, visitez l'internat, les laboratoires scientifiques, les ateliers artistiques et découvrez nos 5 formations post-bac.
+                                Rencontrez nos enseignants et étudiants, visitez l'internat, les laboratoires scientifiques, les ateliers artistiques et découvrez toutes nos filières (Collège, Lycée général & technologique, BTS et Bachelor).
                             </p>
                         </div>
-                        <button onclick="openInfoModal('Journée Portes Ouvertes', 'Accueil dès 9h00 dans le hall principal. Des visites guidées dédiées aux futurs élèves de Seconde ainsi qu’aux candidats aux BTS et Bachelor Bancassurance sont proposées tout au long de la journée.')" class="mt-5 text-sm font-bold text-acad-azure inline-flex items-center gap-1.5 group-hover:translate-x-1 transition-transform">
-                            <span>Lire le programme</span>
-                            <i data-lucide="arrow-right" class="w-4 h-4"></i>
-                        </button>
+                        <div class="mt-5 flex flex-wrap items-center justify-between gap-2">
+                            <button onclick="openInfoModal('Journée Portes Ouvertes — Samedi 13 février 2027', 'La Cité scolaire Raymond Poincaré vous ouvre ses portes le samedi 13 février 2027 de 9h00 à 12h30 (accueil dans le hall principal). Au programme : présentation de la 6e à la Terminale, filières STMG / STI2D / STL, pôle supérieur (BTS SIO, CIEL, NDRC, GPME et Bachelor Bancassurance), visite des laboratoires, ateliers d’Arts Plastiques et visite de l’internat.')" class="text-sm font-bold text-acad-azure inline-flex items-center gap-1.5 group-hover:translate-x-1 transition-transform">
+                                <span>Lire le programme</span>
+                                <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                            </button>
+                            <button onclick="downloadJpoIcs()" class="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg bg-acad-sky hover:bg-blue-100 text-acad-navy text-xs font-bold transition-colors">
+                                <i data-lucide="calendar-plus" class="w-3.5 h-3.5"></i>
+                                <span>Agenda</span>
+                            </button>
+                        </div>
                     </div>
                 </article>
 
@@ -525,8 +644,9 @@
                     <div class="flex items-center gap-3.5">
                         <div class="w-16 h-16 flex-shrink-0 rounded-2xl bg-white p-1.5 shadow-md overflow-hidden flex items-center justify-center">
                             <img src="Logo%20LRP.PNG"
+                                 data-fallbacks="Logo LRP.PNG|logo-lrp.png|logo%20lrp.png|Logo%20LRP.png"
                                  alt="Logo Cité Scolaire Raymond Poincaré"
-                                 onerror="this.onerror=null;this.src='https://placehold.co/120x120/FFFFFF/003366?text=LRP';"
+                                 onerror="handleLogoFallback(this)"
                                  class="w-full h-full object-contain">
                         </div>
                         <div>
@@ -580,7 +700,7 @@
                     </ul>
                 </div>
 
-                <!-- Colonne 3 : Accès Directs -->
+                <!-- Colonne 3 : Accès Directs & JPO -->
                 <div>
                     <h4 class="font-display font-bold text-sm uppercase tracking-wider text-sky-300 mb-4">Services & Portails</h4>
                     <ul class="space-y-2 text-sm text-white/80">
@@ -589,6 +709,12 @@
                         <li><a href="#vie-lyceenne" class="hover:text-white transition-colors">Internat & Vie scolaire</a></li>
                         <li><a href="#entreprises" class="hover:text-white transition-colors">Taxe d'apprentissage (SoltéA)</a></li>
                     </ul>
+
+                    <!-- Rappel JPO dans le footer -->
+                    <div class="mt-4 p-3 rounded-xl bg-acad-marianne/20 border border-acad-marianne/50 text-xs">
+                        <div class="font-extrabold text-white">Journée Portes Ouvertes</div>
+                        <div class="text-white/90 mt-0.5">Samedi 13 février 2027 • 9h00 – 12h30</div>
+                    </div>
                 </div>
 
                 <!-- Colonne 4 : Tutelles Institutionnelles -->
@@ -608,7 +734,7 @@
             </div>
 
             <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-white/65">
-                <div>© 2026 Cité Scolaire Raymond Poincaré - Bar-le-Duc (UAI 0550002D). Tous droits réservés.</div>
+                <div>© 2026-2027 Cité Scolaire Raymond Poincaré - Bar-le-Duc (UAI 0550002D). Tous droits réservés.</div>
                 <div class="flex flex-wrap gap-4">
                     <button onclick="openInfoModal('Mentions Légales', 'Éditeur : Cité Scolaire Raymond Poincaré, 55000 Bar-le-Duc (UAI : 0550002D). Directeur de la publication : Le Proviseur de la Cité scolaire.')" class="hover:text-white">Mentions légales</button>
                     <button onclick="openInfoModal('Protection des données (RGPD)', 'Les données personnelles traitées via l’ENT Mon Bureau Numérique et Pronote respectent strictement le Règlement Général sur la Protection des Données (RGPD).')" class="hover:text-white">RGPD & Cookies</button>
@@ -643,6 +769,86 @@
 
     <!-- ==================== SCRIPTS INTERACTIFS ==================== -->
     <script>
+        // Gestionnaire de secours automatique pour le logo officiel (Logo LRP.PNG -> variantes -> SVG porche rose/bleu fidèle)
+        function handleLogoFallback(imgElement) {
+            const list = (imgElement.dataset.fallbacks || '').split('|').filter(Boolean);
+            const currentIndex = parseInt(imgElement.dataset.fallbackIndex || '0', 10);
+
+            if (currentIndex < list.length) {
+                imgElement.dataset.fallbackIndex = String(currentIndex + 1);
+                imgElement.src = list[currentIndex];
+                return;
+            }
+
+            // Secours vectoriel fidèle reproduisant le porche architectural rose/bleu de la Cité Scolaire Raymond Poincaré
+            const container = imgElement.parentElement;
+            if (container) {
+                container.innerHTML = `
+                    <svg viewBox="0 0 260 250" class="w-full h-full" role="img" aria-label="Logo Cité Scolaire Raymond Poincaré Bar le Duc">
+                        <!-- Cercle rose saumon derrière l'arche -->
+                        <circle cx="108" cy="105" r="76" fill="#F8C4B4" />
+                        <!-- Pilier gauche cannelé -->
+                        <rect x="44" y="54" width="16" height="156" fill="#FFFFFF" stroke="#111827" stroke-width="2.5" />
+                        <line x1="49" y1="62" x2="49" y2="196" stroke="#111827" stroke-width="1.3" />
+                        <line x1="55" y1="62" x2="55" y2="196" stroke="#111827" stroke-width="1.3" />
+                        <rect x="40" y="196" width="24" height="18" fill="#FFFFFF" stroke="#111827" stroke-width="2.5" />
+                        <!-- Entablement supérieur -->
+                        <line x1="42" y1="44" x2="188" y2="44" stroke="#111827" stroke-width="2.5" />
+                        <line x1="44" y1="56" x2="184" y2="56" stroke="#111827" stroke-width="2.5" />
+                        <!-- Arche du porche -->
+                        <path d="M 60 132 A 54 54 0 0 1 168 132" fill="none" stroke="#111827" stroke-width="3" />
+                        <path d="M 70 132 A 44 44 0 0 1 158 132" fill="none" stroke="#111827" stroke-width="2" />
+                        <!-- Imposte rayonnante -->
+                        <line x1="70" y1="132" x2="158" y2="132" stroke="#111827" stroke-width="2" />
+                        <line x1="114" y1="132" x2="114" y2="88" stroke="#111827" stroke-width="1.5" />
+                        <line x1="114" y1="132" x2="84" y2="100" stroke="#111827" stroke-width="1.5" />
+                        <line x1="114" y1="132" x2="144" y2="100" stroke="#111827" stroke-width="1.5" />
+                        <line x1="114" y1="132" x2="98" y2="91" stroke="#111827" stroke-width="1.5" />
+                        <line x1="114" y1="132" x2="130" y2="91" stroke="#111827" stroke-width="1.5" />
+                        <!-- Lanterne centrale -->
+                        <rect x="108" y="64" width="12" height="16" rx="2" fill="#FFFFFF" stroke="#111827" stroke-width="2" />
+                        <!-- Carré bleu ciel avec typographie -->
+                        <rect x="118" y="114" width="124" height="122" fill="#A6E1FA" fill-opacity="0.92" />
+                        <text x="180" y="136" text-anchor="middle" font-family="monospace" font-size="11.5" fill="#111827">Cité Scolaire</text>
+                        <text x="180" y="168" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-weight="800" font-size="25" fill="#0F172A">Raymond</text>
+                        <text x="180" y="198" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-weight="800" font-size="25" fill="#0F172A">Poincaré</text>
+                        <text x="180" y="222" text-anchor="middle" font-family="monospace" font-size="12" font-weight="700" fill="#111827">Bar le Duc</text>
+                    </svg>
+                `;
+            }
+        }
+
+        // Génération et téléchargement du fichier agenda (.ics) pour la Journée Portes Ouvertes (Samedi 13 février 2027, 9h00 - 12h30)
+        function downloadJpoIcs() {
+            const icsContent = [
+                'BEGIN:VCALENDAR',
+                'VERSION:2.0',
+                'PRODID:-//Cite Scolaire Raymond Poincare Bar-le-Duc//JPO 2027//FR',
+                'CALSCALE:GREGORIAN',
+                'METHOD:PUBLISH',
+                'BEGIN:VEVENT',
+                'UID:jpo-20270213-poincare@ac-nancy-metz.fr',
+                'DTSTAMP:20261216T150000Z',
+                'DTSTART:20270213T090000',
+                'DTEND:20270213T123000',
+                'SUMMARY:Journée Portes Ouvertes — Cité Scolaire Raymond Poincaré (Bar-le-Duc)',
+                'LOCATION:Cité Scolaire Raymond Poincaré, Place Saint-Pierre / Boulevard Raymond Poincaré, 55000 Bar-le-Duc',
+                'DESCRIPTION:Découverte des formations (Collège, Seconde GT, Bac Général, STMG, STI2D, STL, BTS SIO, NDRC, CIEL, GPME et Bachelor Bancassurance), visite des laboratoires, ateliers et internat.',
+                'END:VEVENT',
+                'END:VCALENDAR'
+            ].join('\r\n');
+
+            const blob = new Blob([icsContent], { type: 'text/calendar;charset=utf-8' });
+            const url = URL.createObjectURL(blob);
+            const link = document.createElement('a');
+            link.href = url;
+            link.download = 'JPO-Cite-Scolaire-Raymond-Poincare-13-Fevrier-2027.ics';
+            document.body.appendChild(link);
+            link.click();
+            document.body.removeChild(link);
+            URL.revokeObjectURL(url);
+        }
+
         document.addEventListener('DOMContentLoaded', () => {
             lucide.createIcons();
             renderFormations('all');
@@ -661,11 +867,11 @@
         // Données des formations avec liens vers les 6 plaquettes PDF à la racine
         const formations = [
             {
-                title: "Seconde Générale & Technologique",
+                title: "Collège & Seconde Générale et Technologique",
                 cat: "general",
                 badge: "Cycle Détermination",
                 badgeStyle: "bg-acad-navy text-white",
-                desc: "Tronc commun complet enrichi par des enseignements optionnels : Arts Plastiques (3h), Sections Européennes (Anglais / Allemand), Sciences de l'Ingénieur, Création & Innovation Technologique."
+                desc: "Parcours du Collège (6e à 3e) et Seconde GT : tronc commun enrichi par des enseignements optionnels (Arts Plastiques 3h, Sections Européennes Anglais / Allemand, Sciences de l'Ingénieur, Création & Innovation Technologique)."
             },
             {
                 title: "Baccalauréat Général",
@@ -696,7 +902,7 @@
                 cat: "postbac",
                 badge: "Post-Bac • Bac+2",
                 badgeStyle: "bg-acad-marianne text-white",
-                desc: "Services Informatiques aux Organisations (SIO), Cybersécurité, Informatique et Réseaux (CIEL) et Négociation et Digitalisation de la Relation Client (NDRC).",
+                desc: "Services Informatiques aux Organisations (SIO - SLAM & SISR), Cybersécurité, Informatique et Réseaux (CIEL) et Négociation et Digitalisation de la Relation Client (NDRC).",
                 docs: [
                     { url: "plaquette%20bts%20sio%20oct%202025.pdf", file: "plaquette bts sio oct 2025.pdf", label: "BTS SIO" },
                     { url: "plaquette%20bts%20ciel%20oct%202025.pdf", file: "plaquette bts ciel oct 2025.pdf", label: "BTS CIEL" },
