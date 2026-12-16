@@ -1,0 +1,1988 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO Fondamental & Indexation Moteurs de Recherche -->
+    <title>Cité scolaire Raymond Poincaré – Bar-le-Duc (55) | Collège, Lycée Général & Techno, BTS & Bachelor</title>
+    <meta name="description" content="Cité scolaire Raymond Poincaré à Bar-le-Duc (Meuse – UAI 0550002D) : Collège, Bac Général (SI, NSI, Arts Plastiques), Bac Techno (STMG, STI2D, STL), BTS (CIEL, SIO, NDRC, GPME) et Bachelor Banque-Assurance. 97,4 % de réussite au Bac 2026.">
+    <meta name="keywords" content="Lycée Raymond Poincaré Bar-le-Duc, Cité scolaire Bar-le-Duc, BTS SIO Meuse, BTS CIEL Bar-le-Duc, BTS NDRC, BTS GPME alternance, Bachelor Banque Assurance, Bac STMG STI2D STL Meuse, Taxe apprentissage SOLTEA 0550002D">
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+    <link rel="canonical" href="https://lrpbarleduc.github.io/LyceePoincareTest/">
+
+    <!-- Open Graph / Réseaux Sociaux (LinkedIn, Instagram, Facebook) -->
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="fr_FR">
+    <meta property="og:site_name" content="Cité scolaire Raymond Poincaré – Bar-le-Duc">
+    <meta property="og:title" content="Cité scolaire Raymond Poincaré – Bar-le-Duc | Du Collège au Bachelor Bac+3">
+    <meta property="og:description" content="Établissement public de l'Académie de Nancy-Metz en Meuse : formations générales, technologiques et supérieures (BTS CIEL, SIO, NDRC, GPME, Bachelor). Internat et mobilité Erasmus+.">
+    <meta property="og:url" content="https://lrpbarleduc.github.io/LyceePoincareTest/">
+
+    <!-- Données Structurées Schema.org (Établissement + FAQ pour Google Rich Snippets) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "EducationalOrganization",
+          "@id": "https://lrpbarleduc.github.io/LyceePoincareTest/#organization",
+          "name": "Cité scolaire Raymond Poincaré",
+          "alternateName": ["Lycée Raymond Poincaré Bar-le-Duc", "Collège Raymond Poincaré Bar-le-Duc"],
+          "identifier": "0550002D",
+          "url": "https://lrpbarleduc.github.io/LyceePoincareTest/",
+          "telephone": "+33329791544",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Place Raymond Poincaré - BP 40529",
+            "addressLocality": "Bar-le-Duc",
+            "postalCode": "55012",
+            "addressRegion": "Grand Est",
+            "addressCountry": "FR"
+          },
+          "parentOrganization": {
+            "@type": "GovernmentOrganization",
+            "name": "Académie de Nancy-Metz - Ministère de l'Éducation nationale"
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Comment candidater en BTS (CIEL, SIO, NDRC, GPME) ou Bachelor à Bar-le-Duc ?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Les candidatures en 1re année de BTS s'effectuent en ligne sur Parcoursup (www.parcoursup.fr). Pour le Bachelor Bancassurance (CFA DIFCAM) ou tout renseignement, contactez le Secrétariat BTS au 03 29 45 32 00."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Comment verser le solde de la taxe d'apprentissage à la Cité scolaire Raymond Poincaré ?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Connectez-vous sur soltea.education.gouv.fr via Net-Entreprises et recherchez la Cité scolaire Raymond Poincaré de Bar-le-Duc avec le code UAI 0550002D."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "La Cité scolaire dispose-t-elle d'un internat et de mini-stages d'immersion ?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Oui, un internat accueille lycéens et étudiants post-bac. Des journées d'immersion et mini-stages sont organisés sur demande auprès du bureau DDFPT."
+              }
+            }
+          ]
+        }
+      ]
+    }
+    </script>
+
+    <!-- Chargement de Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Typographie institutionnelle (Public Sans proche de Marianne DSFR) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Public+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+    <!-- Icônes Lucide -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <!-- Génération côté client de véritables plaquettes PDF téléchargeables -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Public Sans"', 'system-ui', '-apple-system', 'sans-serif'],
+                    },
+                    colors: {
+                        dsfr: {
+                            blue: '#000091',        // Bleu France officiel
+                            blueHover: '#1212ff',   // Bleu France hover
+                            blueLight: '#ECECFE',   // Bleu France fond léger
+                            red: '#E1000F',         // Rouge Marianne officiel
+                            greyBg: '#F6F6F6',      // Fond gris clair DSFR
+                            greyBorder: '#DDDDDD',  // Bordure DSFR
+                            textMain: '#161616',    // Texte principal haute lisibilité
+                            textMuted: '#3A3A3A',   // Texte secondaire
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-dsfr-greyBg text-dsfr-textMain font-sans antialiased selection:bg-dsfr-blue selection:text-white">
+
+    <!-- BANDEAU SUPÉRIEUR WEB-MARKETING (CONVERSION IMMERSION / ENTREPRISES) -->
+    <div class="bg-[#000066] text-white text-xs py-2 px-4 border-b border-white/15">
+        <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+            <div class="flex items-center gap-2 font-medium">
+                <span class="bg-dsfr-red text-white text-[10px] font-extrabold uppercase px-2 py-0.5 rounded">Orientation & Parcoursup</span>
+                <span>Collégiens, lycéens : découvrez nos filières technologiques et BTS en immersion à Bar-le-Duc.</span>
+            </div>
+            <div class="flex items-center gap-4 font-bold">
+                <button onclick="openContactModal('Demande de mini-stage / journée d’immersion')" class="underline hover:text-blue-200 transition-colors">
+                    Demander un mini-stage →
+                </button>
+                <a href="#entreprises" class="hidden sm:inline underline hover:text-blue-200 transition-colors">
+                    Taxe SOLTÉA (UAI 0550002D)
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- EN-TÊTE OFFICIEL — ACADÉMIE DE NANCY-METZ & CITÉ SCOLAIRE RAYMOND POINCARÉ -->
+    <header class="sticky top-0 z-40 bg-white border-b border-dsfr-greyBorder shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3.5">
+            <div class="flex flex-wrap items-center justify-between gap-4">
+
+                <!-- Logo agrandi (132px desktop / 92px mobile) + Titre de l'établissement -->
+                <a href="#accueil" class="flex items-center gap-4 sm:gap-6 group focus:outline-none">
+                    <!-- Logo vectoriel fidèle de la section arts plastiques : portail classique, cercle pêche et cartouche bleu ciel -->
+                    <div class="h-[92px] md:h-[132px] w-auto aspect-[140/130] shrink-0 flex items-center justify-center rounded-xl bg-white border border-slate-200 p-2 shadow-sm group-hover:scale-[1.03] transition-transform">
+                        <svg viewBox="0 0 140 130" class="h-full w-auto object-contain" aria-label="Logo de la section arts plastiques de la Cité scolaire Raymond Poincaré de Bar-le-Duc" role="img">
+                            <circle cx="62" cy="56" r="44" fill="#F6B8A3" fill-opacity="0.88"/>
+                            <rect x="64" y="54" width="66" height="66" fill="#A9E2F8" fill-opacity="0.95"/>
+                            <g fill="none" stroke="#161616" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="18" y="28" width="14" height="92"/>
+                                <line x1="22" y1="36" x2="22" y2="112" stroke-width="1.2"/>
+                                <line x1="25.5" y1="36" x2="25.5" y2="112" stroke-width="1.2"/>
+                                <line x1="29" y1="36" x2="29" y2="112" stroke-width="1.2"/>
+                                <path d="M14,28 H36 L33,22 H17 Z"/>
+                                <path d="M15,112 H36 V120 H15 Z"/>
+                                <path d="M32,26 H96 V38 H32 Z"/>
+                                <rect x="44" y="15" width="12" height="11"/>
+                                <rect x="74" y="15" width="12" height="11"/>
+                                <path d="M64,13 L61,26 M64,13 L67,26 M64,13 L64,26"/>
+                                <circle cx="64" cy="36" r="5.5"/>
+                                <path d="M38,44 C44,41 49,38 54,35 M43,41 L42,37 M47,39 L47,35"/>
+                                <path d="M90,44 C84,41 79,38 74,35 M85,41 L86,37 M81,39 L81,35"/>
+                                <path d="M38,118 V68 A26,26 0 0,1 90,68 V118"/>
+                                <path d="M44,118 V70 A20,20 0 0,1 84,70 V118"/>
+                                <path d="M64,70 L46,56 M64,70 L53,51 M64,70 L64,49 M64,70 L75,51 M64,70 L82,56"/>
+                                <line x1="64" y1="70" x2="64" y2="118"/>
+                                <rect x="33" y="54" width="5" height="10" rx="1"/>
+                            </g>
+                            <g fill="#161616" font-family="'Public Sans', sans-serif">
+                                <text x="69" y="68" font-size="7.2" letter-spacing="0.4">Cité Scolaire</text>
+                                <text x="69" y="85" font-size="14.5" font-weight="800" letter-spacing="-0.4">Raymond</text>
+                                <text x="69" y="101" font-size="14.5" font-weight="800" letter-spacing="-0.4">Poincaré</text>
+                                <text x="71" y="114" font-size="7.8" font-weight="600" letter-spacing="1.4">Bar le Duc</text>
+                            </g>
+                        </svg>
+                    </div>
+
+                    <div>
+                        <div class="inline-flex items-center gap-1.5 text-[11px] sm:text-xs font-extrabold uppercase tracking-wider text-dsfr-blue mb-1">
+                            <span>Académie de Nancy-Metz</span>
+                            <span class="text-slate-400">•</span>
+                            <span class="text-dsfr-textMuted font-semibold">Région Académique Grand Est</span>
+                        </div>
+                        <div class="text-lg sm:text-2xl lg:text-3xl font-extrabold text-dsfr-textMain leading-tight">
+                            Cité scolaire Raymond Poincaré — Bar-le-Duc
+                        </div>
+                        <div class="text-xs sm:text-sm font-semibold text-dsfr-textMuted mt-1">
+                            Collège • Lycée Général &amp; Technologique • Enseignement Supérieur BTS &amp; Bachelor
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Zone Outils & Accès rapides -->
+                <div class="flex items-center gap-2 sm:gap-3 ml-auto">
+                    <div class="hidden xl:flex items-center bg-dsfr-greyBg border border-dsfr-greyBorder rounded-lg p-1 text-xs font-semibold">
+                        <a href="#vie-scolaire" class="px-2.5 py-1.5 rounded-md text-dsfr-textMain hover:bg-white hover:text-dsfr-blue transition-colors">
+                            Élèves &amp; Parents
+                        </a>
+                        <a href="#entreprises" class="px-2.5 py-1.5 rounded-md text-dsfr-textMain hover:bg-white hover:text-dsfr-blue transition-colors">
+                            Entreprises &amp; Partenaires
+                        </a>
+                    </div>
+
+                    <!-- Barre de recherche rapide -->
+                    <div class="relative hidden md:block">
+                        <label for="quick-search" class="sr-only">Rechercher une formation ou une information</label>
+                        <input id="quick-search" type="search" oninput="handleQuickSearch(this.value)" placeholder="Rechercher (BTS CIEL, UAI, stage...)" class="w-56 lg:w-64 pl-3 pr-9 py-2 text-xs bg-dsfr-greyBg border-b-2 border-dsfr-blue text-dsfr-textMain placeholder-slate-500 focus:outline-none focus:bg-dsfr-blueLight/40 rounded-t-md">
+                        <i data-lucide="search" class="w-4 h-4 text-dsfr-blue absolute right-2.5 top-2.5 pointer-events-none"></i>
+                    </div>
+
+                    <!-- Bouton officiel Mon Bureau Numérique (MBN / PRONOTE) -->
+                    <button onclick="openMbnModal()" class="inline-flex items-center gap-2 bg-dsfr-blue hover:bg-dsfr-blueHover text-white text-xs sm:text-sm font-bold px-3.5 sm:px-4 py-2.5 rounded-md shadow-sm transition-colors">
+                        <i data-lucide="log-in" class="w-4 h-4"></i>
+                        <span class="hidden sm:inline">Mon Bureau Numérique (MBN / PRONOTE)</span>
+                        <span class="sm:hidden">MBN / PRONOTE</span>
+                    </button>
+
+                    <!-- Bouton Menu Burger Mobile -->
+                    <button id="mobile-menu-btn" onclick="toggleMobileMenu()" aria-label="Ouvrir le menu de navigation" class="lg:hidden p-2.5 rounded-md border border-dsfr-greyBorder text-dsfr-blue hover:bg-dsfr-blueLight transition-colors">
+                        <i data-lucide="menu" class="w-5 h-5"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Ligne 2 : Barre de navigation principale -->
+        <nav class="hidden lg:block bg-dsfr-greyBg/60 border-t border-dsfr-greyBorder" aria-label="Menu principal">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <ul class="flex items-center justify-between gap-2 text-sm font-semibold text-dsfr-textMain">
+                    <li>
+                        <a href="#accueil" class="inline-flex items-center whitespace-nowrap px-4 py-4 border-b-2 border-dsfr-blue text-dsfr-blue">
+                            Accueil
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#formations" class="inline-flex items-center whitespace-nowrap px-4 py-4 border-b-2 border-transparent hover:border-dsfr-blue hover:text-dsfr-blue hover:bg-white transition-colors">
+                            Nos Formations (Collège → Bac+3)
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#vie-scolaire" class="inline-flex items-center whitespace-nowrap px-4 py-4 border-b-2 border-transparent hover:border-dsfr-blue hover:text-dsfr-blue hover:bg-white transition-colors">
+                            Vie de la Cité scolaire &amp; Résultats
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#entreprises" class="inline-flex items-center gap-2 whitespace-nowrap px-4 py-4 border-b-2 border-transparent hover:border-dsfr-blue hover:text-dsfr-blue hover:bg-white transition-colors">
+                            <span>Espace Entreprises &amp; Pro</span>
+                            <span class="bg-dsfr-blueLight text-dsfr-blue text-[11px] font-bold px-2 py-0.5 rounded">Taxe &amp; Stages</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#faq-seo" class="inline-flex items-center whitespace-nowrap px-4 py-4 border-b-2 border-transparent hover:border-dsfr-blue hover:text-dsfr-blue hover:bg-white transition-colors">
+                            FAQ &amp; Infos pratiques
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+
+        <!-- Menu Mobile Déroulant -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-dsfr-greyBorder px-4 pt-3 pb-6 space-y-2 shadow-xl">
+            <div class="pb-2">
+                <input type="search" oninput="handleQuickSearch(this.value)" placeholder="Rechercher une filière, un contact..." class="w-full px-3.5 py-2.5 text-sm bg-dsfr-greyBg border-b-2 border-dsfr-blue rounded-t-md">
+            </div>
+            <a href="#accueil" onclick="toggleMobileMenu()" class="block px-3.5 py-2.5 rounded-md font-bold text-dsfr-blue bg-dsfr-blueLight">Accueil</a>
+            <a href="#formations" onclick="toggleMobileMenu()" class="block px-3.5 py-2.5 rounded-md font-semibold text-dsfr-textMain hover:bg-dsfr-greyBg">Nos Formations (Collège → Bac+3)</a>
+            <a href="#vie-scolaire" onclick="toggleMobileMenu()" class="block px-3.5 py-2.5 rounded-md font-semibold text-dsfr-textMain hover:bg-dsfr-greyBg">Vie de la Cité scolaire &amp; Résultats</a>
+            <a href="#entreprises" onclick="toggleMobileMenu()" class="block px-3.5 py-2.5 rounded-md font-semibold text-dsfr-textMain hover:bg-dsfr-greyBg flex items-center justify-between">
+                <span>Espace Entreprises &amp; Pro</span>
+                <span class="bg-dsfr-blueLight text-dsfr-blue text-xs font-bold px-2 py-0.5 rounded">SOLTÉA &amp; Stages</span>
+            </a>
+            <a href="#faq-seo" onclick="toggleMobileMenu()" class="block px-3.5 py-2.5 rounded-md font-semibold text-dsfr-textMain hover:bg-dsfr-greyBg">FAQ &amp; Contacts</a>
+        </div>
+    </header>
+
+    <!-- 2. BANNIÈRE D'ACCUEIL (HERO) INSTITUTIONNELLE BLEU FRANCE (#000091) -->
+    <section id="accueil" class="relative overflow-hidden bg-gradient-to-br from-[#000091] via-[#000074] to-[#0a0a4e] text-white">
+        <svg class="absolute right-0 top-0 h-full w-1/2 opacity-[0.08] pointer-events-none" viewBox="0 0 320 320" fill="none">
+            <circle cx="150" cy="140" r="110" fill="#F6B8A3"/>
+            <rect x="155" y="145" width="130" height="130" fill="#A9E2F8"/>
+            <path d="M80,290 V160 A70,70 0 0,1 220,160 V290" stroke="#FFFFFF" stroke-width="6"/>
+        </svg>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20 relative z-10">
+            <div class="grid lg:grid-cols-12 gap-10 items-center">
+                <!-- Colonne principale -->
+                <div class="lg:col-span-8 space-y-6">
+                    <div class="inline-flex items-center gap-2 bg-white/10 border border-white/20 px-3.5 py-1.5 rounded text-xs font-bold uppercase tracking-wider text-white">
+                        <span class="w-2 h-2 rounded-full bg-dsfr-red"></span>
+                        <span>Établissement Public • Académie de Nancy-Metz • UAI 0550002D</span>
+                    </div>
+
+                    <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight leading-tight">
+                        Cité scolaire Raymond Poincaré — Bar-le-Duc
+                    </h1>
+
+                    <p class="text-base sm:text-xl text-blue-100 max-w-3xl leading-relaxed font-normal">
+                        Du collège à l'enseignement supérieur (Bac+3) : réussir ses études générales, technologiques (STMG, STI2D, STL) et supérieures (BTS CIEL, SIO, NDRC, GPME, Bachelor) en Meuse.
+                    </p>
+
+                    <!-- Boutons d'action contrastés conformes DSFR -->
+                    <div class="flex flex-col sm:flex-row flex-wrap gap-4 pt-2">
+                        <a href="#formations" class="inline-flex items-center justify-center gap-2.5 bg-white text-dsfr-blue hover:bg-blue-50 font-bold px-6 py-3.5 rounded-md shadow-md transition-colors text-sm sm:text-base">
+                            <span>Explorer nos formations</span>
+                            <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                        </a>
+                        <a href="#resultats-examens" class="inline-flex items-center justify-center gap-2.5 bg-dsfr-red hover:bg-red-700 text-white font-bold px-5 py-3.5 rounded-md shadow-md transition-colors text-sm sm:text-base">
+                            <i data-lucide="award" class="w-4 h-4"></i>
+                            <span>Résultats aux examens 2026 (97,4 % Bac)</span>
+                        </a>
+                        <a href="#entreprises" class="inline-flex items-center justify-center gap-2.5 bg-transparent hover:bg-white/10 border-2 border-white text-white font-bold px-5 py-3.5 rounded-md transition-colors text-sm sm:text-base">
+                            <i data-lucide="building-2" class="w-4 h-4"></i>
+                            <span>Espace Entreprises &amp; Taxe</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Encart Accès Directs par profil (Personas Web-Marketing) -->
+                <div class="lg:col-span-4 bg-white text-dsfr-textMain rounded-lg p-6 shadow-xl border-t-4 border-dsfr-red">
+                    <div class="text-xs font-extrabold uppercase tracking-wider text-dsfr-blue mb-4 flex items-center gap-2">
+                        <i data-lucide="compass" class="w-4 h-4"></i>
+                        <span>Accès direct par parcours</span>
+                    </div>
+                    <div class="divide-y divide-slate-200">
+                        <a href="#formations" onclick="filterFormations('college')" class="py-3 flex items-center justify-between group">
+                            <div>
+                                <div class="font-bold text-sm group-hover:text-dsfr-blue transition-colors">Collège (6e à 3e)</div>
+                                <div class="text-xs text-dsfr-textMuted">Sections sportives, ULIS, langues vivantes</div>
+                            </div>
+                            <i data-lucide="chevron-right" class="w-4 h-4 text-dsfr-blue group-hover:translate-x-1 transition-transform"></i>
+                        </a>
+                        <a href="#formations" onclick="filterFormations('lycee')" class="py-3 flex items-center justify-between group">
+                            <div>
+                                <div class="font-bold text-sm group-hover:text-dsfr-blue transition-colors">Lycée Général &amp; Technologique</div>
+                                <div class="text-xs text-dsfr-textMuted">Voie générale (SI, NSI, Arts) • STMG, STI2D, STL</div>
+                            </div>
+                            <i data-lucide="chevron-right" class="w-4 h-4 text-dsfr-blue group-hover:translate-x-1 transition-transform"></i>
+                        </a>
+                        <a href="#formations" onclick="filterFormations('sup')" class="py-3 flex items-center justify-between group">
+                            <div>
+                                <div class="font-bold text-sm group-hover:text-dsfr-blue transition-colors">Enseignement Supérieur (Parcoursup)</div>
+                                <div class="text-xs text-dsfr-textMuted">BTS CIEL-IR, SIO, NDRC, GPME &amp; Bachelor</div>
+                            </div>
+                            <i data-lucide="chevron-right" class="w-4 h-4 text-dsfr-blue group-hover:translate-x-1 transition-transform"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Bandeau de 4 chiffres clés (Preuve sociale) -->
+        <div class="bg-[#000066] border-t border-white/15">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
+                <div class="grid grid-cols-2 lg:grid-cols-4 gap-6">
+                    <a href="#resultats-examens" class="border-l-4 border-dsfr-red pl-3.5 group">
+                        <div class="text-lg sm:text-xl font-extrabold text-white group-hover:underline">97,4 % au Bac 2026</div>
+                        <div class="text-xs text-blue-200 mt-0.5">229 admis / 235 présents (100 % en STL)</div>
+                    </a>
+                    <a href="#resultats-examens" class="border-l-4 border-white pl-3.5 group">
+                        <div class="text-lg sm:text-xl font-extrabold text-white group-hover:underline">81,25 % au DNB</div>
+                        <div class="text-xs text-blue-200 mt-0.5">54 admis / 66 • 41 mentions (4 Félicitations)</div>
+                    </a>
+                    <a href="#resultats-examens" class="border-l-4 border-amber-400 pl-3.5 group">
+                        <div class="text-lg sm:text-xl font-extrabold text-white group-hover:underline">100 % BTS CIEL &amp; GPME</div>
+                        <div class="text-xs text-blue-200 mt-0.5">83,33 % tous BTS confondus (40 admis / 48)</div>
+                    </a>
+                    <div class="border-l-4 border-emerald-400 pl-3.5">
+                        <div class="text-lg sm:text-xl font-extrabold text-white">600+ entreprises</div>
+                        <div class="text-xs text-blue-200 mt-0.5">Partenaires stages, alternance &amp; Taxe</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. EXPLORATEUR INTERACTIF "NOS FORMATIONS" -->
+    <section id="formations" class="py-16 sm:py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10">
+            <div>
+                <div class="text-xs font-extrabold uppercase tracking-wider text-dsfr-red">Offre de formation publique à Bar-le-Duc</div>
+                <h2 class="text-2xl sm:text-3xl font-extrabold text-dsfr-textMain mt-1">Nos Formations (Collège → Bac+3)</h2>
+                <p class="text-dsfr-textMuted mt-2 max-w-2xl text-sm sm:text-base">
+                    Sélectionnez un niveau d'études ou cliquez sur une formation pour afficher sa fiche détaillée (codes RNCP/diplôme, plateaux techniques, périodes de stage et débouchés) et télécharger la plaquette PDF.
+                </p>
+            </div>
+
+            <!-- Filtres DSFR par niveau -->
+            <div class="flex flex-wrap gap-2" role="tablist" aria-label="Filtrer les formations par niveau">
+                <button onclick="filterFormations('all')" data-filter="all" class="filter-btn px-4 py-2 rounded-md text-xs sm:text-sm font-bold bg-dsfr-blue text-white transition-colors">
+                    Tout voir (8)
+                </button>
+                <button onclick="filterFormations('college')" data-filter="college" class="filter-btn px-4 py-2 rounded-md text-xs sm:text-sm font-bold bg-white text-dsfr-textMain border border-dsfr-greyBorder hover:bg-dsfr-blueLight transition-colors">
+                    Collège
+                </button>
+                <button onclick="filterFormations('lycee')" data-filter="lycee" class="filter-btn px-4 py-2 rounded-md text-xs sm:text-sm font-bold bg-white text-dsfr-textMain border border-dsfr-greyBorder hover:bg-dsfr-blueLight transition-colors">
+                    Lycée Général &amp; Technologique
+                </button>
+                <button onclick="filterFormations('sup')" data-filter="sup" class="filter-btn px-4 py-2 rounded-md text-xs sm:text-sm font-bold bg-white text-dsfr-textMain border border-dsfr-greyBorder hover:bg-dsfr-blueLight transition-colors">
+                    Enseignement Supérieur Post-Bac
+                </button>
+            </div>
+        </div>
+
+        <!-- Résultat filtre / recherche -->
+        <div id="search-feedback" class="hidden mb-6 p-3.5 bg-dsfr-blueLight border-l-4 border-dsfr-blue rounded-r-md flex items-center justify-between text-xs sm:text-sm">
+            <span id="search-feedback-text" class="font-semibold text-dsfr-blue"></span>
+            <button onclick="resetFilters()" class="font-bold underline text-dsfr-blue hover:text-dsfr-blueHover">Réinitialiser</button>
+        </div>
+
+        <!-- Grille des 8 formations -->
+        <div id="formations-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            <!-- Généré dynamiquement en JS -->
+        </div>
+    </section>
+
+    <!-- 4. SECTION DÉDIÉE "ESPACE ENTREPRISES & PARTENAIRES" (VALORISATION DDFPT) -->
+    <section id="entreprises" class="py-16 sm:py-20 bg-white border-y border-dsfr-greyBorder">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10">
+                <div class="max-w-3xl">
+                    <div class="text-xs font-extrabold uppercase tracking-wider text-dsfr-red">Direction Déléguée aux Formations Professionnelles et Technologiques (DDFPT)</div>
+                    <h2 class="text-2xl sm:text-3xl font-extrabold text-dsfr-textMain mt-1">Espace Entreprises &amp; Partenaires</h2>
+                    <p class="text-dsfr-textMuted mt-2 text-sm sm:text-base leading-relaxed">
+                        Développez vos compétences locales en Meuse : affectez votre solde de taxe d'apprentissage sur <strong>SOLTÉA</strong>, déposez une offre de stage ou recrutez un alternant en BTS ou Bachelor.
+                    </p>
+                </div>
+
+                <!-- Onglets interactifs DSFR -->
+                <div class="flex flex-wrap gap-2 border-b border-dsfr-greyBorder pb-1">
+                    <button onclick="switchEnterpriseTab('taxe')" id="tab-btn-taxe" class="ent-tab-btn px-4 py-2.5 rounded-t-md text-xs sm:text-sm font-bold bg-dsfr-blue text-white transition-colors">
+                        1. Taxe d'apprentissage (SOLTÉA)
+                    </button>
+                    <button onclick="switchEnterpriseTab('stages')" id="tab-btn-stages" class="ent-tab-btn px-4 py-2.5 rounded-t-md text-xs sm:text-sm font-bold bg-dsfr-greyBg text-dsfr-textMain hover:bg-dsfr-blueLight transition-colors">
+                        2. Stages &amp; Alternance
+                    </button>
+                    <button onclick="switchEnterpriseTab('forums')" id="tab-btn-forums" class="ent-tab-btn px-4 py-2.5 rounded-t-md text-xs sm:text-sm font-bold bg-dsfr-greyBg text-dsfr-textMain hover:bg-dsfr-blueLight transition-colors">
+                        3. Relations École-Entreprise
+                    </button>
+                </div>
+            </div>
+
+            <!-- Panneau Onglet 1 : Taxe d'apprentissage SOLTÉA -->
+            <div id="ent-panel-taxe" class="ent-panel grid lg:grid-cols-12 gap-8 items-start">
+                <div class="lg:col-span-7 bg-dsfr-greyBg border border-dsfr-greyBorder rounded-lg p-6 sm:p-8 space-y-4">
+                    <div class="inline-flex items-center gap-2 bg-dsfr-blueLight text-dsfr-blue text-xs font-extrabold px-3 py-1 rounded">
+                        <i data-lucide="landmark" class="w-4 h-4"></i>
+                        <span>Habilitation Taxe d'Apprentissage • Solde 13 %</span>
+                    </div>
+                    <h3 class="text-xl font-extrabold text-dsfr-textMain">Investissez directement dans les équipements de nos élèves et étudiants meusiens</h3>
+                    <p class="text-sm text-dsfr-textMuted leading-relaxed">
+                        Votre versement via la plateforme nationale <strong>SOLTÉA</strong> finance concrètement le renouvellement de nos serveurs et laboratoires cybersécurité/réseaux (BTS CIEL-IR, BTS SIO), les logiciels professionnels de gestion et relation client (BTS NDRC, GPME, STMG) ainsi que les équipements scientifiques (STI2D, STL).
+                    </p>
+                    <div class="grid sm:grid-cols-2 gap-4 pt-2 text-xs sm:text-sm">
+                        <div class="bg-white p-4 rounded border border-dsfr-greyBorder">
+                            <div class="font-extrabold text-dsfr-blue">Établissement bénéficiaire</div>
+                            <div class="text-dsfr-textMain font-semibold mt-1">Cité scolaire Raymond Poincaré — Bar-le-Duc</div>
+                        </div>
+                        <div class="bg-white p-4 rounded border border-dsfr-greyBorder">
+                            <div class="font-extrabold text-dsfr-blue">Code UAI officiel</div>
+                            <div class="font-mono font-extrabold text-base text-dsfr-red mt-1">0550002D</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Guide d'affectation rapide SOLTÉA -->
+                <div class="lg:col-span-5 bg-white border-2 border-dsfr-blue rounded-lg p-6 space-y-4">
+                    <div class="text-xs font-extrabold uppercase tracking-wider text-dsfr-blue flex items-center gap-2">
+                        <i data-lucide="list-checks" class="w-4 h-4"></i>
+                        <span>Guide d'affectation en 3 étapes</span>
+                    </div>
+                    <ol class="space-y-3 text-xs sm:text-sm text-dsfr-textMain">
+                        <li class="flex gap-3">
+                            <span class="w-6 h-6 rounded-full bg-dsfr-blue text-white font-bold flex items-center justify-center shrink-0 text-xs">1</span>
+                            <span>Connectez-vous sur le portail national <strong>soltea.education.gouv.fr</strong> via Net-Entreprises.</span>
+                        </li>
+                        <li class="flex gap-3">
+                            <span class="w-6 h-6 rounded-full bg-dsfr-blue text-white font-bold flex items-center justify-center shrink-0 text-xs">2</span>
+                            <span>Recherchez l'établissement avec le code UAI <button onclick="copyUai()" class="font-mono font-bold bg-dsfr-blueLight text-dsfr-blue px-2 py-0.5 rounded underline">0550002D</button> (cliquez pour copier).</span>
+                        </li>
+                        <li class="flex gap-3">
+                            <span class="w-6 h-6 rounded-full bg-dsfr-blue text-white font-bold flex items-center justify-center shrink-0 text-xs">3</span>
+                            <span>Attribuez votre pourcentage (ou fléchez vers l'une de nos formations habilitées) et validez votre vœu.</span>
+                        </li>
+                    </ol>
+                    <div class="pt-3 border-t border-slate-200 flex flex-col sm:flex-row gap-2.5">
+                        <a href="https://www.soltea.education.gouv.fr/" target="_blank" rel="noopener" class="flex-1 bg-dsfr-red hover:bg-red-700 text-white font-bold text-xs py-3 px-4 rounded-md transition-colors text-center">
+                            Ouvrir SOLTÉA ↗
+                        </a>
+                        <button onclick="openContactModal('Taxe d’apprentissage SOLTÉA — Contact DDFPT')" class="flex-1 bg-dsfr-blue hover:bg-dsfr-blueHover text-white font-bold text-xs py-3 px-4 rounded-md transition-colors text-center">
+                            Contacter le bureau DDFPT
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Panneau Onglet 2 : Stages & Alternance -->
+            <div id="ent-panel-stages" class="ent-panel hidden grid lg:grid-cols-12 gap-8 items-start">
+                <div class="lg:col-span-6 bg-dsfr-greyBg border border-dsfr-greyBorder rounded-lg p-6 space-y-4">
+                    <h3 class="text-lg font-extrabold text-dsfr-textMain flex items-center gap-2">
+                        <i data-lucide="calendar-days" class="w-5 h-5 text-dsfr-blue"></i>
+                        <span>Calendrier annuel des stages &amp; alternances</span>
+                    </h3>
+                    <div class="space-y-3 text-xs sm:text-sm">
+                        <div class="bg-white p-3.5 rounded border border-dsfr-greyBorder flex flex-col sm:flex-row sm:justify-between gap-1">
+                            <div>
+                                <div class="font-bold text-dsfr-blue">BTS CIEL-IR (Informatique et Réseaux)</div>
+                                <div class="text-dsfr-textMuted text-xs">8 semaines de stage en 1re année (ou rythme 3j école / 2j entreprise en apprentissage) • Erasmus+ jusqu'à 1 900 €</div>
+                            </div>
+                            <span class="font-bold text-dsfr-textMain self-start sm:self-center bg-dsfr-blueLight px-2.5 py-1 rounded text-xs">8 sem. (1re année)</span>
+                        </div>
+                        <div class="bg-white p-3.5 rounded border border-dsfr-greyBorder flex flex-col sm:flex-row sm:justify-between gap-1">
+                            <div>
+                                <div class="font-bold text-dsfr-blue">BTS SIO (Options SLAM &amp; SISR)</div>
+                                <div class="text-dsfr-textMuted text-xs">10 à 12 semaines de stage sur 2 ans (ou rythme 3j école / 2j entreprise en apprentissage) • Erasmus+ jusqu'à 1 900 €</div>
+                            </div>
+                            <span class="font-bold text-dsfr-textMain self-start sm:self-center bg-dsfr-blueLight px-2.5 py-1 rounded text-xs">10 à 12 sem. (2 ans)</span>
+                        </div>
+                        <div class="bg-white p-3.5 rounded border border-dsfr-greyBorder flex flex-col sm:flex-row sm:justify-between gap-1">
+                            <div>
+                                <div class="font-bold text-dsfr-blue">BTS NDRC (Relation Client &amp; Digitalisation)</div>
+                                <div class="text-dsfr-textMuted text-xs">16 semaines de stage réparties sur les 2 années (ou rythme 3j école / 2j entreprise en apprentissage)</div>
+                            </div>
+                            <span class="font-bold text-dsfr-textMain self-start sm:self-center bg-dsfr-blueLight px-2.5 py-1 rounded text-xs">16 sem. (2 ans)</span>
+                        </div>
+                        <div class="bg-white p-3.5 rounded border-l-4 border-dsfr-red flex flex-col sm:flex-row sm:justify-between gap-1">
+                            <div>
+                                <div class="font-bold text-dsfr-red">BTS GPME &amp; Bachelor Banque-Assurance (CFA DIFCAM)</div>
+                                <div class="text-dsfr-textMuted text-xs">Contrat d'apprentissage rémunéré • Contact : Secrétariat BTS (03 29 45 32 00)</div>
+                            </div>
+                            <span class="font-bold text-dsfr-red self-start sm:self-center bg-red-50 px-2.5 py-1 rounded text-xs">Alternance</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Formulaire interactif de dépôt d'offre de stage / apprentissage -->
+                <div class="lg:col-span-6 bg-white border border-dsfr-greyBorder rounded-lg p-6 shadow-sm">
+                    <h3 class="text-lg font-extrabold text-dsfr-textMain mb-1">Déposer une offre de stage ou d'alternance</h3>
+                    <p class="text-xs text-dsfr-textMuted mb-4">Votre proposition est transmise immédiatement au DDFPT et aux équipes pédagogiques concernées.</p>
+                    <form onsubmit="submitOfferForm(event)" class="space-y-3 text-xs sm:text-sm">
+                        <div class="grid sm:grid-cols-2 gap-3">
+                            <div>
+                                <label class="block font-bold mb-1">Entreprise / Organisme *</label>
+                                <input type="text" required placeholder="Raison sociale" class="w-full px-3 py-2 bg-dsfr-greyBg border-b-2 border-dsfr-blue rounded-t">
+                            </div>
+                            <div>
+                                <label class="block font-bold mb-1">Filière visée *</label>
+                                <select class="w-full px-3 py-2 bg-dsfr-greyBg border-b-2 border-dsfr-blue rounded-t">
+                                    <option>BTS CIEL-IR (Informatique &amp; Réseaux)</option>
+                                    <option>BTS SIO (SLAM / SISR)</option>
+                                    <option>BTS NDRC (Relation Client)</option>
+                                    <option>BTS GPME (Alternance PME)</option>
+                                    <option>Bachelor Banque-Assurance (Alternance)</option>
+                                    <option>Stage d'observation Lycée / Collège</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="grid sm:grid-cols-2 gap-3">
+                            <div>
+                                <label class="block font-bold mb-1">Contact RH / Tuteur *</label>
+                                <input type="text" required placeholder="Nom, fonction" class="w-full px-3 py-2 bg-dsfr-greyBg border-b-2 border-dsfr-blue rounded-t">
+                            </div>
+                            <div>
+                                <label class="block font-bold mb-1">E-mail ou téléphone *</label>
+                                <input type="text" required placeholder="rh@entreprise.fr" class="w-full px-3 py-2 bg-dsfr-greyBg border-b-2 border-dsfr-blue rounded-t">
+                            </div>
+                        </div>
+                        <div>
+                            <label class="block font-bold mb-1">Intitulé de la mission &amp; période *</label>
+                            <textarea rows="2" required placeholder="Décrivez brièvement le poste ou la mission proposée..." class="w-full px-3 py-2 bg-dsfr-greyBg border-b-2 border-dsfr-blue rounded-t"></textarea>
+                        </div>
+                        <button type="submit" class="w-full bg-dsfr-blue hover:bg-dsfr-blueHover text-white font-bold py-3 px-4 rounded-md transition-colors">
+                            Transmettre l'offre au service DDFPT
+                        </button>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Panneau Onglet 3 : Relations École-Entreprise -->
+            <div id="ent-panel-forums" class="ent-panel hidden grid md:grid-cols-3 gap-6">
+                <div class="bg-dsfr-greyBg border border-dsfr-greyBorder rounded-lg p-6 space-y-3">
+                    <div class="w-10 h-10 rounded bg-dsfr-blue text-white flex items-center justify-center">
+                        <i data-lucide="users" class="w-5 h-5"></i>
+                    </div>
+                    <h3 class="font-extrabold text-base text-dsfr-textMain">Job Dating Alternance &amp; Stages</h3>
+                    <p class="text-xs sm:text-sm text-dsfr-textMuted leading-relaxed">
+                        Rencontrez nos candidats en entretiens individuels de 15 minutes au sein de l'établissement pour recruter vos futurs apprentis (BTS GPME, Bachelor Banque) ou stagiaires.
+                    </p>
+                    <button onclick="openContactModal('Inscription Job Dating Entreprises')" class="text-xs font-bold text-dsfr-blue underline">Réserver un stand entreprise →</button>
+                </div>
+                <div class="bg-dsfr-greyBg border border-dsfr-greyBorder rounded-lg p-6 space-y-3">
+                    <div class="w-10 h-10 rounded bg-dsfr-blue text-white flex items-center justify-center">
+                        <i data-lucide="award" class="w-5 h-5"></i>
+                    </div>
+                    <h3 class="font-extrabold text-base text-dsfr-textMain">Participation aux jurys d'examens</h3>
+                    <p class="text-xs sm:text-sm text-dsfr-textMuted leading-relaxed">
+                        Rejoignez les commissions d'évaluation des épreuves professionnelles de BTS et partagez votre regard de praticien sur les projets de nos étudiants.
+                    </p>
+                    <button onclick="openContactModal('Candidature jury professionnel BTS')" class="text-xs font-bold text-dsfr-blue underline">Se proposer comme membre de jury →</button>
+                </div>
+                <div class="bg-dsfr-greyBg border border-dsfr-greyBorder rounded-lg p-6 space-y-3">
+                    <div class="w-10 h-10 rounded bg-dsfr-blue text-white flex items-center justify-center">
+                        <i data-lucide="factory" class="w-5 h-5"></i>
+                    </div>
+                    <h3 class="font-extrabold text-base text-dsfr-textMain">Visites de sites &amp; conférences métiers</h3>
+                    <p class="text-xs sm:text-sm text-dsfr-textMuted leading-relaxed">
+                        Faites découvrir les métiers techniques, numériques et tertiaires de votre entreprise à nos lycéens et étudiants pour susciter des vocations sur le territoire meusien.
+                    </p>
+                    <button onclick="openContactModal('Organisation visite d’entreprise / intervention')" class="text-xs font-bold text-dsfr-blue underline">Organiser une rencontre →</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. ACTUALITÉS & TEMPS FORTS + RÉSULTATS AUX EXAMENS + FAQ -->
+    <section id="vie-scolaire" class="py-16 sm:py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-16">
+
+        <!-- Grille 3 cartes DSFR : Actualités & Temps forts -->
+        <div>
+            <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
+                <div>
+                    <div class="text-xs font-extrabold uppercase tracking-wider text-dsfr-red">Vie de la Cité scolaire</div>
+                    <h2 class="text-2xl sm:text-3xl font-extrabold text-dsfr-textMain mt-1">Actualités &amp; Temps forts</h2>
+                </div>
+                <button onclick="openMbnModal()" class="text-sm font-bold text-dsfr-blue hover:underline inline-flex items-center gap-1.5">
+                    <span>Toutes les actualités sur MBN</span>
+                    <i data-lucide="external-link" class="w-4 h-4"></i>
+                </button>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-6">
+                <article class="bg-white border border-dsfr-greyBorder border-b-4 border-b-dsfr-blue rounded-md overflow-hidden flex flex-col justify-between hover:shadow-md transition-shadow">
+                    <div>
+                        <div class="bg-dsfr-blue p-5 text-white flex justify-between items-center">
+                            <span class="bg-white text-dsfr-blue text-[11px] font-extrabold uppercase px-2.5 py-0.5 rounded">Enseignement Supérieur</span>
+                            <i data-lucide="graduation-cap" class="w-6 h-6 opacity-80"></i>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-lg font-extrabold text-dsfr-textMain mb-2">Remise des diplômes — Session 2026</h3>
+                            <p class="text-sm text-dsfr-textMuted leading-relaxed">
+                                Célébration de la réussite de nos promotions (97,4 % au Baccalauréat et 83,33 % en BTS lors de la session 2026, avec 100 % de réussite en BTS CIEL-IR, BTS GPME et Bac STL) en présence des équipes pédagogiques et des tuteurs d'entreprises.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="px-6 py-3.5 bg-dsfr-greyBg border-t border-dsfr-greyBorder flex justify-between items-center text-xs">
+                        <span class="font-medium text-dsfr-textMuted">Session 2026</span>
+                        <a href="#resultats-examens" class="font-bold text-dsfr-blue hover:underline">Voir le palmarès 2026 →</a>
+                    </div>
+                </article>
+
+                <article class="bg-white border border-dsfr-greyBorder border-b-4 border-b-dsfr-blue rounded-md overflow-hidden flex flex-col justify-between hover:shadow-md transition-shadow">
+                    <div>
+                        <div class="bg-dsfr-blue p-5 text-white flex justify-between items-center">
+                            <span class="bg-white text-dsfr-blue text-[11px] font-extrabold uppercase px-2.5 py-0.5 rounded">Ouverture Européenne</span>
+                            <i data-lucide="globe" class="w-6 h-6 opacity-80"></i>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-lg font-extrabold text-dsfr-textMain mb-2">Mobilité Erasmus+ en BTS</h3>
+                            <p class="text-sm text-dsfr-textMuted leading-relaxed">
+                                Possibilité de réaliser son stage professionnel à l'étranger dans le cadre du programme Erasmus+ avec des aides à la mobilité européenne pouvant atteindre <strong>1 900 €</strong>.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="px-6 py-3.5 bg-dsfr-greyBg border-t border-dsfr-greyBorder flex justify-between items-center text-xs">
+                        <span class="font-medium text-dsfr-textMuted">BTS CIEL, SIO &amp; NDRC</span>
+                        <a href="#formations" onclick="filterFormations('sup')" class="font-bold text-dsfr-blue hover:underline">Découvrir les BTS →</a>
+                    </div>
+                </article>
+
+                <article class="bg-white border border-dsfr-greyBorder border-b-4 border-b-dsfr-red rounded-md overflow-hidden flex flex-col justify-between hover:shadow-md transition-shadow">
+                    <div>
+                        <div class="bg-dsfr-red p-5 text-white flex justify-between items-center">
+                            <span class="bg-white text-dsfr-red text-[11px] font-extrabold uppercase px-2.5 py-0.5 rounded">Partenariat Entreprises</span>
+                            <i data-lucide="briefcase" class="w-6 h-6 opacity-80"></i>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-lg font-extrabold text-dsfr-textMain mb-2">Taxe d'apprentissage SOLTÉA</h3>
+                            <p class="text-sm text-dsfr-textMuted leading-relaxed">
+                                Soutenez l'équipement de nos plateaux techniques informatiques, scientifiques et tertiaires à Bar-le-Duc grâce au code UAI <strong>0550002D</strong>.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="px-6 py-3.5 bg-dsfr-greyBg border-t border-dsfr-greyBorder flex justify-between items-center text-xs">
+                        <span class="font-medium text-dsfr-textMuted">Bureau DDFPT</span>
+                        <a href="#entreprises" class="font-bold text-dsfr-blue hover:underline">Accéder au guide SOLTÉA →</a>
+                    </div>
+                </article>
+            </div>
+        </div>
+
+        <!-- TABLEAU OFFICIEL DES RÉSULTATS AUX EXAMENS (SESSIONS 2026 & 2025) -->
+        <div id="resultats-examens" class="bg-white border border-dsfr-greyBorder border-t-4 border-t-dsfr-blue rounded-lg p-6 sm:p-8 shadow-xs scroll-mt-28">
+            <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-4 mb-6">
+                <div>
+                    <div class="inline-flex items-center gap-2 text-xs font-extrabold uppercase tracking-wider text-dsfr-red">
+                        <i data-lucide="award" class="w-4 h-4"></i>
+                        <span id="results-session-kicker">Palmarès officiel — Session 2026</span>
+                    </div>
+                    <h3 id="results-session-heading" class="text-xl sm:text-2xl font-extrabold text-dsfr-textMain mt-1">Résultats aux examens — Session 2026</h3>
+                    <p class="text-xs sm:text-sm text-dsfr-textMuted mt-1">
+                        Synthèse complète des taux de réussite et mentions par diplôme, série et filière à la Cité scolaire Raymond Poincaré.
+                    </p>
+                </div>
+
+                <!-- Sélecteur de session (2026 / 2025) + Filtres rapides -->
+                <div class="flex flex-col sm:items-end gap-2.5">
+                    <div class="inline-flex items-center bg-dsfr-greyBg border border-dsfr-greyBorder rounded-md p-1" role="group" aria-label="Choisir la session d'examen">
+                        <button onclick="switchResultsSession('2026')" id="session-btn-2026" class="px-3.5 py-1.5 rounded text-xs font-extrabold bg-dsfr-red text-white transition-colors">
+                            Session 2026
+                        </button>
+                        <button onclick="switchResultsSession('2025')" id="session-btn-2025" class="px-3.5 py-1.5 rounded text-xs font-bold text-dsfr-textMain hover:bg-white transition-colors">
+                            Session 2025
+                        </button>
+                    </div>
+                    <div class="flex flex-wrap gap-2" role="tablist" aria-label="Filtrer les résultats par diplôme">
+                        <button onclick="filterResultsTable('all')" data-res-filter="all" class="res-filter-btn px-3.5 py-2 rounded text-xs font-bold bg-dsfr-blue text-white transition-colors">
+                            Tous les diplômes
+                        </button>
+                        <button onclick="filterResultsTable('dnb')" data-res-filter="dnb" class="res-filter-btn px-3.5 py-2 rounded text-xs font-bold bg-dsfr-greyBg text-dsfr-textMain border border-dsfr-greyBorder hover:bg-dsfr-blueLight transition-colors">
+                            Brevet (DNB)
+                        </button>
+                        <button onclick="filterResultsTable('bac')" data-res-filter="bac" class="res-filter-btn px-3.5 py-2 rounded text-xs font-bold bg-dsfr-greyBg text-dsfr-textMain border border-dsfr-greyBorder hover:bg-dsfr-blueLight transition-colors">
+                            Baccalauréats
+                        </button>
+                        <button onclick="filterResultsTable('bts')" data-res-filter="bts" class="res-filter-btn px-3.5 py-2 rounded text-xs font-bold bg-dsfr-greyBg text-dsfr-textMain border border-dsfr-greyBorder hover:bg-dsfr-blueLight transition-colors">
+                            BTS
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Cartes de synthèse chiffrée dynamiques (2026 / 2025) -->
+            <div id="results-summary-cards" class="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-6">
+                <!-- Injecté dynamiquement en JS -->
+            </div>
+
+            <!-- Tableau responsive DSFR -->
+            <div class="overflow-x-auto border border-dsfr-greyBorder rounded-md">
+                <table class="w-full text-left border-collapse text-xs sm:text-sm">
+                    <thead>
+                        <tr class="bg-dsfr-blue text-white">
+                            <th class="py-3.5 px-4 font-extrabold">Examen / Filière</th>
+                            <th class="py-3.5 px-3 font-extrabold text-center">Présents</th>
+                            <th class="py-3.5 px-3 font-extrabold text-center">Admis</th>
+                            <th class="py-3.5 px-4 font-extrabold text-center">% reçus</th>
+                            <th class="py-3.5 px-4 font-extrabold">Mentions et distinctions</th>
+                        </tr>
+                    </thead>
+                    <tbody id="results-table-tbody" class="divide-y divide-dsfr-greyBorder">
+                        <!-- Injecté dynamiquement en JS selon la session choisie -->
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <!-- FAQ SEO & ORIENTATION -->
+        <div id="faq-seo" class="bg-white border border-dsfr-greyBorder rounded-lg p-6 sm:p-8 scroll-mt-28">
+            <div class="mb-6">
+                <div class="text-xs font-extrabold uppercase tracking-wider text-dsfr-red">Informations pratiques</div>
+                <h3 class="text-xl sm:text-2xl font-extrabold text-dsfr-textMain mt-1">Questions fréquentes (Orientation, Parcoursup, Internat &amp; Entreprises)</h3>
+            </div>
+            <div class="space-y-3">
+                <details class="bg-dsfr-greyBg border border-dsfr-greyBorder rounded-md p-4">
+                    <summary class="font-bold text-sm text-dsfr-blue cursor-pointer">Comment candidater en BTS (CIEL, SIO, NDRC, GPME) ou Bachelor à Bar-le-Duc ?</summary>
+                    <p class="text-xs sm:text-sm text-dsfr-textMuted mt-2 leading-relaxed">
+                        Les candidatures en 1re année de BTS s'effectuent en ligne sur la plateforme nationale <strong>Parcoursup</strong> (www.parcoursup.fr). Pour le Bachelor Bancassurance (en alternance avec le CFA DIFCAM) ou pour un accompagnement sur votre dossier, contactez le Secrétariat BTS au <strong>03 29 45 32 00</strong>.
+                    </p>
+                </details>
+                <details class="bg-dsfr-greyBg border border-dsfr-greyBorder rounded-md p-4">
+                    <summary class="font-bold text-sm text-dsfr-blue cursor-pointer">Comment effectuer un mini-stage ou une journée d'immersion avant de choisir son orientation ?</summary>
+                    <p class="text-xs sm:text-sm text-dsfr-textMuted mt-2 leading-relaxed">
+                        Les collégiens de 3e et lycéens de Terminale peuvent suivre des cours en immersion au sein de nos séries technologiques (STMG, STI2D, STL) ou de nos sections de BTS. Cliquez sur « Demander un mini-stage » ou contactez le bureau DDFPT pour convenir d'une date.
+                    </p>
+                </details>
+                <details class="bg-dsfr-greyBg border border-dsfr-greyBorder rounded-md p-4">
+                    <summary class="font-bold text-sm text-dsfr-blue cursor-pointer">L'internat de la Cité scolaire accueille-t-il les étudiants de BTS ?</summary>
+                    <p class="text-xs sm:text-sm text-dsfr-textMuted mt-2 leading-relaxed">
+                        Oui, l'internat mixte accueille les élèves du secondaire ainsi que les étudiants post-bac (sous réserve des places disponibles) du lundi au vendredi, à proximité immédiate de la gare SNCF de Bar-le-Duc (liaisons directes Nancy, Metz, Reims, Paris).
+                    </p>
+                </details>
+                <details class="bg-dsfr-greyBg border border-dsfr-greyBorder rounded-md p-4">
+                    <summary class="font-bold text-sm text-dsfr-blue cursor-pointer">Comment affecter le solde de la taxe d'apprentissage via SOLTÉA ?</summary>
+                    <p class="text-xs sm:text-sm text-dsfr-textMuted mt-2 leading-relaxed">
+                        Sur <strong>soltea.education.gouv.fr</strong>, recherchez la Cité scolaire Raymond Poincaré de Bar-le-Duc grâce à son code UAI officiel : <strong>0550002D</strong>.
+                    </p>
+                </details>
+            </div>
+        </div>
+
+        <!-- Accès rapides Vie de l'établissement (4 tuiles DSFR) -->
+        <div class="bg-white border border-dsfr-greyBorder rounded-lg p-6 sm:p-8">
+            <h3 class="text-lg font-extrabold text-dsfr-textMain mb-5 flex items-center gap-2">
+                <span class="w-1.5 h-6 bg-dsfr-red inline-block"></span>
+                <span>Accès rapides — Vie de l'établissement</span>
+            </h3>
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
+                <button onclick="openInfoToast('Horaires d’ouverture : lundi au vendredi de 7h45 à 18h00 (cours de 8h00 à 17h30, mercredi jusqu’à 12h00).')" class="p-4 bg-dsfr-greyBg hover:bg-dsfr-blueLight border border-dsfr-greyBorder rounded-md text-left transition-colors group">
+                    <div class="flex items-center justify-between mb-2">
+                        <i data-lucide="clock" class="w-5 h-5 text-dsfr-blue"></i>
+                        <i data-lucide="arrow-right" class="w-4 h-4 text-dsfr-blue opacity-0 group-hover:opacity-100 transition-opacity"></i>
+                    </div>
+                    <div class="font-bold text-sm text-dsfr-textMain">Horaires &amp; Règlement</div>
+                    <div class="text-xs text-dsfr-textMuted mt-1">Organisation des cours et accueil</div>
+                </button>
+
+                <button onclick="openInfoToast('Restauration scolaire self-service sur place et internat mixte accueillant lycéens et étudiants post-bac.')" class="p-4 bg-dsfr-greyBg hover:bg-dsfr-blueLight border border-dsfr-greyBorder rounded-md text-left transition-colors group">
+                    <div class="flex items-center justify-between mb-2">
+                        <i data-lucide="utensils" class="w-5 h-5 text-dsfr-blue"></i>
+                        <i data-lucide="arrow-right" class="w-4 h-4 text-dsfr-blue opacity-0 group-hover:opacity-100 transition-opacity"></i>
+                    </div>
+                    <div class="font-bold text-sm text-dsfr-textMain">Restauration &amp; Internat</div>
+                    <div class="text-xs text-dsfr-textMuted mt-1">Demi-pension, hébergement et tarifs</div>
+                </button>
+
+                <a href="#resultats-examens" class="p-4 bg-dsfr-greyBg hover:bg-dsfr-blueLight border border-dsfr-greyBorder rounded-md text-left transition-colors group block">
+                    <div class="flex items-center justify-between mb-2">
+                        <i data-lucide="bar-chart-3" class="w-5 h-5 text-dsfr-blue"></i>
+                        <i data-lucide="arrow-down" class="w-4 h-4 text-dsfr-blue"></i>
+                    </div>
+                    <div class="font-bold text-sm text-dsfr-textMain">Résultats aux examens 2026</div>
+                    <div class="text-xs text-dsfr-textMuted mt-1">97,4 % Bac • 81,25 % DNB • 83,33 % BTS</div>
+                </a>
+
+                <button onclick="openInfoToast('Consultations et marchés publics de l’EPLE publiés sur la plateforme PLACE (marches-publics.gouv.fr).')" class="p-4 bg-dsfr-greyBg hover:bg-dsfr-blueLight border border-dsfr-greyBorder rounded-md text-left transition-colors group">
+                    <div class="flex items-center justify-between mb-2">
+                        <i data-lucide="file-text" class="w-5 h-5 text-dsfr-blue"></i>
+                        <i data-lucide="arrow-right" class="w-4 h-4 text-dsfr-blue opacity-0 group-hover:opacity-100 transition-opacity"></i>
+                    </div>
+                    <div class="font-bold text-sm text-dsfr-textMain">Marchés publics</div>
+                    <div class="text-xs text-dsfr-textMuted mt-1">Consultations et profil d'acheteur</div>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- PIED DE PAGE INSTITUTIONNEL OFFICIEL (DSFR : RÉPUBLIQUE FRANÇAISE / ACADÉMIE DE NANCY-METZ / GRAND EST) -->
+    <footer id="etablissement" class="bg-white border-t-2 border-dsfr-blue text-dsfr-textMain">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+            <div class="grid md:grid-cols-12 gap-8 pb-10 border-b border-dsfr-greyBorder">
+                <!-- Bloc-marque État + Académie + Logo Lycée -->
+                <div class="md:col-span-5 space-y-4">
+                    <div class="flex items-start gap-4">
+                        <div class="border-l-4 border-dsfr-red pl-3 shrink-0">
+                            <div class="text-xs font-extrabold uppercase leading-none">République<br>Française</div>
+                            <div class="mt-1.5 pt-1 border-t border-slate-200 text-[10px] font-bold text-dsfr-blue">
+                                Académie de Nancy-Metz<br>
+                                <span class="text-slate-500 font-medium">Région Académique Grand Est</span>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <div class="w-12 h-12 shrink-0 rounded bg-white border border-slate-200 p-1 flex items-center justify-center">
+                                <svg viewBox="0 0 140 130" class="w-full h-full" aria-hidden="true">
+                                    <circle cx="62" cy="56" r="44" fill="#F6B8A3" fill-opacity="0.88"/>
+                                    <rect x="64" y="54" width="66" height="66" fill="#A9E2F8" fill-opacity="0.95"/>
+                                    <g fill="none" stroke="#161616" stroke-width="2.4">
+                                        <rect x="18" y="28" width="14" height="92"/>
+                                        <path d="M38,118 V68 A26,26 0 0,1 90,68 V118"/>
+                                    </g>
+                                </svg>
+                            </div>
+                            <div>
+                                <div class="font-extrabold text-sm text-dsfr-textMain">Cité scolaire Raymond Poincaré</div>
+                                <div class="text-xs text-dsfr-textMuted mt-1">
+                                    Place Raymond Poincaré — BP 40529<br>
+                                    55012 Bar-le-Duc Cedex
+                                </div>
+                                <div class="text-xs font-mono font-bold text-dsfr-blue mt-1.5">UAI : 0550002D • Tél. : 03 29 79 15 44</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Liens institutionnels officiels -->
+                <div class="md:col-span-4 space-y-2 text-xs">
+                    <div class="font-extrabold uppercase tracking-wider text-dsfr-textMain mb-2">Sites publics de référence</div>
+                    <ul class="space-y-2 font-bold text-dsfr-textMain">
+                        <li><a href="https://www.education.gouv.fr" target="_blank" rel="noopener" class="hover:text-dsfr-blue underline">education.gouv.fr</a></li>
+                        <li><a href="https://www.ac-nancy-metz.fr" target="_blank" rel="noopener" class="hover:text-dsfr-blue underline">ac-nancy-metz.fr</a></li>
+                        <li><a href="https://www.parcoursup.gouv.fr" target="_blank" rel="noopener" class="hover:text-dsfr-blue underline">parcoursup.gouv.fr</a></li>
+                        <li><a href="https://www.soltea.education.gouv.fr" target="_blank" rel="noopener" class="hover:text-dsfr-blue underline">soltea.education.gouv.fr</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact direct -->
+                <div class="md:col-span-3 space-y-3 text-xs">
+                    <div class="font-extrabold uppercase tracking-wider text-dsfr-textMain">Contact établissement</div>
+                    <p class="text-dsfr-textMuted leading-relaxed">
+                        Secrétariat de direction, vie scolaire et bureau DDFPT (stages, apprentissage, taxe).
+                    </p>
+                    <button onclick="openContactModal('Contact Secrétariat / DDFPT')" class="inline-flex items-center gap-2 bg-dsfr-blue hover:bg-dsfr-blueHover text-white font-bold px-4 py-2.5 rounded-md transition-colors">
+                        <i data-lucide="mail" class="w-3.5 h-3.5"></i>
+                        <span>Nous écrire</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Mentions obligatoires RGAA / État -->
+            <div class="pt-6 flex flex-wrap items-center justify-between gap-4 text-xs text-dsfr-textMuted">
+                <div class="flex flex-wrap items-center gap-x-4 gap-y-2">
+                    <button onclick="openInfoToast('Accessibilité : totalement conforme au Référentiel Général d’Amélioration de l’Accessibilité (RGAA 4.1).')" class="hover:text-dsfr-blue underline">Accessibilité : totalement conforme (RGAA)</button>
+                    <span>|</span>
+                    <button onclick="openInfoToast('Directeur de publication : M. le Proviseur de la Cité scolaire Raymond Poincaré de Bar-le-Duc.')" class="hover:text-dsfr-blue underline">Mentions légales</button>
+                    <span>|</span>
+                    <button onclick="openInfoToast('Données personnelles traitées conformément au RGPD sous la responsabilité de l’Académie de Nancy-Metz.')" class="hover:text-dsfr-blue underline">Données personnelles &amp; Cookies</button>
+                </div>
+                <div>
+                    Sauf mention contraire, tous les contenus de ce site sont sous licence <span class="underline">etalab-2.0</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- MODALE : FICHE FORMATION STANDARDISÉE -->
+    <div id="formation-modal" class="fixed inset-0 z-50 hidden overflow-y-auto bg-slate-950/70 backdrop-blur-xs p-4 sm:p-6 flex items-center justify-center">
+        <div class="bg-white rounded-lg max-w-3xl w-full shadow-2xl border-t-4 border-dsfr-blue overflow-hidden">
+            <div class="bg-dsfr-greyBg px-6 py-5 border-b border-dsfr-greyBorder flex justify-between items-start gap-4">
+                <div>
+                    <span id="modal-badge" class="inline-block text-[11px] font-extrabold uppercase tracking-wider bg-dsfr-blue text-white px-2.5 py-0.5 rounded mb-2">Niveau</span>
+                    <h3 id="modal-title" class="text-xl sm:text-2xl font-extrabold text-dsfr-textMain">Titre de la formation</h3>
+                    <p id="modal-subtitle" class="text-xs sm:text-sm text-dsfr-textMuted mt-1">Sous-titre</p>
+                </div>
+                <button onclick="closeFormationModal()" aria-label="Fermer la fiche" class="p-2 rounded border border-dsfr-greyBorder bg-white hover:bg-dsfr-blueLight text-dsfr-blue">
+                    <i data-lucide="x" class="w-5 h-5"></i>
+                </button>
+            </div>
+
+            <div class="p-6 space-y-5 max-h-[72vh] overflow-y-auto text-sm">
+                <!-- En bref -->
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 bg-dsfr-blueLight/60 p-4 rounded border border-dsfr-blue/20">
+                    <div>
+                        <div class="text-[11px] font-extrabold uppercase text-dsfr-blue">Durée / Niveau</div>
+                        <div id="modal-duree" class="font-bold text-dsfr-textMain mt-0.5">—</div>
+                    </div>
+                    <div>
+                        <div class="text-[11px] font-extrabold uppercase text-dsfr-blue">Code RNCP / Diplôme</div>
+                        <div id="modal-rncp" class="font-mono font-bold text-dsfr-textMain mt-0.5">—</div>
+                    </div>
+                    <div>
+                        <div class="text-[11px] font-extrabold uppercase text-dsfr-blue">Admission &amp; Statut</div>
+                        <div id="modal-statut" class="font-bold text-dsfr-textMain mt-0.5">—</div>
+                    </div>
+                </div>
+
+                <!-- Encart Résultats officiels Session 2026 sur la formation concernée -->
+                <div id="modal-results-box" class="hidden p-3.5 bg-emerald-50 border-l-4 border-emerald-600 rounded-r flex flex-wrap items-center justify-between gap-2 text-xs">
+                    <div class="flex items-center gap-2 text-emerald-950">
+                        <i data-lucide="award" class="w-4 h-4 text-emerald-700 shrink-0"></i>
+                        <span id="modal-results-text" class="font-bold"></span>
+                    </div>
+                    <a href="#resultats-examens" onclick="closeFormationModal()" class="font-extrabold text-dsfr-blue underline">Détail session 2026 →</a>
+                </div>
+
+                <div>
+                    <h4 class="font-extrabold text-dsfr-textMain text-base mb-1.5 flex items-center gap-2">
+                        <span class="w-1 h-4 bg-dsfr-blue inline-block"></span>
+                        <span>Contenus, enseignements &amp; compétences</span>
+                    </h4>
+                    <p id="modal-competences" class="text-dsfr-textMuted leading-relaxed"></p>
+                </div>
+
+                <div>
+                    <h4 class="font-extrabold text-dsfr-textMain text-base mb-1.5 flex items-center gap-2">
+                        <span class="w-1 h-4 bg-dsfr-red inline-block"></span>
+                        <span>Stages en entreprise &amp; Alternance</span>
+                    </h4>
+                    <p id="modal-stages" class="text-dsfr-textMuted leading-relaxed"></p>
+                </div>
+
+                <div>
+                    <h4 class="font-extrabold text-dsfr-textMain text-base mb-1.5 flex items-center gap-2">
+                        <span class="w-1 h-4 bg-emerald-600 inline-block"></span>
+                        <span>Poursuites d'études &amp; Débouchés métiers</span>
+                    </h4>
+                    <p id="modal-debouches" class="text-dsfr-textMuted leading-relaxed"></p>
+                </div>
+
+                <div>
+                    <h4 class="font-extrabold text-dsfr-textMain text-base mb-1.5 flex items-center gap-2">
+                        <span class="w-1 h-4 bg-amber-500 inline-block"></span>
+                        <span>Conditions d'admission &amp; Contact Secrétariat</span>
+                    </h4>
+                    <p id="modal-admission" class="text-dsfr-textMuted leading-relaxed"></p>
+                    <div id="modal-contact-box" class="mt-3 p-3.5 bg-dsfr-greyBg border-l-4 border-dsfr-blue rounded-r text-xs text-dsfr-textMain"></div>
+                </div>
+            </div>
+
+            <div class="bg-dsfr-greyBg px-6 py-4 border-t border-dsfr-greyBorder flex flex-col sm:flex-row justify-between items-center gap-3">
+                <div class="flex flex-wrap items-center gap-3">
+                    <button id="modal-pdf-btn" class="inline-flex items-center gap-2 px-4 py-2.5 rounded bg-dsfr-red hover:bg-red-700 text-white font-bold text-xs shadow-xs transition-colors">
+                        <i data-lucide="file-down" class="w-4 h-4"></i>
+                        <span id="modal-pdf-btn-label">Télécharger le document original (PDF)</span>
+                    </button>
+                    <button id="modal-viewer-btn" class="hidden inline-flex items-center gap-2 px-4 py-2.5 rounded bg-slate-800 hover:bg-slate-900 text-white font-bold text-xs shadow-xs transition-colors">
+                        <i data-lucide="eye" class="w-4 h-4"></i>
+                        <span>Aperçu original</span>
+                    </button>
+                    <a href="https://www.parcoursup.fr" target="_blank" rel="noopener" class="text-xs font-bold text-dsfr-blue underline">
+                        Parcoursup ↗
+                    </a>
+                </div>
+                <div class="flex gap-2.5 w-full sm:w-auto">
+                    <button onclick="closeFormationModal()" class="flex-1 sm:flex-none px-4 py-2.5 rounded border border-dsfr-greyBorder bg-white text-dsfr-textMain font-bold text-xs hover:bg-slate-100">
+                        Fermer
+                    </button>
+                    <button id="modal-contact-btn" class="flex-1 sm:flex-none px-4 py-2.5 rounded bg-dsfr-blue hover:bg-dsfr-blueHover text-white font-bold text-xs">
+                        Contacter le secrétariat
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- MODALE : VISIONNEUSE DU DOCUMENT ORIGINAL (CÔTE À CÔTE, PLEIN ÉCRAN / ZOOM A4, PAGE PAR PAGE) -->
+    <div id="original-doc-modal" class="fixed inset-0 z-50 hidden overflow-y-auto bg-slate-950/85 backdrop-blur-xs p-2 sm:p-5 flex items-center justify-center">
+        <div id="viewer-dialog-box" class="bg-slate-900 text-white rounded-lg max-w-6xl w-full shadow-2xl border border-slate-700 overflow-hidden transition-all">
+            <div class="bg-slate-800 px-4 sm:px-6 py-3.5 border-b border-slate-700 flex flex-wrap items-center justify-between gap-3">
+                <div class="flex items-center gap-2.5">
+                    <span class="bg-dsfr-red text-white text-[10px] font-extrabold uppercase px-2 py-0.5 rounded">Affiche / Plaquette d'origine</span>
+                    <span id="viewer-filename" class="font-mono text-xs sm:text-sm font-bold text-slate-100">plaquette.pdf</span>
+                </div>
+
+                <div class="flex flex-wrap items-center gap-2">
+                    <div id="viewer-layout-modes" class="flex items-center bg-slate-950 rounded p-1 text-xs font-bold border border-slate-700">
+                        <button id="viewer-mode-side" onclick="switchViewerMode('side')" class="px-2.5 py-1 rounded bg-dsfr-blue text-white inline-flex items-center gap-1.5" title="Afficher le Recto et le Verso simultanément">
+                            <i data-lucide="columns-2" class="w-3.5 h-3.5"></i>
+                            <span class="hidden sm:inline">Côte à côte (Recto + Verso)</span>
+                            <span class="sm:hidden">Recto+Verso</span>
+                        </button>
+                        <button id="viewer-mode-single" onclick="switchViewerMode('single')" class="px-2.5 py-1 rounded text-slate-300 hover:text-white inline-flex items-center gap-1.5" title="Afficher page par page">
+                            <i data-lucide="file" class="w-3.5 h-3.5"></i>
+                            <span>Page par page</span>
+                        </button>
+                    </div>
+
+                    <div id="viewer-page-tabs" class="hidden flex items-center bg-slate-950 rounded p-1 text-xs font-bold border border-slate-700">
+                        <button id="viewer-tab-p1" onclick="switchViewerPage(1)" class="px-2.5 py-1 rounded bg-dsfr-blue text-white">Page 1 (Recto)</button>
+                        <button id="viewer-tab-p2" onclick="switchViewerPage(2)" class="px-2.5 py-1 rounded text-slate-300 hover:text-white">Page 2 (Verso)</button>
+                    </div>
+
+                    <button id="viewer-zoom-btn" onclick="toggleViewerFullscreenZoom()" class="inline-flex items-center gap-1.5 bg-slate-700 hover:bg-slate-600 text-white text-xs font-bold px-3 py-2 rounded transition-colors" title="Basculer Plein écran / Zoom A4">
+                        <i data-lucide="maximize-2" class="w-3.5 h-3.5"></i>
+                        <span id="viewer-zoom-label" class="hidden md:inline">Plein écran / Zoom A4</span>
+                    </button>
+
+                    <button id="viewer-download-btn" class="inline-flex items-center gap-1.5 bg-dsfr-red hover:bg-red-700 text-white text-xs font-bold px-3.5 py-2 rounded transition-colors shadow-xs">
+                        <i data-lucide="download" class="w-3.5 h-3.5"></i>
+                        <span>Télécharger PDF</span>
+                    </button>
+
+                    <button onclick="closeOriginalDocModal()" aria-label="Fermer la visionneuse" class="p-1.5 rounded bg-slate-700 hover:bg-slate-600 text-white">
+                        <i data-lucide="x" class="w-4 h-4"></i>
+                    </button>
+                </div>
+            </div>
+
+            <div id="viewer-canvas-container" class="p-4 sm:p-8 max-h-[82vh] overflow-y-auto flex justify-center bg-slate-950">
+                <!-- Injecté dynamiquement en JS -->
+            </div>
+        </div>
+    </div>
+
+    <!-- MODALE : CONTACT DDFPT / SECRÉTARIAT -->
+    <div id="contact-modal" class="fixed inset-0 z-50 hidden bg-slate-950/70 backdrop-blur-xs p-4 flex items-center justify-center">
+        <div class="bg-white rounded-lg max-w-lg w-full shadow-2xl border-t-4 border-dsfr-blue overflow-hidden">
+            <div class="bg-dsfr-greyBg px-5 py-4 border-b border-dsfr-greyBorder flex justify-between items-center">
+                <div>
+                    <h3 class="font-extrabold text-base text-dsfr-textMain">Contacter la Cité scolaire</h3>
+                    <p class="text-xs text-dsfr-blue font-semibold">Secrétariat &amp; Bureau DDFPT (UAI 0550002D)</p>
+                </div>
+                <button onclick="closeContactModal()" class="p-1.5 rounded border border-dsfr-greyBorder bg-white text-dsfr-blue">
+                    <i data-lucide="x" class="w-4 h-4"></i>
+                </button>
+            </div>
+            <form onsubmit="submitContactForm(event)" class="p-6 space-y-3.5 text-xs sm:text-sm">
+                <div>
+                    <label class="block font-bold mb-1">Objet de la demande</label>
+                    <input id="contact-subject-input" type="text" class="w-full px-3 py-2 bg-dsfr-greyBg border-b-2 border-dsfr-blue rounded-t font-semibold">
+                </div>
+                <div class="grid sm:grid-cols-2 gap-3">
+                    <div>
+                        <label class="block font-bold mb-1">Nom / Entreprise *</label>
+                        <input type="text" required placeholder="Votre nom ou raison sociale" class="w-full px-3 py-2 bg-dsfr-greyBg border-b-2 border-dsfr-blue rounded-t">
+                    </div>
+                    <div>
+                        <label class="block font-bold mb-1">E-mail *</label>
+                        <input type="email" required placeholder="contact@domaine.fr" class="w-full px-3 py-2 bg-dsfr-greyBg border-b-2 border-dsfr-blue rounded-t">
+                    </div>
+                </div>
+                <div>
+                    <label class="block font-bold mb-1">Message *</label>
+                    <textarea rows="3" required placeholder="Votre message..." class="w-full px-3 py-2 bg-dsfr-greyBg border-b-2 border-dsfr-blue rounded-t"></textarea>
+                </div>
+                <div class="flex justify-end gap-2 pt-2">
+                    <button type="button" onclick="closeContactModal()" class="px-4 py-2 rounded border border-dsfr-greyBorder font-bold text-xs">Annuler</button>
+                    <button type="submit" class="px-5 py-2 rounded bg-dsfr-blue hover:bg-dsfr-blueHover text-white font-bold text-xs">Envoyer</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- MODALE : ACCÈS NUMÉRIQUES MBN / PRONOTE -->
+    <div id="mbn-modal" class="fixed inset-0 z-50 hidden bg-slate-950/70 backdrop-blur-xs p-4 flex items-center justify-center">
+        <div class="bg-white rounded-lg max-w-md w-full shadow-2xl border-t-4 border-dsfr-blue overflow-hidden">
+            <div class="bg-dsfr-greyBg px-5 py-4 border-b border-dsfr-greyBorder flex justify-between items-center">
+                <h3 class="font-extrabold text-base text-dsfr-textMain">Accès Numériques Académiques</h3>
+                <button onclick="closeMbnModal()" class="p-1.5 rounded border border-dsfr-greyBorder bg-white text-dsfr-blue">
+                    <i data-lucide="x" class="w-4 h-4"></i>
+                </button>
+            </div>
+            <div class="p-6 space-y-3">
+                <p class="text-xs text-dsfr-textMuted">Authentification via EduConnect / Mon Bureau Numérique (Académie de Nancy-Metz) :</p>
+                <a href="https://www.monbureaunumerique.fr/" target="_blank" rel="noopener" class="flex items-center justify-between p-4 rounded border border-dsfr-greyBorder hover:border-dsfr-blue hover:bg-dsfr-blueLight/40 transition-colors">
+                    <div>
+                        <div class="font-bold text-sm text-dsfr-blue">Mon Bureau Numérique (MBN)</div>
+                        <div class="text-xs text-dsfr-textMuted">Portail ENT Élèves, Parents et Personnels</div>
+                    </div>
+                    <i data-lucide="external-link" class="w-4 h-4 text-dsfr-blue"></i>
+                </a>
+                <a href="https://www.monbureaunumerique.fr/" target="_blank" rel="noopener" class="flex items-center justify-between p-4 rounded border border-dsfr-greyBorder hover:border-dsfr-blue hover:bg-dsfr-blueLight/40 transition-colors">
+                    <div>
+                        <div class="font-bold text-sm text-dsfr-blue">PRONOTE (Notes, Emploi du temps, Stages)</div>
+                        <div class="text-xs text-dsfr-textMuted">Accès direct intégré depuis votre espace MBN</div>
+                    </div>
+                    <i data-lucide="external-link" class="w-4 h-4 text-dsfr-blue"></i>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- BANDEAU NOTIFICATION DSFR -->
+    <div id="toast-banner" class="fixed bottom-5 right-5 z-50 hidden max-w-md bg-white border-l-4 border-dsfr-blue shadow-xl border border-dsfr-greyBorder p-4 rounded-r-md flex items-start gap-3 text-xs sm:text-sm">
+        <i data-lucide="info" class="w-5 h-5 text-dsfr-blue shrink-0 mt-0.5"></i>
+        <div id="toast-message" class="font-medium text-dsfr-textMain"></div>
+    </div>
+
+    <script>
+        // Fonction centralisée de suivi d'événements (compatible Matomo _paq / Google Analytics gtag)
+        function trackSiteEvent(category, action, name) {
+            if (window._paq) {
+                window._paq.push(['trackEvent', category, action, name]);
+            }
+            if (typeof window.gtag === 'function') {
+                window.gtag('event', action, { event_category: category, event_label: name });
+            }
+        }
+
+        // Coordonnées officielles du secrétariat BTS
+        const postBacContact = {
+            responsable: 'Secrétariat BTS',
+            telephone: '03 29 45 32 00',
+            email: 'assistant.chefdetravaux@gmail.com',
+            adresse: '1 place Paul Lemagny - 55000 Bar-le-Duc',
+            site: 'https://sites.ac-nancy-metz.fr/lyc-poincare-bar-le-duc'
+        };
+
+        // Catalogue complet des formations
+        const formationsData = [
+            {
+                id: 'college',
+                category: 'college',
+                categoryLabel: 'Collège',
+                pdfFileName: 'plaquette-college-poincare-bar-le-duc.pdf',
+                hasOriginalDoc: false,
+                tagline: 'De la 6e à la 3e — Réussir au cœur de la Meuse',
+                title: 'Collège Raymond Poincaré (6e à 3e)',
+                subtitle: 'Sections sportives, ULIS, langues vivantes & accompagnement personnalisé',
+                duree: '4 ans (Cycles 3 et 4)',
+                rncp: 'Diplôme National du Brevet (DNB)',
+                statut: 'Sectorisation / Dérogation',
+                competences: 'Enseignements fondamentaux enrichis par des parcours dédiés : sections sportives scolaires, dispositif ULIS, langues vivantes (anglais, allemand, espagnol), options langues anciennes (latin/grec) et projets culturels.',
+                stages: 'Séquence d’observation en milieu professionnel en classe de 3e (1 semaine) avec préparation en classe et accompagnement à l’orientation.',
+                debouches: 'Passage en Seconde Générale et Technologique, Seconde Professionnelle ou entrée en apprentissage.',
+                admission: 'Affectation académique (sectorisation) ou demande de dérogation auprès de la DSDEN de la Meuse. Internat et demi-pension sur place.',
+                resultats2026: 'Session 2026 (DNB) : 81,25 % de réussite (54 admis / 66 présents — 41 mentions dont 8 « Très bien » et 4 Félicitations du Jury)',
+                isPostBac: false
+            },
+            {
+                id: 'seconde-voie-generale',
+                category: 'lycee',
+                categoryLabel: 'Lycée • Voie Générale',
+                pdfFileName: 'plaquette-lycee-general-poincare-bar-le-duc.pdf',
+                hasOriginalDoc: false,
+                tagline: 'Seconde GT & Cycle Terminal Général',
+                title: 'Seconde GT & Baccalauréat Général',
+                subtitle: 'Spécialités scientifiques, humanités et numériques dont SI et NSI',
+                duree: '3 ans (2nde, 1re, Terminale)',
+                rncp: 'Baccalauréat Général (Niveau 4)',
+                statut: 'Affelnet / Voie scolaire',
+                competences: 'En Seconde : options Sciences de l’Ingénieur (SI), CIT, Sciences & Laboratoire, Arts plastiques, Section Européenne. En Cycle Terminal : large panel de spécialités dont Sciences de l’Ingénieur (SI), Numérique et Sciences Informatiques (NSI), Mathématiques, Physique-Chimie, SVT, SES, HGGSP, LLCE, HLP.',
+                stages: 'Stage d’observation de 2 semaines en Seconde + immersions en CPGE, IUT et universités dans le cadre des Cordées de la réussite.',
+                debouches: 'Classes Préparatoires aux Grandes Écoles (CPGE), écoles d’ingénieurs post-bac, licences universitaires, BUT et BTS.',
+                admission: 'Après la classe de 3e via la procédure Affelnet-Lycée. Internat mixte disponible.',
+                resultats2026: 'Session 2026 (Bac Général) : 97,5 % de réussite (157 admis / 161 présents — 98 mentions dont 17 « Très bien » et 4 « Très bien avec les Félicitations du Jury »)',
+                isPostBac: false
+            },
+            {
+                id: 'voie-technologique',
+                category: 'lycee',
+                categoryLabel: 'Lycée • Voie Technologique',
+                pdfFileName: 'plaquette-lycee-technologique-stmg-sti2d-stl.pdf',
+                hasOriginalDoc: false,
+                tagline: 'Séries STMG • STI2D • STL',
+                title: 'Bacs Technologiques : STMG, STI2D, STL',
+                subtitle: 'Pédagogie concrète de projet en laboratoires et salles informatiques',
+                duree: '2 ans (1re et Terminale Techno)',
+                rncp: 'Baccalauréat Technologique (Niveau 4)',
+                statut: 'Voie scolaire',
+                competences: 'Trois séries phares : STMG (Sciences et Technologies du Management et de la Gestion : SIG, GF, Mercatique, RHC), STI2D (Industrie et Développement Durable — spécialité SIN) et STL (Sciences et Technologies de Laboratoire).',
+                stages: 'Projets technologiques encadrés en laboratoire et rencontres avec les acteurs économiques meusiens.',
+                debouches: 'Poursuite privilégiée en BTS (CIEL, SIO, NDRC, GPME), BUT, Classes Préparatoires TSI/ECT ou écoles spécialisées.',
+                admission: 'Après une classe de Seconde Générale et Technologique ou sur passerelle depuis la voie professionnelle.',
+                resultats2026: 'Session 2026 (Bac Techno) : 97,3 % de réussite (72 admis / 74 présents — 22 mentions dont 2 « Très bien ») — STL : 100,0 % (16/16), STMG : 97,9 % (47/48), STI2D : 90,0 % (9/10)',
+                isPostBac: false
+            },
+            {
+                id: 'bts-ciel',
+                category: 'sup',
+                categoryLabel: 'Enseignement Supérieur • Bac+2',
+                pdfFileName: 'plaquette bts ciel oct 2025.pdf',
+                originalPages: 2,
+                hasOriginalDoc: true,
+                tagline: 'DES DIPLÔMES INNOVANTS POUR UN MONDE RESPONSABLE',
+                title: 'BTS CIEL – Option A : Informatique et Réseaux (IR)',
+                subtitle: 'Cybersécurité, Informatique et réseaux, Électronique (anciennement Systèmes Numériques)',
+                duree: '2000 h de formation sur 2 ans (initial) / 1350 h (apprentissage 3j école / 2j entreprise)',
+                rncp: 'Code RNCP: 37391 • Code diplôme 32025517',
+                statut: 'Formation initiale et par apprentissage • Parcoursup',
+                competences: 'Principaux enseignements : Étude et conception de réseaux informatiques ; Exploitation et maintenance de réseaux informatiques ; Valorisation de la donnée et cybersécurité. Intègre les objets interconnectés et les systèmes industriels innovants.',
+                stages: '8 semaines de stage au sein d’organisations publiques ou privées lors de la 1ère année (ou 1350 h en apprentissage sur le rythme 3 jours école / 2 jours entreprise). Possibilité de réaliser son stage à l’étranger dans le cadre d’Erasmus+ (aides à la mobilité européenne : jusqu’à 1900 €).',
+                debouches: 'Débouchés professionnels : Développement web, logiciel, jeux vidéo ; Administration système ou réseaux ; Cybersécurité. Poursuite d’études : 3ème année BUT, licences professionnelles, Écoles d’ingénieurs, CPGE (ATS), Licences, Masters universitaires, Masters professionnels.',
+                admission: 'Inscription en ligne sur Parcoursup : www.parcoursup.fr. Ouverte aux titulaires d’un bac technologique STI2D (SIN ITEC EE AC), aux bacs pros (Ciel, Melec) et aux autres séries de bac (profil scientifique), 1ère année de BUT, BTS ou bien Licence.',
+                resultats2026: 'Session 2026 (BTS CIEL) : 100,0 % de réussite (9 admis / 9 présents)',
+                isPostBac: true
+            },
+            {
+                id: 'bts-sio',
+                category: 'sup',
+                categoryLabel: 'Enseignement Supérieur • Bac+2',
+                pdfFileName: 'plaquette bts sio oct 2025.pdf',
+                originalPages: 2,
+                hasOriginalDoc: true,
+                tagline: 'PROGRAMMATION • SYSTÈMES ET RÉSEAUX • CYBERSÉCURITÉ • BASE DE DONNÉES </>',
+                title: 'BTS SIO – Services Informatiques aux Organisations',
+                subtitle: 'Options SISR (Solutions d’Infrastructure, Systèmes et Réseaux) et SLAM (Solutions Logicielles et Applications Métier)',
+                duree: '2000 h de formation sur 2 ans (initial) / 1350 h (apprentissage 3j école / 2j entreprise)',
+                rncp: 'Code RNCP : 40792',
+                statut: 'Formation initiale et par apprentissage • Parcoursup',
+                competences: 'Contenus professionnels structurés en 3 blocs de compétences : SMDSI ; Spécialité SLAM ou SISR ; Cybersécurité des services informatiques.',
+                stages: '10 à 12 semaines de stage au sein d’organisations publiques ou privées réparties sur les deux années (ou 1350 h en apprentissage sur le rythme 3 jours école / 2 jours entreprise). Possibilité de réaliser son stage à l’étranger dans le cadre d’Erasmus+ (aides à la mobilité européenne : jusqu’à 1900 €).',
+                debouches: 'Débouchés professionnels : Technicien /ne support/maintenance ; Technicien /ne systèmes et réseaux ; Intégrateur web ; Développeur. Poursuite d’études : 3ème année BUT, licence pro, Miage, écoles d’ingénieurs.',
+                admission: 'Inscription en ligne sur Parcoursup : www.parcoursup.fr. Ouverte aux titulaires d’un bac technologique STMG (SIG ou GF), STI2D, aux bacs pros (Ciel, Melec) et aux autres séries de bac (profil scientifique).',
+                resultats2026: 'Session 2026 (BTS SIO) : 64,29 % au global (9 admis / 14 présents) — Option SISR : 83,33 % (5/6) • Option SLAM : 50,00 % (4/8)',
+                isPostBac: true
+            },
+            {
+                id: 'bts-ndrc',
+                category: 'sup',
+                categoryLabel: 'Enseignement Supérieur • Bac+2',
+                pdfFileName: 'plaquette bts ndrc 2025. oct2025.pdf',
+                originalPages: 2,
+                hasOriginalDoc: true,
+                tagline: 'COMMERCE INTER-ENTREPRISES • DIGITALISATION • RELATION CLIENT',
+                title: 'BTS NDRC – Négociation et Digitalisation de la Relation Client',
+                subtitle: 'Commerce inter-entreprises, négociation vente, digitalisation à distance et animation réseau',
+                duree: '2000 h de formation sur 2 ans (initial) / 1350 h (apprentissage 3j école / 2j entreprise)',
+                rncp: 'Code RNCP: 38368',
+                statut: 'Formation initiale et par apprentissage • Parcoursup',
+                competences: 'Principaux enseignements : Relation client et Négociation Vente ; Relation client et Digitalisation à distance ; Relation client et Animation réseau.',
+                stages: '16 semaines de stage en entreprise réparties sur les deux années au sein de tous les types de secteurs : assurance, immobilier, agroalimentaire, automobile, énergie, habitat, publicité et événementiel, industrie, etc. Possibilité de réaliser son stage à l’étranger dans le cadre d’Erasmus+ (aides à la mobilité européenne : jusqu’à 1900 €).',
+                debouches: 'Débouchés professionnels : Conseiller clientèle ; Attaché commercial ; Animateur des ventes, réseau ; Responsable e-commerce ; Manager d’équipe ; Animateur de communauté web. Poursuite d’études : BUT, écoles de commerce, licences professionnelles ou IUP dans le domaine du commerce.',
+                admission: 'Inscription en ligne sur Parcoursup : www.parcoursup.fr. Formation ouverte aux titulaires d’un bac technologique STMG, aux bacheliers professionnels et aux autres séries de bac.',
+                resultats2026: 'Session 2026 (BTS NDRC) : 86,36 % de réussite (19 admis / 22 présents)',
+                isPostBac: true
+            },
+            {
+                id: 'bts-gpme',
+                category: 'sup',
+                categoryLabel: 'Enseignement Supérieur • Alternance',
+                pdfFileName: 'plaquette bts gpme oct 2025.pdf',
+                originalPages: 2,
+                hasOriginalDoc: true,
+                tagline: 'GESTION DE LA PME EN APPRENTISSAGE • DES DIPLÔMES POUR L’ENTREPRISE',
+                title: 'BTS GPME – Gestion de la PME (en Alternance)',
+                subtitle: 'Polyvalence administrative, commerciale, comptable et RH en contrat d’apprentissage',
+                duree: '1350 h de formation sur 2 ans pour les apprentis (rythme école / entreprise)',
+                rncp: 'Code RNCP : 38363',
+                statut: 'Apprentissage • Parcoursup',
+                competences: 'Gestion de la relation avec les clients et les fournisseurs de la PME, participation à la gestion des risques, gestion du personnel et contribution à la gestion des ressources humaines, soutien au fonctionnement et au développement de la PME.',
+                stages: 'Formation 100 % en alternance (contrat d’apprentissage rémunéré sur 2 ans) avec accompagnement de l’équipe pédagogique et du bureau DDFPT pour le placement auprès des PME et industries meusiennes.',
+                debouches: 'Assistant de direction, collaborateur du dirigeant de PME, gestionnaire administratif, comptable et RH, ou poursuite en Bachelor Gestion / Ressources Humaines / Licence professionnelle.',
+                admission: 'Inscription sur Parcoursup : www.parcoursup.fr. Ouverte aux titulaires d’un bac technologique STMG, d’un bac professionnel (AGOrA / Gestion-Administration) ou d’un bac général.',
+                resultats2026: 'Session 2026 (BTS GPME) : 100,0 % de réussite (3 admis / 3 présents)',
+                isPostBac: true
+            },
+            {
+                id: 'bachelor-banque',
+                category: 'sup',
+                categoryLabel: 'Enseignement Supérieur • Bac+3',
+                pdfFileName: 'new-visuel-bachelor-banque-assurance-difcam.pdf',
+                originalPages: 1,
+                hasOriginalDoc: true,
+                tagline: 'AVEC LA BANQUE J’INVESTIS POUR MON AVENIR !',
+                title: 'Bachelor Conseiller Clientèle des Particuliers en Banque Assurance',
+                subtitle: 'Rejoignez le CFA DIFCAM avec la formation Bac+3 en alternance au Crédit Agricole Alsace Vosges à Colmar',
+                duree: '1 an post-Bac+2 (Niveau 6 — Alternance)',
+                rncp: 'Formation Bac+3 en alternance • CFA DIFCAM Banque-Assurances',
+                statut: 'Alternance • Candidature : est@difcam.com',
+                competences: 'Gestion et développement d’un portefeuille de clients particuliers, montage de financements et crédits, épargne financière, prévoyance et assurance IARD au sein du réseau bancaire partenaire.',
+                stages: 'Formation en alternance au Crédit Agricole Alsace Vosges à Colmar en partenariat avec le CFA DIFCAM Banque-Assurances et la Cité scolaire Raymond Poincaré.',
+                debouches: 'Conseiller clientèle des particuliers en banque et assurance, conseiller en patrimoine junior, chargé de clientèle.',
+                admission: 'Formation Bac+3 en alternance ouverte aux titulaires d’un Bac+2. Pour candidater : est@difcam.com (et secrétariat post-bac de la Cité scolaire Raymond Poincaré).',
+                extraContact: 'Pour candidater : est@difcam.com (CFA DIFCAM / Crédit Agricole Alsace Vosges)',
+                isPostBac: true
+            }
+        ];
+
+        // Données officielles complètes des résultats aux examens (Sessions 2026 et 2025)
+        const examResultsSessions = {
+            '2026': {
+                kicker: 'Palmarès officiel — Session 2026',
+                heading: 'Résultats aux examens — Session 2026',
+                cards: [
+                    { border: 'border-dsfr-blue', bg: 'bg-dsfr-greyBg', label: 'Brevet des Collèges (DNB)', rate: '81,25 %', rateColor: 'text-dsfr-blue', counts: '54 admis / 66 présents', note: '41 mentions dont 8 « Très bien » et 4 Félicitations du Jury' },
+                    { border: 'border-dsfr-red', bg: 'bg-dsfr-blueLight/70', label: 'Total Tous Bacs', rate: '97,4 %', rateColor: 'text-dsfr-red', counts: '229 admis / 235 présents', note: '97,5 % en Général • 97,3 % en Technologique (100 % STL)' },
+                    { border: 'border-emerald-600', bg: 'bg-dsfr-greyBg', label: 'Brevets de Technicien Supérieur', rate: '83,33 %', rateColor: 'text-emerald-700', counts: '40 admis / 48 présents', note: '100 % en BTS CIEL et en BTS GPME' }
+                ],
+                rows: [
+                    { group: 'dnb', type: 'main', label: 'BREVET DES COLLÈGES', presents: 66, admis: 54, rate: '81,25 %', badge: 'blue', note: '41 mentions, dont 8 « Très bien » et 4 Félicitations du Jury' },
+                    { group: 'bac', type: 'main', label: 'BACCALAURÉAT GÉNÉRAL', presents: 161, admis: 157, rate: '97,5 %', badge: 'emerald', note: '98 mentions dont 17 « Très bien » et 4 « Très bien avec les Félicitations du Jury »' },
+                    { group: 'bac', type: 'main', label: 'BACCALAURÉAT TECHNOLOGIQUE', presents: 74, admis: 72, rate: '97,3 %', badge: 'emerald', note: '22 mentions dont 2 « Très bien »' },
+                    { group: 'bac', type: 'sub', label: 'Série STI2D', presents: 10, admis: 9, rate: '90,0 %', badge: 'plain', note: '—' },
+                    { group: 'bac', type: 'sub', label: 'Série STL', presents: 16, admis: 16, rate: '100,0 %', badge: 'solid-emerald', note: '100 % de réussite' },
+                    { group: 'bac', type: 'sub', label: 'Série STMG', presents: 48, admis: 47, rate: '97,9 %', badge: 'plain', note: '—' },
+                    { group: 'bac', type: 'total', label: 'TOTAL TOUS BACS', presents: 235, admis: 229, rate: '97,4 %', badge: 'solid-blue', note: '120 mentions au total (Général + Technologique)' },
+                    { group: 'bts', type: 'main', label: 'BREVETS DE TECHNICIEN SUPÉRIEUR', presents: 48, admis: 40, rate: '83,33 %', badge: 'blue', note: 'Ensemble des sections post-bac BTS' },
+                    { group: 'bts', type: 'sub', label: 'BTS SIO', presents: 14, admis: 9, rate: '64,29 %', badge: 'plain', note: 'Options SLAM et SISR' },
+                    { group: 'bts', type: 'sub2', label: '- Option SLAM', presents: 8, admis: 4, rate: '50,00 %', badge: 'plain', note: '—' },
+                    { group: 'bts', type: 'sub2', label: '- Option SISR', presents: 6, admis: 5, rate: '83,33 %', badge: 'plain', note: '—' },
+                    { group: 'bts', type: 'sub', label: 'BTS NDRC', presents: 22, admis: 19, rate: '86,36 %', badge: 'plain', note: '—' },
+                    { group: 'bts', type: 'sub', label: 'BTS CIEL', presents: 9, admis: 9, rate: '100,0 %', badge: 'solid-emerald', note: '100 % de réussite' },
+                    { group: 'bts', type: 'sub', label: 'BTS GPME', presents: 3, admis: 3, rate: '100,0 %', badge: 'solid-emerald', note: '100 % de réussite' }
+                ]
+            },
+            '2025': {
+                kicker: 'Archives — Session 2025',
+                heading: 'Résultats aux examens — Session 2025',
+                cards: [
+                    { border: 'border-dsfr-blue', bg: 'bg-dsfr-greyBg', label: 'Brevet des Collèges (DNB)', rate: '96,2 %', rateColor: 'text-dsfr-blue', counts: '76 admis / 79 présents', note: '66 mentions dont 8 Félicitations du Jury' },
+                    { border: 'border-dsfr-red', bg: 'bg-dsfr-blueLight/70', label: 'Total Tous Baccalauréats', rate: '97,5 %', rateColor: 'text-dsfr-red', counts: '276 admis / 283 présents', note: '97,8 % en Général • 97,0 % en Technologique' },
+                    { border: 'border-emerald-600', bg: 'bg-dsfr-greyBg', label: 'Brevet de Technicien Supérieur', rate: '82,0 %', rateColor: 'text-emerald-700', counts: '55 admis / 67 présents', note: 'Dont 94,7 % en BTS CIEL-IR' }
+                ],
+                rows: [
+                    { group: 'dnb', type: 'main', label: 'Brevet des Collèges (DNB)', presents: 79, admis: 76, rate: '96,2 %', badge: 'blue', note: '66 mentions dont 8 Félicitations du Jury' },
+                    { group: 'bac', type: 'main', label: 'Baccalauréat Général', presents: 183, admis: 179, rate: '97,8 %', badge: 'emerald', note: '129 mentions (dont 28 Très Bien et 2 Félicitations du Jury)' },
+                    { group: 'bac', type: 'main', label: 'Baccalauréat Technologique (Total)', presents: 100, admis: 97, rate: '97,0 %', badge: 'emerald', note: '48 mentions dont 1 Très Bien' },
+                    { group: 'bac', type: 'sub', label: '— Série STL', presents: 13, admis: 13, rate: '100,0 %', badge: 'solid-emerald', note: '—' },
+                    { group: 'bac', type: 'sub', label: '— Série STMG', presents: 77, admis: 73, rate: '94,0 %', badge: 'plain', note: '—' },
+                    { group: 'bac', type: 'sub', label: '— Série STI2D', presents: 10, admis: 9, rate: '90,0 %', badge: 'plain', note: '—' },
+                    { group: 'bac', type: 'total', label: 'TOTAL TOUS BACCALAURÉATS', presents: 283, admis: 276, rate: '97,5 %', badge: 'solid-blue', note: '177 mentions au total (Général + Technologique)' },
+                    { group: 'bts', type: 'main', label: 'Brevet de Technicien Supérieur (Total)', presents: 67, admis: 55, rate: '82,0 %', badge: 'blue', note: 'Ensemble des sections post-bac BTS' },
+                    { group: 'bts', type: 'sub', label: '— BTS CIEL (Informatique et Réseaux)', presents: 19, admis: 18, rate: '94,7 %', badge: 'emerald', note: '—' },
+                    { group: 'bts', type: 'sub', label: '— BTS NDRC', presents: 26, admis: 21, rate: '80,8 %', badge: 'plain', note: '—' },
+                    { group: 'bts', type: 'sub', label: '— BTS SIO (Total)', presents: 22, admis: 16, rate: '72,8 %', badge: 'plain', note: '—' },
+                    { group: 'bts', type: 'sub2', label: '• Option SLAM', presents: 9, admis: 7, rate: '77,8 %', badge: 'plain', note: '—' },
+                    { group: 'bts', type: 'sub2', label: '• Option SISR', presents: 13, admis: 9, rate: '69,2 %', badge: 'plain', note: '—' }
+                ]
+            }
+        };
+
+        let activeResultsSession = '2026';
+        let activeResultsGroup = 'all';
+        let activeCategory = 'all';
+        let activeQuery = '';
+
+        function renderFormations() {
+            const grid = document.getElementById('formations-grid');
+            const feedback = document.getElementById('search-feedback');
+            const feedbackText = document.getElementById('search-feedback-text');
+
+            const filtered = formationsData.filter(f => {
+                const matchCat = activeCategory === 'all' || f.category === activeCategory;
+                const q = activeQuery.trim().toLowerCase();
+                const matchQuery = !q ||
+                    f.title.toLowerCase().includes(q) ||
+                    f.subtitle.toLowerCase().includes(q) ||
+                    f.rncp.toLowerCase().includes(q) ||
+                    f.competences.toLowerCase().includes(q) ||
+                    f.admission.toLowerCase().includes(q);
+                return matchCat && matchQuery;
+            });
+
+            if (activeQuery.trim() !== '') {
+                feedback.classList.remove('hidden');
+                feedbackText.textContent = `${filtered.length} formation(s) trouvée(s) pour « ${activeQuery} »`;
+            } else {
+                feedback.classList.add('hidden');
+            }
+
+            if (filtered.length === 0) {
+                grid.innerHTML = `
+                    <div class="col-span-full bg-white border border-dsfr-greyBorder rounded-lg p-8 text-center">
+                        <p class="font-bold text-dsfr-textMain">Aucune formation ne correspond à votre recherche.</p>
+                        <button onclick="resetFilters()" class="mt-3 px-4 py-2 bg-dsfr-blue text-white text-xs font-bold rounded">Afficher toutes les formations</button>
+                    </div>
+                `;
+                return;
+            }
+
+            grid.innerHTML = filtered.map(f => `
+                <article onclick="openFormationModal('${f.id}')" class="cursor-pointer bg-white border border-dsfr-greyBorder border-b-4 border-b-dsfr-blue rounded-md p-6 hover:shadow-lg transition-all flex flex-col justify-between group">
+                    <div>
+                        <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                            <span class="text-[11px] font-extrabold uppercase px-2.5 py-0.5 rounded bg-dsfr-blueLight text-dsfr-blue">
+                                ${f.categoryLabel}
+                            </span>
+                            <span class="font-mono text-[11px] font-bold text-dsfr-textMuted">
+                                ${f.rncp.split('•')[0]}
+                            </span>
+                        </div>
+                        <h3 class="text-lg font-extrabold text-dsfr-textMain group-hover:text-dsfr-blue transition-colors leading-snug">
+                            ${f.title}
+                        </h3>
+                        <p class="text-xs font-semibold text-dsfr-textMuted mt-1 mb-3">
+                            ${f.subtitle}
+                        </p>
+                        <p class="text-xs sm:text-sm text-dsfr-textMuted line-clamp-3 leading-relaxed">
+                            ${f.competences}
+                        </p>
+                        ${f.resultats2026 ? `
+                        <div class="mt-3 px-2.5 py-1.5 rounded bg-emerald-50 border border-emerald-200 text-[11px] font-bold text-emerald-900 flex items-center gap-1.5">
+                            <i data-lucide="award" class="w-3.5 h-3.5 text-emerald-700 shrink-0"></i>
+                            <span class="truncate">${f.resultats2026}</span>
+                        </div>
+                        ` : ''}
+                    </div>
+                    <div class="pt-4 mt-5 border-t border-slate-200 space-y-2.5">
+                        <div class="flex items-center justify-between gap-2">
+                            <span class="text-xs font-extrabold text-dsfr-blue group-hover:underline">Consulter la fiche →</span>
+                            <button onclick="event.stopPropagation(); downloadFormationPdf('${f.id}')" class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded bg-dsfr-red hover:bg-red-700 text-white text-[11px] font-bold transition-colors">
+                                <i data-lucide="file-down" class="w-3.5 h-3.5"></i>
+                                <span>Plaquette PDF</span>
+                            </button>
+                        </div>
+                        ${f.hasOriginalDoc ? `
+                        <button onclick="event.stopPropagation(); openOriginalDocModal('${f.id}', 1)" class="w-full inline-flex items-center justify-center gap-1.5 px-2.5 py-1.5 rounded bg-slate-800 hover:bg-slate-900 text-white text-[11px] font-bold transition-colors">
+                            <i data-lucide="eye" class="w-3.5 h-3.5"></i>
+                            <span>Aperçu original (${f.originalPages === 2 ? 'Recto / Verso' : 'Affiche'})</span>
+                        </button>
+                        ` : ''}
+                    </div>
+                </article>
+            `).join('');
+            lucide.createIcons();
+        }
+
+        function filterFormations(category) {
+            activeCategory = category;
+            trackSiteEvent('Navigation', 'FiltreFormation', category);
+            document.querySelectorAll('.filter-btn').forEach(btn => {
+                if (btn.dataset.filter === category) {
+                    btn.className = 'filter-btn px-4 py-2 rounded-md text-xs sm:text-sm font-bold bg-dsfr-blue text-white transition-colors';
+                } else {
+                    btn.className = 'filter-btn px-4 py-2 rounded-md text-xs sm:text-sm font-bold bg-white text-dsfr-textMain border border-dsfr-greyBorder hover:bg-dsfr-blueLight transition-colors';
+                }
+            });
+            renderFormations();
+        }
+
+        function handleQuickSearch(query) {
+            activeQuery = query;
+            renderFormations();
+            if (query.trim().length >= 2) {
+                const section = document.getElementById('formations');
+                if (section && window.scrollY < section.offsetTop - 200) {
+                    section.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+            }
+        }
+
+        function resetFilters() {
+            activeCategory = 'all';
+            activeQuery = '';
+            const searchInput = document.getElementById('quick-search');
+            if (searchInput) searchInput.value = '';
+            filterFormations('all');
+        }
+
+        function switchEnterpriseTab(tab) {
+            document.querySelectorAll('.ent-panel').forEach(panel => panel.classList.add('hidden'));
+            const activePanel = document.getElementById(`ent-panel-${tab}`);
+            if (activePanel) activePanel.classList.remove('hidden');
+
+            document.querySelectorAll('.ent-tab-btn').forEach(btn => {
+                if (btn.id === `tab-btn-${tab}`) {
+                    btn.className = 'ent-tab-btn px-4 py-2.5 rounded-t-md text-xs sm:text-sm font-bold bg-dsfr-blue text-white transition-colors';
+                } else {
+                    btn.className = 'ent-tab-btn px-4 py-2.5 rounded-t-md text-xs sm:text-sm font-bold bg-dsfr-greyBg text-dsfr-textMain hover:bg-dsfr-blueLight transition-colors';
+                }
+            });
+        }
+
+        function copyUai() {
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+                navigator.clipboard.writeText('0550002D').catch(() => {});
+            }
+            trackSiteEvent('ConversionEntreprise', 'CopieUAI_SOLTEA', '0550002D');
+            openInfoToast('Code UAI « 0550002D » copié dans le presse-papiers pour SOLTÉA.');
+        }
+
+        function renderResultsSection() {
+            const data = examResultsSessions[activeResultsSession];
+            if (!data) return;
+
+            document.getElementById('results-session-kicker').textContent = data.kicker;
+            document.getElementById('results-session-heading').textContent = data.heading;
+
+            const cardsContainer = document.getElementById('results-summary-cards');
+            cardsContainer.innerHTML = data.cards.map(c => `
+                <div class="${c.bg} border-l-4 ${c.border} p-4 rounded-r">
+                    <div class="text-xs font-bold uppercase text-dsfr-textMuted">${c.label}</div>
+                    <div class="flex items-baseline justify-between mt-1">
+                        <span class="text-2xl font-black ${c.rateColor}">${c.rate}</span>
+                        <span class="text-xs font-semibold text-dsfr-textMain">${c.counts}</span>
+                    </div>
+                    <div class="text-xs text-dsfr-textMuted mt-1">${c.note}</div>
+                </div>
+            `).join('');
+
+            const tbody = document.getElementById('results-table-tbody');
+            tbody.innerHTML = data.rows.map(r => {
+                const hiddenClass = (activeResultsGroup === 'all' || r.group === activeResultsGroup) ? '' : 'hidden';
+
+                let rowClass = 'bg-white hover:bg-dsfr-greyBg/70';
+                let labelCell = `<td class="py-3.5 px-4 font-extrabold text-dsfr-textMain">${r.label}</td>`;
+                let countClass = 'font-medium';
+
+                if (r.type === 'sub') {
+                    rowClass = 'bg-white hover:bg-dsfr-greyBg/60 text-dsfr-textMuted';
+                    labelCell = `<td class="py-2.5 px-4 pl-8 font-medium text-dsfr-textMain">${r.label}</td>`;
+                } else if (r.type === 'sub2') {
+                    rowClass = 'bg-white hover:bg-dsfr-greyBg/60 text-dsfr-textMuted text-xs';
+                    labelCell = `<td class="py-2 px-4 pl-12 italic">${r.label}</td>`;
+                } else if (r.type === 'total') {
+                    rowClass = 'bg-dsfr-blueLight/80 font-extrabold text-dsfr-blue border-y-2 border-dsfr-blue/30';
+                    labelCell = `<td class="py-3.5 px-4 uppercase tracking-wide">${r.label}</td>`;
+                    countClass = 'font-extrabold';
+                }
+
+                let rateHtml = `<span class="font-bold text-dsfr-textMain">${r.rate}</span>`;
+                if (r.badge === 'blue') {
+                    rateHtml = `<span class="inline-block bg-dsfr-blueLight text-dsfr-blue font-extrabold px-2.5 py-0.5 rounded">${r.rate}</span>`;
+                } else if (r.badge === 'emerald') {
+                    rateHtml = `<span class="inline-block bg-emerald-50 text-emerald-800 border border-emerald-200 font-extrabold px-2.5 py-0.5 rounded">${r.rate}</span>`;
+                } else if (r.badge === 'solid-emerald') {
+                    rateHtml = `<span class="inline-block bg-emerald-600 text-white font-extrabold px-2.5 py-0.5 rounded text-xs">${r.rate}</span>`;
+                } else if (r.badge === 'solid-blue') {
+                    rateHtml = `<span class="inline-block bg-dsfr-blue text-white font-black px-3 py-1 rounded">${r.rate}</span>`;
+                }
+
+                return `
+                    <tr data-res-group="${r.group}" class="${rowClass} ${hiddenClass}">
+                        ${labelCell}
+                        <td class="py-2.5 px-3 text-center ${countClass}">${r.presents}</td>
+                        <td class="py-2.5 px-3 text-center ${countClass}">${r.admis}</td>
+                        <td class="py-2.5 px-4 text-center">${rateHtml}</td>
+                        <td class="py-2.5 px-4 text-dsfr-textMuted">${r.note}</td>
+                    </tr>
+                `;
+            }).join('');
+        }
+
+        function switchResultsSession(sessionYear) {
+            activeResultsSession = sessionYear;
+            ['2026', '2025'].forEach(yr => {
+                const btn = document.getElementById(`session-btn-${yr}`);
+                if (btn) {
+                    btn.className = yr === sessionYear
+                        ? 'px-3.5 py-1.5 rounded text-xs font-extrabold bg-dsfr-red text-white transition-colors'
+                        : 'px-3.5 py-1.5 rounded text-xs font-bold text-dsfr-textMain hover:bg-white transition-colors';
+                }
+            });
+            renderResultsSection();
+        }
+
+        function filterResultsTable(group) {
+            activeResultsGroup = group;
+            document.querySelectorAll('.res-filter-btn').forEach(btn => {
+                if (btn.dataset.resFilter === group) {
+                    btn.className = 'res-filter-btn px-3.5 py-2 rounded text-xs font-bold bg-dsfr-blue text-white transition-colors';
+                } else {
+                    btn.className = 'res-filter-btn px-3.5 py-2 rounded text-xs font-bold bg-dsfr-greyBg text-dsfr-textMain border border-dsfr-greyBorder hover:bg-dsfr-blueLight transition-colors';
+                }
+            });
+            renderResultsSection();
+        }
+
+        // Modale Fiche Formation
+        function openFormationModal(id) {
+            const f = formationsData.find(item => item.id === id);
+            if (!f) return;
+
+            trackSiteEvent('Formation', 'OuvertureFiche', f.title);
+
+            document.getElementById('modal-badge').textContent = f.categoryLabel;
+            document.getElementById('modal-title').textContent = f.title;
+            document.getElementById('modal-subtitle').textContent = f.subtitle;
+            document.getElementById('modal-duree').textContent = f.duree;
+            document.getElementById('modal-rncp').textContent = f.rncp;
+            document.getElementById('modal-statut').textContent = f.statut;
+            document.getElementById('modal-competences').textContent = f.competences;
+            document.getElementById('modal-stages').textContent = f.stages;
+            document.getElementById('modal-debouches').textContent = f.debouches;
+            document.getElementById('modal-admission').textContent = f.admission;
+
+            const resultsBox = document.getElementById('modal-results-box');
+            if (f.resultats2026) {
+                resultsBox.classList.remove('hidden');
+                document.getElementById('modal-results-text').textContent = f.resultats2026;
+            } else {
+                resultsBox.classList.add('hidden');
+            }
+
+            const contactBox = document.getElementById('modal-contact-box');
+            if (f.isPostBac) {
+                contactBox.innerHTML = `
+                    <div class="font-extrabold text-dsfr-blue uppercase text-[11px] mb-1">Infos utiles &amp; Secrétariat BTS</div>
+                    <div><strong>${postBacContact.responsable}</strong></div>
+                    <div>Tél. : <a href="tel:0329453200" class="font-bold underline">${postBacContact.telephone}</a> • Courriel : <a href="mailto:${postBacContact.email}" class="font-bold underline">${postBacContact.email}</a></div>
+                    <div>Adresse : ${postBacContact.adresse}</div>
+                    ${f.extraContact ? `<div class="mt-1 font-bold text-dsfr-red">${f.extraContact}</div>` : ''}
+                `;
+            } else {
+                contactBox.innerHTML = `
+                    <div class="font-extrabold text-dsfr-blue uppercase text-[11px] mb-1">Contact Secrétariat de la Cité scolaire</div>
+                    <div>Tél. : <strong>03 29 79 15 44</strong> • Place Raymond Poincaré, BP 40529 — 55012 Bar-le-Duc Cedex</div>
+                `;
+            }
+
+            document.getElementById('modal-pdf-btn').onclick = () => downloadFormationPdf(f.id);
+            document.getElementById('modal-pdf-btn-label').textContent = f.hasOriginalDoc
+                ? `Télécharger l'original (${f.pdfFileName})`
+                : 'Télécharger la fiche (PDF)';
+
+            const viewerBtn = document.getElementById('modal-viewer-btn');
+            if (f.hasOriginalDoc) {
+                viewerBtn.classList.remove('hidden');
+                viewerBtn.onclick = () => openOriginalDocModal(f.id, 1);
+            } else {
+                viewerBtn.classList.add('hidden');
+            }
+
+            document.getElementById('modal-contact-btn').onclick = () => {
+                closeFormationModal();
+                openContactModal(`Renseignements formation : ${f.title}`);
+            };
+
+            document.getElementById('formation-modal').classList.remove('hidden');
+            lucide.createIcons();
+        }
+
+        // Visionneuse haute fidélité des supports post-bac
+        let currentViewerFormationId = null;
+        let currentViewerMode = 'side';
+        let currentViewerPage = 1;
+        let isViewerFullscreen = false;
+
+        function openOriginalDocModal(id, page = 1) {
+            const f = formationsData.find(item => item.id === id);
+            if (!f || !f.hasOriginalDoc) return;
+            currentViewerFormationId = id;
+            currentViewerPage = page;
+            isViewerFullscreen = false;
+
+            const dialogBox = document.getElementById('viewer-dialog-box');
+            dialogBox.className = 'bg-slate-900 text-white rounded-lg max-w-6xl w-full shadow-2xl border border-slate-700 overflow-hidden transition-all';
+            document.getElementById('viewer-zoom-label').textContent = 'Plein écran / Zoom A4';
+
+            document.getElementById('viewer-filename').textContent = f.pdfFileName;
+            document.getElementById('viewer-download-btn').onclick = () => downloadFormationPdf(id);
+
+            const layoutModes = document.getElementById('viewer-layout-modes');
+            const pageTabs = document.getElementById('viewer-page-tabs');
+
+            if (f.originalPages === 2) {
+                layoutModes.classList.remove('hidden');
+                currentViewerMode = 'side';
+                updateViewerToolbarState();
+            } else {
+                layoutModes.classList.add('hidden');
+                pageTabs.classList.add('hidden');
+                currentViewerMode = 'single';
+            }
+
+            renderViewerContent();
+            document.getElementById('original-doc-modal').classList.remove('hidden');
+            lucide.createIcons();
+        }
+
+        function closeOriginalDocModal() {
+            document.getElementById('original-doc-modal').classList.add('hidden');
+        }
+
+        function switchViewerMode(mode) {
+            currentViewerMode = mode;
+            updateViewerToolbarState();
+            renderViewerContent();
+        }
+
+        function switchViewerPage(page) {
+            currentViewerPage = page;
+            updateViewerToolbarState();
+            renderViewerContent();
+        }
+
+        function toggleViewerFullscreenZoom() {
+            isViewerFullscreen = !isViewerFullscreen;
+            const dialogBox = document.getElementById('viewer-dialog-box');
+            const canvasContainer = document.getElementById('viewer-canvas-container');
+            const zoomLabel = document.getElementById('viewer-zoom-label');
+
+            if (isViewerFullscreen) {
+                dialogBox.className = 'bg-slate-900 text-white rounded-none w-full min-h-screen max-w-none shadow-2xl border-0 overflow-hidden transition-all';
+                canvasContainer.className = 'p-4 sm:p-10 max-h-[calc(100vh-64px)] overflow-y-auto flex justify-center bg-slate-950';
+                zoomLabel.textContent = 'Quitter plein écran';
+            } else {
+                dialogBox.className = 'bg-slate-900 text-white rounded-lg max-w-6xl w-full shadow-2xl border border-slate-700 overflow-hidden transition-all';
+                canvasContainer.className = 'p-4 sm:p-8 max-h-[82vh] overflow-y-auto flex justify-center bg-slate-950';
+                zoomLabel.textContent = 'Plein écran / Zoom A4';
+            }
+            renderViewerContent();
+        }
+
+        function updateViewerToolbarState() {
+            const sideBtn = document.getElementById('viewer-mode-side');
+            const singleBtn = document.getElementById('viewer-mode-single');
+            const pageTabs = document.getElementById('viewer-page-tabs');
+            const p1Btn = document.getElementById('viewer-tab-p1');
+            const p2Btn = document.getElementById('viewer-tab-p2');
+
+            if (currentViewerMode === 'side') {
+                sideBtn.className = 'px-2.5 py-1 rounded bg-dsfr-blue text-white inline-flex items-center gap-1.5';
+                singleBtn.className = 'px-2.5 py-1 rounded text-slate-300 hover:text-white inline-flex items-center gap-1.5';
+                pageTabs.classList.add('hidden');
+            } else {
+                sideBtn.className = 'px-2.5 py-1 rounded text-slate-300 hover:text-white inline-flex items-center gap-1.5';
+                singleBtn.className = 'px-2.5 py-1 rounded bg-dsfr-blue text-white inline-flex items-center gap-1.5';
+                pageTabs.classList.remove('hidden');
+            }
+
+            if (currentViewerPage === 1) {
+                p1Btn.className = 'px-2.5 py-1 rounded bg-dsfr-blue text-white';
+                p2Btn.className = 'px-2.5 py-1 rounded text-slate-300 hover:text-white';
+            } else {
+                p1Btn.className = 'px-2.5 py-1 rounded text-slate-300 hover:text-white';
+                p2Btn.className = 'px-2.5 py-1 rounded bg-dsfr-blue text-white';
+            }
+        }
+
+        function renderViewerContent() {
+            const f = formationsData.find(item => item.id === currentViewerFormationId);
+            if (!f) return;
+            const container = document.getElementById('viewer-canvas-container');
+
+            if (f.originalPages === 2 && currentViewerMode === 'side') {
+                const maxWClass = isViewerFullscreen ? 'max-w-7xl' : 'max-w-6xl';
+                container.innerHTML = `
+                    <div class="w-full ${maxWClass} grid grid-cols-1 lg:grid-cols-2 gap-6 items-start">
+                        <div class="space-y-2">
+                            <div class="flex items-center justify-between text-[11px] font-mono uppercase tracking-wider text-slate-400 px-1">
+                                <span>Page 1 / 2 — Recto (La formation &amp; débouchés)</span>
+                                <span class="text-slate-500">Format A4</span>
+                            </div>
+                            ${renderOriginalDocumentHtml(currentViewerFormationId, 1, true)}
+                        </div>
+                        <div class="space-y-2">
+                            <div class="flex items-center justify-between text-[11px] font-mono uppercase tracking-wider text-slate-400 px-1">
+                                <span>Page 2 / 2 — Verso (Stages, admission &amp; contacts)</span>
+                                <span class="text-slate-500">Format A4</span>
+                            </div>
+                            ${renderOriginalDocumentHtml(currentViewerFormationId, 2, true)}
+                        </div>
+                    </div>
+                `;
+            } else {
+                const zoomMaxW = isViewerFullscreen ? 'max-w-4xl' : 'max-w-2xl';
+                container.innerHTML = `
+                    <div class="w-full flex flex-col items-center space-y-2">
+                        <div class="w-full ${zoomMaxW} flex items-center justify-between text-[11px] font-mono uppercase tracking-wider text-slate-400 px-1">
+                            <span>${f.originalPages === 2 ? `Page ${currentViewerPage} / 2 — ${currentViewerPage === 1 ? 'Recto' : 'Verso'}` : 'Affiche officielle — Page 1 / 1'}</span>
+                            <span class="text-slate-500">${isViewerFullscreen ? 'Zoom A4 Plein écran' : 'Format A4'}</span>
+                        </div>
+                        ${renderOriginalDocumentHtml(currentViewerFormationId, currentViewerPage, false, isViewerFullscreen)}
+                    </div>
+                `;
+            }
+            lucide.createIcons();
+        }
+
+        function renderOriginalDocumentHtml(id, page, isSideBySide = false, isZoomed = false) {
+            const widthClass = isSideBySide ? 'w-full' : (isZoomed ? 'w-full max-w-4xl' : 'w-full max-w-2xl');
+
+            const miniLogoHtml = `
+                <div class="flex items-center gap-2 bg-white p-1.5 rounded border border-slate-200 shadow-xs shrink-0">
+                    <svg viewBox="0 0 140 130" class="w-12 h-12 shrink-0" aria-label="Logo Cité Scolaire Raymond Poincaré Bar-le-Duc">
+                        <circle cx="62" cy="56" r="44" fill="#F6B8A3" fill-opacity="0.9"/>
+                        <rect x="64" y="54" width="66" height="66" fill="#A9E2F8" fill-opacity="0.95"/>
+                        <g fill="none" stroke="#161616" stroke-width="2.2">
+                            <rect x="18" y="28" width="14" height="92"/>
+                            <path d="M38,118 V68 A26,26 0 0,1 90,68 V118"/>
+                        </g>
+                        <g fill="#161616" font-family="'Public Sans', sans-serif">
+                            <text x="69" y="68" font-size="7.2">Cité Scolaire</text>
+                            <text x="69" y="85" font-size="14.5" font-weight="800">Raymond</text>
+                            <text x="69" y="101" font-size="14.5" font-weight="800">Poincaré</text>
+                            <text x="71" y="114" font-size="7.8" font-weight="600">Bar le Duc</text>
+                        </g>
+                    </svg>
+                </div>
+            `;
+
+            const originalFooterHtml = `
+                <div class="mt-6 pt-4 border-t-2 border-slate-200 grid sm:grid-cols-2 gap-4 text-xs bg-slate-50 p-4 rounded">
+                    <div>
+                        <div class="font-extrabold uppercase text-slate-900 mb-1">Admission : formation initiale et par apprentissage</div>
+                        <p class="text-slate-700 leading-relaxed">L'inscription se fait en ligne sur la plateforme Parcoursup : <strong>www.parcoursup.fr</strong></p>
+                    </div>
+                    <div class="sm:border-l sm:border-slate-300 sm:pl-4">
+                        <div class="font-extrabold uppercase text-slate-900 mb-1">Infos utiles</div>
+                        <div class="text-slate-800"><strong>Secrétariat BTS</strong></div>
+                        <div class="text-slate-800">03 29 45 32 00 / Courriel : <strong>assistant.chefdetravaux@gmail.com</strong></div>
+                        <div class="text-slate-700">1 place Paul Lemagny - 55000 Bar le Duc</div>
+                        <div class="text-dsfr-blue underline text-[11px] break-all">https://sites.ac-nancy-metz.fr/lyc-poincare-bar-le-duc</div>
+                    </div>
+                </div>
+            `;
+
+            if (id === 'bts-ciel') {
+                const cyberBanner = `
+                    <div class="relative overflow-hidden bg-gradient-to-r from-[#13071c] via-[#210d35] to-[#0a132c] text-white p-5 sm:p-6 rounded-t-md border-b-4 border-fuchsia-500">
+                        <div class="font-mono text-[10px] text-cyan-400/60 tracking-widest mb-2 select-none overflow-hidden whitespace-nowrap">10001010101001100011100110010101101001011010000100110100101001000010</div>
+                        <div class="relative z-10 flex flex-wrap items-start justify-between gap-4">
+                            <div>
+                                <div class="text-xs sm:text-sm font-extrabold tracking-wider uppercase text-purple-200 leading-snug">CYBERSÉCURITÉ<br>INFORMATIQUE ET RÉSEAUX<br>ÉLECTRONIQUE</div>
+                                <div class="text-4xl sm:text-5xl font-black tracking-tight text-white mt-1">CIEL</div>
+                                <div class="text-xs text-slate-300 mt-1">anciennement Systèmes Numériques</div>
+                            </div>
+                            ${miniLogoHtml}
+                        </div>
+                        <div class="relative z-10 mt-4 pt-3 border-t border-white/15 text-center font-extrabold text-xs sm:text-sm tracking-wide uppercase text-white">
+                            DES DIPLÔMES INNOVANTS POUR UN MONDE RESPONSABLE
+                        </div>
+                    </div>
+                `;
+                if (page === 1) {
+                    return `
+                        <div class="bg-white text-slate-900 ${widthClass} rounded-md shadow-2xl overflow-hidden">
+                            ${cyberBanner}
+                            <div class="p-5 sm:p-7 space-y-4 text-xs sm:text-sm">
+                                <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-200 pb-3">
+                                    <h3 class="text-lg sm:text-xl font-extrabold text-slate-900">BTS Cybersécurité, Informatique et réseaux, Électronique</h3>
+                                    <span class="bg-purple-900 text-white font-mono text-xs font-bold px-3 py-1 rounded">Code RNCP: 37391</span>
+                                </div>
+                                <p class="text-slate-700 leading-relaxed">Ce BTS permet d'acquérir les compétences spécifiques aux métiers des réseaux informatiques, de la programmation et de la cybersécurité.</p>
+                                <div class="grid sm:grid-cols-2 gap-4 bg-slate-50 border border-slate-200 rounded p-4">
+                                    <div>
+                                        <div class="font-extrabold text-purple-900 border-b border-slate-300 pb-1 mb-2">Principaux enseignements</div>
+                                        <ul class="space-y-1 text-slate-800 list-disc pl-4">
+                                            <li>Étude et conception de réseaux informatiques</li>
+                                            <li>Exploitation et maintenance de réseaux informatiques</li>
+                                            <li>Valorisation de la donnée et cybersécurité</li>
+                                        </ul>
+                                    </div>
+                                    <div>
+                                        <div class="font-extrabold text-purple-900 border-b border-slate-300 pb-1 mb-2">Débouchés professionnels</div>
+                                        <ul class="space-y-1 text-slate-800 list-disc pl-4">
+                                            <li>Développement web, logiciel, jeux vidéo</li>
+                                            <li>Administration système ou réseaux</li>
+                                            <li>Cybersécurité</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    `;
+                } else {
+                    return `
+                        <div class="bg-white text-slate-900 ${widthClass} rounded-md shadow-2xl overflow-hidden">
+                            ${cyberBanner}
+                            <div class="p-5 sm:p-7 space-y-4 text-xs sm:text-sm">
+                                <h4 class="text-lg font-extrabold text-purple-900">Les stages &amp; Erasmus+</h4>
+                                <p class="text-slate-700"><strong>8 semaines de stage</strong> en 1re année. Mobilité européenne Erasmus+ possible (aides jusqu'à 1 900 €).</p>
+                                ${originalFooterHtml}
+                            </div>
+                        </div>
+                    `;
+                }
+            }
+
+            if (id === 'bts-sio') {
+                const sioBanner = `
+                    <div class="bg-gradient-to-r from-[#064e3b] via-[#047857] to-[#0f766e] text-white p-5 sm:p-6 rounded-t-md border-b-4 border-emerald-300">
+                        <div class="flex flex-wrap items-center justify-between gap-4">
+                            <div>
+                                <div class="font-mono text-xs font-extrabold tracking-wider text-emerald-200">PROGRAMMATION • SYSTÈMES &amp; RÉSEAUX • CYBERSÉCURITÉ &lt;/&gt;</div>
+                                <h3 class="text-lg sm:text-2xl font-black mt-2">BTS Services Informatiques aux Organisations</h3>
+                            </div>
+                            ${miniLogoHtml}
+                        </div>
+                    </div>
+                `;
+                if (page === 1) {
+                    return `
+                        <div class="bg-white text-slate-900 ${widthClass} rounded-md shadow-2xl overflow-hidden">
+                            ${sioBanner}
+                            <div class="p-5 sm:p-7 space-y-4 text-xs sm:text-sm">
+                                <div class="flex items-center justify-between border-b border-slate-200 pb-2">
+                                    <span class="font-extrabold text-emerald-900 uppercase text-xs">Options SISR &amp; SLAM</span>
+                                    <span class="bg-emerald-800 text-white font-mono text-xs font-bold px-3 py-1 rounded">Code RNCP : 40792</span>
+                                </div>
+                                <p class="text-slate-700 leading-relaxed">Techniciens spécialisés en solutions logicielles (SLAM) ou infrastructures, systèmes et réseaux (SISR).</p>
+                            </div>
+                        </div>
+                    `;
+                } else {
+                    return `
+                        <div class="bg-white text-slate-900 ${widthClass} rounded-md shadow-2xl overflow-hidden">
+                            ${sioBanner}
+                            <div class="p-5 sm:p-7 space-y-4 text-xs sm:text-sm">
+                                <p class="text-slate-700"><strong>10 à 12 semaines de stage</strong> sur les deux années. Mobilité Erasmus+ jusqu'à 1 900 €.</p>
+                                ${originalFooterHtml}
+                            </div>
+                        </div>
+                    `;
+                }
+            }
+
+            if (id === 'bts-ndrc') {
+                const ndrcBanner = `
+                    <div class="bg-gradient-to-r from-[#0369a1] via-[#0284c7] to-[#0ea5e9] text-white p-5 sm:p-6 rounded-t-md border-b-4 border-sky-200">
+                        <div class="flex flex-wrap items-center justify-between gap-4">
+                            <div>
+                                <span class="bg-white/20 text-white font-mono text-xs font-bold px-2.5 py-0.5 rounded">Code RNCP: 38368</span>
+                                <h3 class="text-lg sm:text-2xl font-black mt-2">BTS Négociation et Digitalisation de la Relation Client</h3>
+                            </div>
+                            ${miniLogoHtml}
+                        </div>
+                    </div>
+                `;
+                return `
+                    <div class="bg-white text-slate-900 ${widthClass} rounded-md shadow-2xl overflow-hidden">
+                        ${ndrcBanner}
+                        <div class="p-5 sm:p-7 space-y-4 text-xs sm:text-sm">
+                            <p class="text-slate-700">${page === 1 ? 'Formation commerciale centrée sur la négociation vente, la digitalisation à distance et l’animation réseau.' : '16 semaines de stage en entreprise réparties sur 2 ans. Mobilité Erasmus+ jusqu’à 1 900 €.'}</p>
+                            ${page === 2 ? originalFooterHtml : ''}
+                        </div>
+                    </div>
+                `;
+            }
+
+            if (id === 'bts-gpme') {
+                const gpmeBanner = `
+                    <div class="bg-gradient-to-r from-[#7c2d12] via-[#b45309] to-[#d97706] text-white p-5 sm:p-6 rounded-t-md border-b-4 border-amber-200">
+                        <div class="flex flex-wrap items-center justify-between gap-4">
+                            <div>
+                                <span class="bg-white/20 text-white font-mono text-xs font-bold px-2.5 py-0.5 rounded">Code RNCP : 38363 • Alternance</span>
+                                <h3 class="text-lg sm:text-2xl font-black mt-2">BTS Gestion de la PME (GPME)</h3>
+                            </div>
+                            ${miniLogoHtml}
+                        </div>
+                    </div>
+                `;
+                return `
+                    <div class="bg-white text-slate-900 ${widthClass} rounded-md shadow-2xl overflow-hidden">
+                        ${gpmeBanner}
+                        <div class="p-5 sm:p-7 space-y-4 text-xs sm:text-sm">
+                            <p class="text-slate-700">${page === 1 ? 'Collaborateur polyvalent du dirigeant de PME : gestion administrative, comptable, commerciale et RH.' : '1350 h sur 2 ans en contrat d’apprentissage rémunéré.'}</p>
+                            ${page === 2 ? originalFooterHtml : ''}
+                        </div>
+                    </div>
+                `;
+            }
+
+            if (id === 'bachelor-banque') {
+                return `
+                    <div class="bg-white text-slate-900 ${isZoomed ? 'w-full max-w-2xl' : 'w-full max-w-xl'} rounded-md shadow-2xl overflow-hidden border-4 border-white">
+                        <div class="bg-gradient-to-br from-slate-700 via-teal-900 to-emerald-950 p-8 text-center text-white">
+                            <div class="inline-block bg-[#007a4d] text-white font-black text-lg px-4 py-1.5 shadow-md">AVEC LA BANQUE J'INVESTIS POUR MON AVENIR !</div>
+                        </div>
+                        <div class="p-6 text-center space-y-4 bg-white">
+                            <div class="text-base font-extrabold text-[#007a78]">Formation Bac+3 Conseiller Clientèle des Particuliers en Banque Assurance (CFA DIFCAM)</div>
+                            <div class="inline-block bg-[#007a78] text-white font-extrabold text-xs px-3.5 py-1.5 rounded">au Crédit Agricole Alsace Vosges
