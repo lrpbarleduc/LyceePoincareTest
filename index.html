@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Cité Scolaire Raymond Poincaré • Bar-le-Duc | Académie de Nancy-Metz</title>
+    <title>Cité Scolaire Raymond Poincaré • Bar-le-Duc | Collège, Lycée & Enseignement Supérieur</title>
     <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
     <!-- Polices Google Fonts -->
@@ -13,7 +13,7 @@
     <!-- Icônes Lucide -->
     <script src="https://unpkg.com/lucide@latest"></script>
 
-    <!-- Charte Institutionnelle Académie de Nancy-Metz -->
+    <!-- Charte Institutionnelle Académie de Nancy-Metz / Région Grand Est / Meuse -->
     <script>
         tailwind.config = {
             theme: {
@@ -50,26 +50,33 @@
             <div class="flex items-center space-x-3">
                 <span class="inline-flex items-center gap-1.5 font-semibold text-white">
                     <span class="w-2 h-2 rounded-full bg-acad-marianne"></span>
-                    Académie de Nancy-Metz
+                    Académie de Nancy-Metz • Région Grand Est • Meuse
                 </span>
-                <span class="hidden md:inline text-white/40">|</span>
-                <span class="hidden md:inline text-white/85">Collège, Lycée Général, Technologique & Enseignement Supérieur • Bar-le-Duc (55)</span>
+                <span class="hidden lg:inline text-white/40">|</span>
+                <span class="hidden lg:inline text-white/85">1 Place Paul Lemagny, 55000 Bar-le-Duc • Tél. 03 29 45 32 00</span>
             </div>
 
-            <!-- Accès Numériques Rapides -->
-            <div class="flex items-center space-x-2 sm:space-x-3 ml-auto">
-                <button onclick="openPortalModal('Mon Bureau Numérique (ENT)')" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/10 hover:bg-acad-azure transition-colors font-medium">
+            <!-- Accès Numériques & Brochure Générale -->
+            <div class="flex flex-wrap items-center gap-2 sm:gap-2.5 ml-auto">
+                <a href="Brochure_Lycee_Raymond_Poincarre_BAR_LE_DUC_2026.pdf"
+                   target="_blank"
+                   rel="noopener"
+                   download="Brochure_Lycee_Raymond_Poincarre_BAR_LE_DUC_2026.pdf"
+                   class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-sky-500/20 hover:bg-sky-500/35 border border-sky-300/30 text-sky-100 transition-colors font-semibold">
+                    <i data-lucide="file-text" class="w-3.5 h-3.5"></i>
+                    <span>Brochure 2026 (PDF)</span>
+                </a>
+                <a href="https://cite-poincare.monbureaunumerique.fr"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/10 hover:bg-acad-azure transition-colors font-medium">
                     <i data-lucide="layout-grid" class="w-3.5 h-3.5"></i>
                     <span>ENT • MBN</span>
-                </button>
+                </a>
                 <button onclick="openPortalModal('Espace PRONOTE')" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-acad-marianne hover:bg-red-700 transition-colors font-semibold shadow-sm">
                     <i data-lucide="graduation-cap" class="w-3.5 h-3.5"></i>
                     <span>PRONOTE</span>
                 </button>
-                <a href="#contact-acces" class="hidden sm:inline-flex items-center gap-1 text-white/85 hover:text-white transition-colors pl-1">
-                    <i data-lucide="map-pin" class="w-3.5 h-3.5"></i>
-                    <span>Accès</span>
-                </a>
             </div>
         </div>
     </div>
@@ -84,7 +91,7 @@
                 </span>
                 <p class="text-xs sm:text-sm font-bold tracking-tight">
                     Journée Portes Ouvertes — <span class="underline decoration-white/70 underline-offset-2">Samedi 13 février 2027 de 9h00 à 12h30</span>
-                    <span class="hidden lg:inline font-normal text-white/90"> • Collège, Lycée Général & Technologique, BTS, Bachelor & Internat</span>
+                    <span class="hidden xl:inline font-normal text-white/90"> • Collège, Lycée Général & Technologique, BTS, Bachelor, GRETA-CFA & Internat</span>
                 </p>
             </div>
             <div class="flex items-center gap-2 flex-shrink-0">
@@ -92,8 +99,8 @@
                     <i data-lucide="calendar-plus" class="w-3.5 h-3.5"></i>
                     <span>Ajouter à mon agenda (.ics)</span>
                 </button>
-                <a href="#actualites" class="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-white text-acad-navy hover:bg-acad-sky text-xs font-extrabold transition-colors">
-                    <span>Programme</span>
+                <a href="#plan-localisation" class="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-white text-acad-navy hover:bg-acad-sky text-xs font-extrabold transition-colors">
+                    <span>Plan & Accès</span>
                     <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
                 </a>
             </div>
@@ -120,27 +127,27 @@
                             Cité Scolaire Raymond Poincaré
                         </span>
                         <span class="text-xs sm:text-sm font-semibold text-acad-azure mt-1 flex items-center gap-2">
-                            <span>Bar-le-Duc • Meuse</span>
+                            <span>Bar-le-Duc • Meuse (55)</span>
                             <span class="hidden sm:inline-block w-1.5 h-1.5 rounded-full bg-slate-300"></span>
-                            <span class="hidden sm:inline text-slate-600 font-medium">Collège, Lycée & Post-Bac</span>
+                            <span class="hidden sm:inline text-slate-600 font-medium">Collège, Lycée, BTS & Bachelor</span>
                         </span>
                     </div>
                 </a>
 
                 <!-- Navigation Desktop -->
                 <nav class="hidden xl:flex items-center space-x-1">
-                    <a href="#etablissement" class="px-3 py-2 rounded-xl text-sm font-semibold text-acad-navy hover:bg-acad-sky transition-colors">L'Établissement</a>
+                    <a href="#edito-histoire" class="px-3 py-2 rounded-xl text-sm font-semibold text-acad-navy hover:bg-acad-sky transition-colors">Édito & Histoire</a>
                     <a href="#formations" class="px-3 py-2 rounded-xl text-sm font-bold text-acad-azure bg-acad-sky hover:bg-blue-100 transition-colors">Formations & Plaquettes</a>
+                    <a href="#parcoursup-2027" class="px-3 py-2 rounded-xl text-sm font-semibold text-acad-navy hover:bg-acad-sky transition-colors">Parcoursup 2027</a>
+                    <a href="#vie-cite" class="px-3 py-2 rounded-xl text-sm font-semibold text-acad-navy hover:bg-acad-sky transition-colors">Vie de la Cité & Internat</a>
                     <a href="#decouvrir-barleduc" class="px-3 py-2 rounded-xl text-sm font-semibold text-acad-navy hover:bg-acad-sky transition-colors">Bar-le-Duc</a>
-                    <a href="#vie-lyceenne" class="px-3 py-2 rounded-xl text-sm font-semibold text-acad-navy hover:bg-acad-sky transition-colors">Vie Lycéenne</a>
-                    <a href="#actualites" class="px-3 py-2 rounded-xl text-sm font-bold text-acad-marianne hover:bg-red-50 transition-colors">JPO • 13 Fév. 2027</a>
                 </nav>
 
                 <!-- Bouton Contact & Menu Mobile -->
                 <div class="flex items-center gap-2 sm:gap-3">
-                    <a href="#contact-acces" class="hidden sm:inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-acad-navy text-white text-sm font-semibold hover:bg-acad-azure transition-colors shadow-sm">
-                        <i data-lucide="phone" class="w-4 h-4"></i>
-                        <span>Contact</span>
+                    <a href="#plan-localisation" class="hidden sm:inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-acad-navy text-white text-sm font-semibold hover:bg-acad-azure transition-colors shadow-sm">
+                        <i data-lucide="map-pin" class="w-4 h-4"></i>
+                        <span>Plan & Contact</span>
                     </a>
                     <button id="mobile-menu-btn" aria-label="Ouvrir le menu" class="xl:hidden p-2.5 rounded-xl bg-slate-100 text-acad-navy hover:bg-slate-200 transition-colors">
                         <i data-lucide="menu" class="w-6 h-6"></i>
@@ -151,23 +158,20 @@
 
         <!-- Menu Mobile -->
         <div id="mobile-menu" class="hidden xl:hidden bg-white border-t border-slate-200 px-4 pt-3 pb-6 space-y-2 shadow-xl">
-            <a href="#etablissement" class="mobile-link block px-4 py-3 rounded-xl font-semibold text-acad-navy hover:bg-acad-sky">L'Établissement</a>
-            <a href="#formations" class="mobile-link block px-4 py-3 rounded-xl font-bold text-acad-azure bg-acad-sky">Formations & Plaquettes PDF</a>
-            <a href="#decouvrir-barleduc" class="mobile-link block px-4 py-3 rounded-xl font-semibold text-acad-navy hover:bg-acad-sky">Découvrir Bar-le-Duc (Vidéo)</a>
-            <a href="#vie-lyceenne" class="mobile-link block px-4 py-3 rounded-xl font-semibold text-acad-navy hover:bg-acad-sky">Vie Lycéenne & Internat</a>
-            <a href="#entreprises" class="mobile-link block px-4 py-3 rounded-xl font-semibold text-acad-navy hover:bg-acad-sky">Orientation & Entreprises</a>
-            <a href="#actualites" class="mobile-link block px-4 py-3 rounded-xl font-bold text-acad-marianne bg-red-50">Journée Portes Ouvertes (13 Fév. 2027)</a>
-            <div class="pt-2">
-                <a href="#contact-acces" class="mobile-link flex items-center justify-center gap-2 w-full py-3 rounded-xl bg-acad-navy text-white font-semibold">
-                    <i data-lucide="map-pin" class="w-4 h-4"></i>
-                    <span>Contact & Plan d'accès</span>
-                </a>
-            </div>
+            <a href="#edito-histoire" class="mobile-link block px-4 py-3 rounded-xl font-semibold text-acad-navy hover:bg-acad-sky">Édito du Proviseur, Histoire & Chiffres Clés</a>
+            <a href="#formations" class="mobile-link block px-4 py-3 rounded-xl font-bold text-acad-azure bg-acad-sky">Formations (Collège, Lycée, BTS, Bachelor)</a>
+            <a href="#parcoursup-2027" class="mobile-link block px-4 py-3 rounded-xl font-semibold text-acad-navy hover:bg-acad-sky">Calendrier Parcoursup 2027</a>
+            <a href="#vie-cite" class="mobile-link block px-4 py-3 rounded-xl font-semibold text-acad-navy hover:bg-acad-sky">Vie de la Cité, Internat & Restauration</a>
+            <a href="#decouvrir-barleduc" class="mobile-link block px-4 py-3 rounded-xl font-semibold text-acad-navy hover:bg-acad-sky">Découvrir Bar-le-Duc (Vidéo Lorànt Deutsch)</a>
+            <a href="#plan-localisation" class="mobile-link flex items-center justify-center gap-2 w-full py-3 rounded-xl bg-acad-navy text-white font-semibold mt-2">
+                <i data-lucide="map-pin" class="w-4 h-4"></i>
+                <span>Plan des bâtiments & Coordonnées</span>
+            </a>
         </div>
     </header>
 
     <!-- ==================== BANNIÈRE HÉROÏQUE INSTITUTIONNELLE ==================== -->
-    <section class="relative overflow-hidden bg-gradient-to-br from-white via-acad-sky/60 to-slate-100 pt-10 pb-16 lg:pt-16 lg:pb-24 border-b border-slate-200">
+    <section class="relative overflow-hidden bg-gradient-to-br from-white via-acad-sky/60 to-slate-100 pt-10 pb-16 lg:pt-16 lg:pb-20 border-b border-slate-200">
         <!-- Liseré tricolore discret -->
         <div class="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-acad-navy via-white to-acad-marianne"></div>
 
@@ -179,30 +183,30 @@
                     <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white border border-slate-200 shadow-sm">
                         <span class="w-2.5 h-2.5 rounded-full bg-acad-azure"></span>
                         <span class="text-xs sm:text-sm font-bold uppercase tracking-wider text-acad-navy">
-                            Établissement Public • Académie de Nancy-Metz
+                            Un continuum d'excellence de la 6e au Bac+3 • Bar-le-Duc
                         </span>
                     </div>
 
-                    <h1 class="font-display font-extrabold text-3xl sm:text-5xl lg:text-[3.2rem] text-acad-navy leading-[1.14] tracking-tight">
-                        Construire sa réussite du Collège au Post-Bac à la <span class="text-acad-azure">Cité Scolaire Poincaré</span>
+                    <h1 class="font-display font-extrabold text-3xl sm:text-5xl lg:text-[3.1rem] text-acad-navy leading-[1.14] tracking-tight">
+                        Construire son avenir à la <span class="text-acad-azure">Cité Scolaire Raymond Poincaré</span>
                     </h1>
 
                     <p class="text-base sm:text-lg text-slate-600 leading-relaxed max-w-2xl">
-                        Au cœur de Bar-le-Duc, la Cité scolaire Raymond Poincaré offre un cadre d'études exigeant et bienveillant : collège, voie générale, filières technologiques (STMG, STI2D, STL), enseignement artistique, sections européennes et pôle supérieur (BTS & Bachelor).
+                        Au cœur de Bar-le-Duc, notre cité scolaire réunit <strong>Collège</strong>, <strong>Lycée Général</strong> (10 spécialités), <strong>Lycée Technologique</strong> (STMG, STI2D, STL) et <strong>Enseignement Supérieur</strong> (4 BTS et 1 Bachelor Banque-Assurance en partenariat avec le GRETA-CFA Lorraine Ouest).
                     </p>
 
-                    <!-- Encart dédié Journée Portes Ouvertes -->
+                    <!-- Encart Journée Portes Ouvertes -->
                     <div class="p-4 sm:p-5 rounded-2xl bg-white border-l-4 border-acad-marianne shadow-inst flex flex-col sm:flex-row sm:items-center justify-between gap-4">
                         <div class="space-y-1">
                             <div class="inline-flex items-center gap-1.5 text-xs font-extrabold uppercase tracking-wider text-acad-marianne">
                                 <i data-lucide="calendar-days" class="w-4 h-4"></i>
-                                <span>Prochain rendez-vous</span>
+                                <span>Rendez-vous officiel 2027</span>
                             </div>
                             <div class="font-display font-extrabold text-base sm:text-lg text-acad-navy">
                                 Journée Portes Ouvertes : Samedi 13 février 2027
                             </div>
                             <p class="text-xs sm:text-sm text-slate-600">
-                                Accueil de <strong>9h00 à 12h30</strong> • Visite des filières, ateliers, laboratoires, internat et rencontre avec les équipes.
+                                De <strong>9h00 à 12h30</strong> au 1 Place Paul Lemagny • Visite des bâtiments A à F, laboratoires, FabLab, internat (« le château ») et échanges avec les équipes.
                             </p>
                         </div>
                         <button onclick="downloadJpoIcs()" class="flex-shrink-0 inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-acad-marianne hover:bg-red-700 text-white text-xs font-bold shadow-sm transition-colors">
@@ -214,29 +218,17 @@
                     <!-- Boutons d'action -->
                     <div class="flex flex-wrap items-center gap-3 sm:gap-4 pt-1">
                         <a href="#formations" class="inline-flex items-center gap-2.5 px-6 py-3.5 rounded-2xl bg-acad-navy hover:bg-acad-azure text-white font-bold text-sm sm:text-base shadow-inst transition-all">
-                            <i data-lucide="book-open" class="w-5 h-5"></i>
-                            <span>Découvrir nos formations & plaquettes</span>
+                            <i data-lucide="layers" class="w-5 h-5"></i>
+                            <span>Explorer l'offre de formation</span>
                         </a>
-                        <a href="#etablissement" class="inline-flex items-center gap-2 px-6 py-3.5 rounded-2xl bg-white hover:bg-slate-50 text-acad-navy border border-slate-300 font-bold text-sm sm:text-base transition-all">
-                            <span>Visiter l'établissement</span>
-                            <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                        <a href="Brochure_Lycee_Raymond_Poincarre_BAR_LE_DUC_2026.pdf"
+                           target="_blank"
+                           rel="noopener"
+                           download="Brochure_Lycee_Raymond_Poincarre_BAR_LE_DUC_2026.pdf"
+                           class="inline-flex items-center gap-2 px-6 py-3.5 rounded-2xl bg-white hover:bg-slate-50 text-acad-navy border border-slate-300 font-bold text-sm sm:text-base transition-all">
+                            <i data-lucide="file-down" class="w-4 h-4 text-acad-azure"></i>
+                            <span>Brochure complète 2026 (PDF)</span>
                         </a>
-                    </div>
-
-                    <!-- Chiffres clés -->
-                    <div class="grid grid-cols-3 gap-4 pt-6 border-t border-slate-200 max-w-xl">
-                        <div>
-                            <div class="font-display font-extrabold text-2xl sm:text-3xl text-acad-navy">1 250+</div>
-                            <div class="text-xs sm:text-sm text-slate-600 font-medium">Élèves & Étudiants</div>
-                        </div>
-                        <div>
-                            <div class="font-display font-extrabold text-2xl sm:text-3xl text-acad-azure">5</div>
-                            <div class="text-xs sm:text-sm text-slate-600 font-medium">Formations Post-Bac</div>
-                        </div>
-                        <div>
-                            <div class="font-display font-extrabold text-2xl sm:text-3xl text-acad-marianne">96 %</div>
-                            <div class="text-xs sm:text-sm text-slate-600 font-medium">Réussite aux examens</div>
-                        </div>
                     </div>
                 </div>
 
@@ -246,7 +238,7 @@
                         <div class="flex items-center justify-between gap-2 mb-4">
                             <span class="text-xs font-extrabold uppercase tracking-wider text-acad-navy">Identité officielle</span>
                             <span class="px-3 py-1 rounded-full bg-acad-sky text-acad-azure text-xs font-bold">
-                                UAI : 0550002D
+                                Fondée en 1857 • UAI 0550002D
                             </span>
                         </div>
 
@@ -261,16 +253,22 @@
 
                         <div class="text-center mt-4 space-y-1">
                             <h2 class="font-display font-bold text-lg text-acad-navy">Cité Scolaire Raymond Poincaré</h2>
-                            <p class="text-xs text-slate-500 font-medium">55000 Bar-le-Duc • Région Grand Est</p>
+                            <p class="text-xs text-slate-500 font-medium">1 Place Paul Lemagny • 55000 Bar-le-Duc</p>
                         </div>
 
-                        <div class="mt-5 pt-4 border-t border-slate-100 grid grid-cols-2 gap-2.5 text-center">
-                            <a href="#formations" class="p-2.5 rounded-xl bg-acad-sky hover:bg-blue-100 text-acad-navy text-xs font-bold transition-colors">
-                                6 Plaquettes PDF
-                            </a>
-                            <a href="#decouvrir-barleduc" class="p-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-acad-navy text-xs font-bold transition-colors">
-                                Vidéo Bar-le-Duc
-                            </a>
+                        <div class="mt-5 pt-4 border-t border-slate-100 grid grid-cols-3 gap-2 text-center">
+                            <div class="p-2 rounded-xl bg-acad-sky/70">
+                                <div class="font-display font-extrabold text-base text-acad-navy">~1 400</div>
+                                <div class="text-[11px] font-semibold text-slate-600">Élèves</div>
+                            </div>
+                            <div class="p-2 rounded-xl bg-acad-sky/70">
+                                <div class="font-display font-extrabold text-base text-acad-azure">98 %</div>
+                                <div class="text-[11px] font-semibold text-slate-600">Réussite Bac</div>
+                            </div>
+                            <div class="p-2 rounded-xl bg-acad-sky/70">
+                                <div class="font-display font-extrabold text-base text-acad-marianne">5</div>
+                                <div class="text-[11px] font-semibold text-slate-600">Cursus Sup.</div>
+                            </div>
                         </div>
                     </div>
                 </div>
@@ -279,45 +277,998 @@
         </div>
     </section>
 
-    <!-- ==================== FORMATIONS & PLAQUETTES PDF ==================== -->
-    <section id="formations" class="py-16 lg:py-24 bg-acad-slate">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
-                <div>
-                    <span class="text-xs font-extrabold uppercase tracking-wider text-acad-azure">Parcours scolaires & étudiants</span>
-                    <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-acad-navy mt-1">
-                        Nos Formations & Plaquettes à Télécharger
-                    </h2>
-                    <p class="text-sm sm:text-base text-slate-600 mt-2 max-w-2xl">
-                        Consultez l'offre de formation complète de la Cité scolaire et téléchargez directement les plaquettes officielles des filières STMG, BTS et Bachelor.
-                    </p>
+    <!-- ==================== ÉDITO DU PROVISEUR, HISTOIRE & CHIFFRES CLÉS ==================== -->
+    <section id="edito-histoire" class="py-16 lg:py-20 bg-white border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-14">
+            
+            <!-- Édito & Histoire en 2 colonnes -->
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-stretch">
+                
+                <!-- Édito du Proviseur Julien Pisselet (7 colonnes) -->
+                <div class="lg:col-span-7 bg-acad-slate rounded-3xl p-7 sm:p-9 border border-slate-200 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center gap-3 mb-5">
+                            <div class="w-11 h-11 rounded-2xl bg-acad-navy text-white flex items-center justify-center">
+                                <i data-lucide="quote" class="w-5 h-5"></i>
+                            </div>
+                            <div>
+                                <span class="text-xs font-extrabold uppercase tracking-wider text-acad-azure">Mot d'accueil</span>
+                                <h2 class="font-display font-extrabold text-2xl text-acad-navy">Édito du Proviseur</h2>
+                            </div>
+                        </div>
+
+                        <div class="space-y-3.5 text-sm sm:text-base text-slate-700 leading-relaxed">
+                            <p>
+                                « Chers membres de la communauté scolaire de la cité scolaire Raymond Poincaré,
+                            </p>
+                            <p>
+                                Nouvellement nommé Proviseur, je remercie l'équipe de direction pour son accueil, qui me permet de prendre mes fonctions avec sérénité. Fort de mon expérience en France et à l'étranger, je souhaite, avec l'équipe en place, assurer la continuité pédagogique et accompagner les nombreux projets qui enrichissent les parcours de nos élèves, du collège au BTS.
+                            </p>
+                            <p>
+                                À cette rentrée, la cité scolaire accueille <strong>près de 1 400 élèves</strong>, dont 1 000 de la seconde au BTS. Cet établissement reconnu offre un continuum de formation du collège au Bac+2/+3, dans un cadre exigeant et bienveillant. La diversité de nos enseignements — options sportives, artistiques, scientifiques et linguistiques, spécialités générales et filières technologiques (STMG, STI2D, STL) — permet à chacun de construire un parcours personnalisé et de préparer sereinement son orientation post-baccalauréat, en lien étroit avec les familles.
+                            </p>
+                            <p>
+                                Inscrite dans une dynamique territoriale avec le <strong>Département de la Meuse</strong> et la <strong>Région Grand Est</strong>, la cité scolaire est également un acteur majeur de la formation professionnelle grâce à son <strong>GRETA-CFA</strong>, proposant des parcours en alternance et en formation continue. »
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="mt-6 pt-5 border-t border-slate-200 flex items-center justify-between flex-wrap gap-3">
+                        <div>
+                            <div class="font-display font-extrabold text-lg text-acad-navy">Julien PISSELET</div>
+                            <div class="text-xs sm:text-sm font-semibold text-acad-azure">Proviseur de la Cité scolaire Raymond Poincaré</div>
+                        </div>
+                        <span class="px-3 py-1.5 rounded-xl bg-white border border-slate-200 text-xs font-bold text-slate-600">
+                            Brochure officielle • Mars 2026
+                        </span>
+                    </div>
                 </div>
 
-                <!-- Filtres par cycle -->
-                <div class="flex flex-wrap gap-2">
-                    <button data-cat="all" class="formation-tab-btn px-4 py-2 rounded-xl bg-acad-navy text-white text-xs sm:text-sm font-bold border border-acad-navy transition-colors">
-                        Toutes les filières
-                    </button>
-                    <button data-cat="general" class="formation-tab-btn px-4 py-2 rounded-xl bg-white text-acad-navy text-xs sm:text-sm font-bold border border-slate-200 hover:border-acad-navy transition-colors">
-                        Seconde & Bac Général
-                    </button>
-                    <button data-cat="techno" class="formation-tab-btn px-4 py-2 rounded-xl bg-white text-acad-navy text-xs sm:text-sm font-bold border border-slate-200 hover:border-acad-navy transition-colors">
-                        Voie Technologique
-                    </button>
-                    <button data-cat="postbac" class="formation-tab-btn px-4 py-2 rounded-xl bg-white text-acad-navy text-xs sm:text-sm font-bold border border-slate-200 hover:border-acad-navy transition-colors">
-                        Post-Bac (BTS & Bachelor)
-                    </button>
+                <!-- Un peu d'histoire (5 colonnes) -->
+                <div class="lg:col-span-5 bg-gradient-to-br from-acad-navy to-acad-navyDark text-white rounded-3xl p-7 sm:p-9 shadow-inst flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center gap-3 mb-5">
+                            <div class="w-11 h-11 rounded-2xl bg-white/10 text-sky-300 flex items-center justify-center">
+                                <i data-lucide="landmark" class="w-5 h-5"></i>
+                            </div>
+                            <div>
+                                <span class="text-xs font-extrabold uppercase tracking-wider text-sky-300">Patrimoine & Mémoire</span>
+                                <h2 class="font-display font-extrabold text-2xl text-white">Un peu d'histoire</h2>
+                            </div>
+                        </div>
+
+                        <div class="space-y-4 text-sm text-white/90 leading-relaxed">
+                            <div class="p-3.5 rounded-2xl bg-white/5 border border-white/10">
+                                <div class="font-bold text-sky-300 text-xs uppercase mb-1">XVIe siècle — 1854 & 1857</div>
+                                <p>
+                                    Inscrit dans une histoire qui remonte au XVIe siècle, l'ancien collège devient <strong>Lycée Impérial en 1854</strong> le long de l'Ornain et est inauguré en <strong>1857</strong>.
+                                </p>
+                            </div>
+                            <div class="p-3.5 rounded-2xl bg-white/5 border border-white/10">
+                                <div class="font-bold text-sky-300 text-xs uppercase mb-1">1935 — Hommage à Raymond Poincaré</div>
+                                <p>
+                                    Le lycée est nommé en 1935 en hommage à <strong>Raymond Poincaré</strong>, ancien élève de l'établissement et Président de la République.
+                                </p>
+                            </div>
+                            <div class="p-3.5 rounded-2xl bg-white/5 border border-white/10">
+                                <div class="font-bold text-sky-300 text-xs uppercase mb-1">Années 1960 à aujourd'hui</div>
+                                <p>
+                                    Extension des bâtiments, internat modernisé, gymnases, laboratoires, filières technologiques et BTS, tout en préservant un patrimoine remarquable : <strong>la chapelle, la collection historique de physique et la salle René Gateaux</strong>.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mt-6 pt-4 border-t border-white/15 flex items-center justify-between text-xs text-sky-200">
+                        <span>Cour impériale & Parc du fer à cheval</span>
+                        <a href="#plan-localisation" class="font-bold underline hover:text-white">Voir le plan des bâtiments →</a>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Chiffres Clés de la Brochure 2026 -->
+            <div>
+                <div class="text-center max-w-2xl mx-auto mb-8">
+                    <span class="text-xs font-extrabold uppercase tracking-wider text-acad-azure">Repères chiffrés</span>
+                    <h3 class="font-display font-extrabold text-2xl sm:text-3xl text-acad-navy mt-1">
+                        La Cité Scolaire en Chiffres Clés
+                    </h3>
+                </div>
+
+                <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4">
+                    <div class="p-5 rounded-2xl bg-acad-slate border border-slate-200 text-center">
+                        <div class="font-display font-extrabold text-2xl sm:text-3xl text-acad-navy">1857</div>
+                        <div class="text-xs font-bold text-slate-700 mt-1">Inauguration</div>
+                        <div class="text-[11px] text-slate-500">Lycée impérial dès 1854</div>
+                    </div>
+                    <div class="p-5 rounded-2xl bg-acad-slate border border-slate-200 text-center">
+                        <div class="font-display font-extrabold text-2xl sm:text-3xl text-acad-azure">2</div>
+                        <div class="text-xs font-bold text-slate-700 mt-1">Établissements</div>
+                        <div class="text-[11px] text-slate-500">Collège et Lycée réunis</div>
+                    </div>
+                    <div class="p-5 rounded-2xl bg-acad-slate border border-slate-200 text-center">
+                        <div class="font-display font-extrabold text-2xl sm:text-3xl text-acad-navy">340</div>
+                        <div class="text-xs font-bold text-slate-700 mt-1">Collégiens</div>
+                        <div class="text-[11px] text-slate-500">13 divisions + 2 ULIS</div>
+                    </div>
+                    <div class="p-5 rounded-2xl bg-acad-slate border border-slate-200 text-center">
+                        <div class="font-display font-extrabold text-2xl sm:text-3xl text-acad-navy">850 – 1 250</div>
+                        <div class="text-xs font-bold text-slate-700 mt-1">Lycéens & Étudiants</div>
+                        <div class="text-[11px] text-slate-500">27 divisions + 6 classes sup.</div>
+                    </div>
+                    <div class="p-5 rounded-2xl bg-acad-slate border border-slate-200 text-center">
+                        <div class="font-display font-extrabold text-2xl sm:text-3xl text-acad-marianne">98 %</div>
+                        <div class="text-xs font-bold text-slate-700 mt-1">Réussite au Bac</div>
+                        <div class="text-[11px] text-slate-500">Général & Technologique</div>
+                    </div>
+                    <div class="p-5 rounded-2xl bg-acad-slate border border-slate-200 text-center">
+                        <div class="font-display font-extrabold text-2xl sm:text-3xl text-acad-navy">100</div>
+                        <div class="text-xs font-bold text-slate-700 mt-1">Élèves en internat</div>
+                        <div class="text-[11px] text-slate-500">Bâtiment « Le Château »</div>
+                    </div>
+                    <div class="p-5 rounded-2xl bg-acad-slate border border-slate-200 text-center">
+                        <div class="font-display font-extrabold text-2xl sm:text-3xl text-acad-azure">80</div>
+                        <div class="text-xs font-bold text-slate-700 mt-1">Étudiants Post-Bac</div>
+                        <div class="text-[11px] text-slate-500">Dont 35 apprentis</div>
+                    </div>
+                    <div class="p-5 rounded-2xl bg-acad-slate border border-slate-200 text-center">
+                        <div class="font-display font-extrabold text-2xl sm:text-3xl text-acad-navy">130</div>
+                        <div class="text-xs font-bold text-slate-700 mt-1">Enseignants</div>
+                        <div class="text-[11px] text-slate-500">Équipe pédagogique</div>
+                    </div>
+                    <div class="p-5 rounded-2xl bg-acad-slate border border-slate-200 text-center">
+                        <div class="font-display font-extrabold text-2xl sm:text-3xl text-acad-navy">40</div>
+                        <div class="text-xs font-bold text-slate-700 mt-1">Personnels admin.</div>
+                        <div class="text-[11px] text-slate-500">Direction, vie scolaire, santé</div>
+                    </div>
+                    <div class="p-5 rounded-2xl bg-acad-slate border border-slate-200 text-center">
+                        <div class="font-display font-extrabold text-2xl sm:text-3xl text-acad-navy">35</div>
+                        <div class="text-xs font-bold text-slate-700 mt-1">Agents territoriaux</div>
+                        <div class="text-[11px] text-slate-500">Restauration & maintenance</div>
+                    </div>
                 </div>
             </div>
 
-            <!-- Grille dynamique des formations -->
-            <div id="formations-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
-                <!-- Contenu généré par JavaScript -->
+        </div>
+    </section>
+
+    <!-- ==================== NAVIGATION PAR ONGLETS : L'OFFRE DE FORMATION DÉTAILLÉE ==================== -->
+    <section id="formations" class="py-16 lg:py-24 bg-acad-slate">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-3xl mb-10">
+                <span class="text-xs font-extrabold uppercase tracking-wider text-acad-azure">De la 6e au Bac+3</span>
+                <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-acad-navy mt-1">
+                    L'Offre de Formation Complète
+                </h2>
+                <p class="text-sm sm:text-base text-slate-600 mt-2">
+                    Sélectionnez un cycle pour explorer les enseignements, options, spécialités, taux de réussite aux examens et plaquettes PDF officielles à télécharger.
+                </p>
+            </div>
+
+            <!-- Barre d'onglets des 4 grands pôles de la brochure -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 mb-10">
+                <button onclick="switchFormationCycle('college')" id="tab-college" class="cycle-tab text-left p-4 rounded-2xl border-2 border-acad-navy bg-acad-navy text-white shadow-inst transition-all">
+                    <div class="text-[11px] font-extrabold uppercase tracking-wider opacity-80">01 • Cycle 3 & Cycle 4</div>
+                    <div class="font-display font-extrabold text-base sm:text-lg mt-0.5">Le Collège (6e à 3e)</div>
+                    <div class="text-xs opacity-85 mt-1">340 élèves • Bi-langue, ULIS & Options</div>
+                </button>
+
+                <button onclick="switchFormationCycle('general')" id="tab-general" class="cycle-tab text-left p-4 rounded-2xl border-2 border-slate-200 bg-white text-acad-navy hover:border-acad-azure transition-all">
+                    <div class="text-[11px] font-extrabold uppercase tracking-wider text-acad-azure">02 • Lycée Général</div>
+                    <div class="font-display font-extrabold text-base sm:text-lg mt-0.5">2nde G/T & Voie Générale</div>
+                    <div class="text-xs text-slate-500 mt-1">8 options & 10 spécialités</div>
+                </button>
+
+                <button onclick="switchFormationCycle('techno')" id="tab-techno" class="cycle-tab text-left p-4 rounded-2xl border-2 border-slate-200 bg-white text-acad-navy hover:border-acad-azure transition-all">
+                    <div class="text-[11px] font-extrabold uppercase tracking-wider text-acad-azure">03 • Lycée Technologique</div>
+                    <div class="font-display font-extrabold text-base sm:text-lg mt-0.5">STMG, STI2D & STL</div>
+                    <div class="text-xs text-slate-500 mt-1">Plaquette STMG & Résultats Bac</div>
+                </button>
+
+                <button onclick="switchFormationCycle('superieur')" id="tab-superieur" class="cycle-tab text-left p-4 rounded-2xl border-2 border-slate-200 bg-white text-acad-navy hover:border-acad-marianne transition-all">
+                    <div class="text-[11px] font-extrabold uppercase tracking-wider text-acad-marianne">04 • Post-Bac & Alternance</div>
+                    <div class="font-display font-extrabold text-base sm:text-lg mt-0.5">BTS & Bachelor Banque</div>
+                    <div class="text-xs text-slate-500 mt-1">5 plaquettes PDF & GRETA-CFA</div>
+                </button>
+            </div>
+
+            <!-- ==================== CONTENU ONGLET 1 : LE COLLÈGE ==================== -->
+            <div id="panel-college" class="cycle-panel space-y-8">
+                <div class="bg-white rounded-3xl p-6 sm:p-8 shadow-inst border border-slate-200">
+                    <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4 pb-6 border-b border-slate-100">
+                        <div>
+                            <span class="px-3 py-1 rounded-full bg-acad-sky text-acad-navy text-xs font-extrabold uppercase">01 • Le Collège Raymond Poincaré</span>
+                            <h3 class="font-display font-extrabold text-2xl sm:text-3xl text-acad-navy mt-2">
+                                340 élèves répartis dans 13 divisions & 2 dispositifs ULIS
+                            </h3>
+                            <p class="text-sm text-slate-600 mt-1">
+                                3 divisions de 6e • 3 divisions de 5e • 3 divisions de 4e • 4 divisions de 3e • 2 dispositifs ULIS (capacité 12 élèves par dispositif, PPS et inclusion en classe ordinaire).
+                            </p>
+                        </div>
+                        <!-- Résultats DNB 2024 issus de la brochure -->
+                        <div class="bg-acad-navy text-white rounded-2xl p-4 sm:p-5 flex-shrink-0">
+                            <div class="text-[11px] font-bold uppercase tracking-wider text-sky-300">Diplôme National du Brevet (2024)</div>
+                            <div class="flex items-baseline gap-3 mt-1">
+                                <span class="font-display font-extrabold text-3xl text-white">86 %</span>
+                                <span class="text-xs text-white/85">de réussite (74 admis / 86 présents)</span>
+                            </div>
+                            <div class="text-xs text-sky-200 font-semibold mt-1">
+                                68 mentions dont 29 mentions « Très Bien »
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Accompagnement, Langues & 4 Parcours Éducatifs -->
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 pt-6">
+                        <div class="p-5 rounded-2xl bg-acad-slate border border-slate-200/80 space-y-2.5">
+                            <div class="font-display font-bold text-lg text-acad-navy flex items-center gap-2">
+                                <i data-lucide="heart-handshake" class="w-5 h-5 text-acad-azure"></i>
+                                <span>Accompagnement & Devoirs Faits</span>
+                            </div>
+                            <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                                Transition école-collège accompagnée, service de vie scolaire (CPE et assistants d'éducation) et dispositif <strong>« Devoirs faits »</strong> intégré à l'emploi du temps en 6e (au moins 1h/semaine encadrée par des enseignants de français, mathématiques et langues).
+                            </p>
+                        </div>
+
+                        <div class="p-5 rounded-2xl bg-acad-slate border border-slate-200/80 space-y-2.5">
+                            <div class="font-display font-bold text-lg text-acad-navy flex items-center gap-2">
+                                <i data-lucide="globe" class="w-5 h-5 text-acad-azure"></i>
+                                <span>Politique des Langues</span>
+                            </div>
+                            <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                                <strong>Section bi-langue Allemand / Anglais dès la 6e</strong> (4h d'anglais + 2h d'allemand) ou découverte de l'espagnol (1h/15 jours). Sortie au marché de Noël de Trèves (6e/5e) et semaine d'échange scolaire à <strong>Karlsruhe</strong> (4e/3e).
+                            </p>
+                        </div>
+
+                        <div class="p-5 rounded-2xl bg-acad-slate border border-slate-200/80 space-y-2.5">
+                            <div class="font-display font-bold text-lg text-acad-navy flex items-center gap-2">
+                                <i data-lucide="compass" class="w-5 h-5 text-acad-marianne"></i>
+                                <span>Les 4 Parcours Éducatifs</span>
+                            </div>
+                            <ul class="text-xs sm:text-sm text-slate-600 space-y-1">
+                                <li>• <strong>Parcours Avenir :</strong> découverte des métiers et orientation</li>
+                                <li>• <strong>Parcours Citoyen :</strong> valeurs de la République, EMI, CVC</li>
+                                <li>• <strong>Parcours Santé :</strong> prévention et bien-être</li>
+                                <li>• <strong>PEAC :</strong> éducation artistique et culturelle</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Les 4 Enseignements Optionnels du Collège -->
+                    <div class="mt-6 pt-6 border-t border-slate-100">
+                        <h4 class="font-display font-bold text-base uppercase tracking-wider text-acad-navy mb-4">
+                            Les Enseignements Optionnels au Collège
+                        </h4>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+                            <div class="p-4 rounded-2xl border border-slate-200 bg-white">
+                                <span class="text-xs font-extrabold text-acad-azure">Sport & Citoyenneté</span>
+                                <div class="font-display font-bold text-base text-acad-navy mt-1">Option Handball</div>
+                                <p class="text-xs text-slate-600 mt-1.5 leading-relaxed">
+                                    Pratique renforcée, hygiène de vie, organisation de rencontres, tenue de table de marque, arbitrage et découverte du haut niveau.
+                                </p>
+                            </div>
+                            <div class="p-4 rounded-2xl border border-slate-200 bg-white">
+                                <span class="text-xs font-extrabold text-acad-azure">Dès la 5e • Bonus DNB</span>
+                                <div class="font-display font-bold text-base text-acad-navy mt-1">Option Latin</div>
+                                <p class="text-xs text-slate-600 mt-1.5 leading-relaxed">
+                                    1h/semaine en 5e, 2h/semaine en 4e et 3e. Permet d'obtenir <strong>10 à 20 points bonus</strong> au Diplôme National du Brevet.
+                                </p>
+                            </div>
+                            <div class="p-4 rounded-2xl border border-slate-200 bg-white">
+                                <span class="text-xs font-extrabold text-acad-azure">Culture & Patrimoine</span>
+                                <div class="font-display font-bold text-base text-acad-navy mt-1">Histoire des Arts</div>
+                                <p class="text-xs text-slate-600 mt-1.5 leading-relaxed">
+                                    Crée des passerelles entre les disciplines autour des œuvres, des courants artistiques et de la dimension culturelle des enseignements.
+                                </p>
+                            </div>
+                            <div class="p-4 rounded-2xl border border-slate-200 bg-white">
+                                <span class="text-xs font-extrabold text-acad-azure">Éducation aux Médias</span>
+                                <div class="font-display font-bold text-base text-acad-navy mt-1">Option Webmédia</div>
+                                <p class="text-xs text-slate-600 mt-1.5 leading-relaxed">
+                                    Initiation à la production et diffusion de contenus numériques, esprit critique et usage responsable de l'information.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ==================== CONTENU ONGLET 2 : LYCÉE — 2NDE G/T & VOIE GÉNÉRALE ==================== -->
+            <div id="panel-general" class="cycle-panel hidden space-y-8">
+                <div class="bg-white rounded-3xl p-6 sm:p-8 shadow-inst border border-slate-200">
+                    <div class="pb-6 border-b border-slate-100">
+                        <span class="px-3 py-1 rounded-full bg-acad-sky text-acad-navy text-xs font-extrabold uppercase">02 • Le Lycée Raymond Poincaré</span>
+                        <h3 class="font-display font-extrabold text-2xl sm:text-3xl text-acad-navy mt-2">
+                            Seconde Générale et Technologique & Filière Générale
+                        </h3>
+                        <p class="text-sm text-slate-600 mt-1">
+                            8 divisions de Seconde G/T • 5 divisions de Première Générale • 6 divisions de Terminale Générale • <strong>97,8 % de réussite au Bac Général (Session 2024 : 179 admis / 183 présents, 129 mentions dont 28 Très Bien et 2 félicitations du jury)</strong>.
+                        </p>
+                    </div>
+
+                    <!-- Enseignements optionnels de Seconde & Lycée -->
+                    <div class="pt-6">
+                        <h4 class="font-display font-bold text-base uppercase tracking-wider text-acad-azure mb-4">
+                            Créer l'ambition en 2nde G/T : Enseignements Découverte & Optionnels
+                        </h4>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+                            <div class="p-4 rounded-2xl bg-acad-slate border border-slate-200">
+                                <div class="font-display font-bold text-sm text-acad-navy">Option CIT – SI</div>
+                                <p class="text-xs text-slate-600 mt-1">Création et Innovation Technologiques & Sciences de l'Ingénieur : conception, prototypage et culture scientifique.</p>
+                            </div>
+                            <div class="p-4 rounded-2xl bg-acad-slate border border-slate-200">
+                                <div class="font-display font-bold text-sm text-acad-navy">Option SL (Sciences & Labo)</div>
+                                <p class="text-xs text-slate-600 mt-1">Démarche expérimentale en laboratoire, protocoles scientifiques, mesures et interprétation des résultats.</p>
+                            </div>
+                            <div class="p-4 rounded-2xl bg-acad-slate border border-slate-200">
+                                <div class="font-display font-bold text-sm text-acad-navy">Section Européenne Allemand</div>
+                                <p class="text-xs text-slate-600 mt-1">Renforcement linguistique et Histoire-Géographie en allemand, échanges internationaux et mention européenne au bac.</p>
+                            </div>
+                            <div class="p-4 rounded-2xl bg-acad-slate border border-slate-200">
+                                <div class="font-display font-bold text-sm text-acad-navy">Arts Plastiques (3h/sem.)</div>
+                                <p class="text-xs text-slate-600 mt-1">De la 2nde à la Terminale : dessin, peinture, volume, création numérique, histoire de l'art et expositions.</p>
+                            </div>
+                            <div class="p-4 rounded-2xl bg-acad-slate border border-slate-200">
+                                <div class="font-display font-bold text-sm text-acad-navy">Option Théâtre (3h/sem.)</div>
+                                <p class="text-xs text-slate-600 mt-1">Initiation et approfondissement du jeu de plateau, mise en scène et fréquentation de spectacles.</p>
+                            </div>
+                            <div class="p-4 rounded-2xl bg-acad-slate border border-slate-200">
+                                <div class="font-display font-bold text-sm text-acad-navy">Option EPS (3h/sem.)</div>
+                                <p class="text-xs text-slate-600 mt-1">Athlétisme, handball, natation, cross, training, prévention santé et organisation d'événements sportifs.</p>
+                            </div>
+                            <div class="p-4 rounded-2xl bg-acad-slate border border-slate-200">
+                                <div class="font-display font-bold text-sm text-acad-navy">Éducation Musicale (1h/sem.)</div>
+                                <p class="text-xs text-slate-600 mt-1">Ouvert à tous, pratique collective et étude des œuvres du programme national en 1ère et Terminale.</p>
+                            </div>
+                            <div class="p-4 rounded-2xl bg-acad-slate border border-slate-200">
+                                <div class="font-display font-bold text-sm text-acad-navy">Latin et/ou Grec (2h à 4h)</div>
+                                <p class="text-xs text-slate-600 mt-1">Étymologie, civilisation antique, sorties culturelles et valorisation des points au Baccalauréat.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Les 10 spécialités de la Voie Générale -->
+                    <div class="mt-8 pt-6 border-t border-slate-100">
+                        <h4 class="font-display font-bold text-base uppercase tracking-wider text-acad-navy mb-4">
+                            Les 10 Enseignements de Spécialité de la Voie Générale (4h en 1ère • 6h en Terminale)
+                        </h4>
+                        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+                            <div class="p-4 rounded-2xl border border-slate-200">
+                                <div class="font-display font-bold text-base text-acad-navy">Mathématiques</div>
+                                <p class="text-xs text-slate-600 mt-1">Algèbre, analyse, probabilités, statistiques, algorithmique et raisonnement logique pour les études supérieures.</p>
+                            </div>
+                            <div class="p-4 rounded-2xl border border-slate-200">
+                                <div class="font-display font-bold text-base text-acad-navy">Physique-Chimie</div>
+                                <p class="text-xs text-slate-600 mt-1">Modélisation, expérimentation en laboratoire, transformations de la matière, ondes et énergie.</p>
+                            </div>
+                            <div class="p-4 rounded-2xl border border-slate-200">
+                                <div class="font-display font-bold text-base text-acad-navy">Sciences de la Vie et de la Terre (SVT)</div>
+                                <p class="text-xs text-slate-600 mt-1">Organisation du vivant, enjeux contemporains de la planète, corps humain et santé (2h de TP/semaine).</p>
+                            </div>
+                            <div class="p-4 rounded-2xl border border-slate-200">
+                                <div class="font-display font-bold text-base text-acad-navy">Sciences de l'Ingénieur (SI)</div>
+                                <p class="text-xs text-slate-600 mt-1">Ingénierie, jumeaux numériques et prototypage. Parcours scientifique renforcé avec <strong>2h de physique supplémentaires</strong> (14h scientifiques).</p>
+                            </div>
+                            <div class="p-4 rounded-2xl border border-slate-200">
+                                <div class="font-display font-bold text-base text-acad-navy">Numérique & Sciences Informatiques (NSI)</div>
+                                <p class="text-xs text-slate-600 mt-1">Algorithmique, programmation, architectures matérielles, réseaux, bases de données et objets connectés en mode projet.</p>
+                            </div>
+                            <div class="p-4 rounded-2xl border border-slate-200">
+                                <div class="font-display font-bold text-base text-acad-navy">Sciences Économiques & Sociales (SES)</div>
+                                <p class="text-xs text-slate-600 mt-1">Croisement de l'économie, de la sociologie et des sciences politiques : argumentation, analyse et compréhension du monde contemporain.</p>
+                            </div>
+                            <div class="p-4 rounded-2xl border border-slate-200">
+                                <div class="font-display font-bold text-base text-acad-navy">Histoire-Géo, Géopolitique & Sc. Po. (HGGSP)</div>
+                                <p class="text-xs text-slate-600 mt-1">Analyse des grands enjeux géopolitiques internationaux, recherche documentaire, prise de parole et esprit critique.</p>
+                            </div>
+                            <div class="p-4 rounded-2xl border border-slate-200">
+                                <div class="font-display font-bold text-base text-acad-navy">Humanités, Littérature & Philosophie (HLP)</div>
+                                <p class="text-xs text-slate-600 mt-1">Culture humaniste, étude des textes fondateurs, expression écrite et orale autour des grandes questions contemporaines.</p>
+                            </div>
+                            <div class="p-4 rounded-2xl border border-slate-200">
+                                <div class="font-display font-bold text-base text-acad-navy">LLCE Anglais / Anglais Monde Contemporain</div>
+                                <p class="text-xs text-slate-600 mt-1">Niveau visé B2 en 1ère et C1 en Terminale : littérature, cinéma, presse internationale et civilisation anglophone.</p>
+                            </div>
+                            <div class="p-4 rounded-2xl border border-slate-200">
+                                <div class="font-display font-bold text-base text-acad-navy">LLCA Latin – Grec & Arts Plastiques</div>
+                                <p class="text-xs text-slate-600 mt-1">Littérature et langues de l'Antiquité (LLCA) ou Spécialité Arts Plastiques (pratique de projet, histoire de l'art, exposition).</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ==================== CONTENU ONGLET 3 : LA VOIE TECHNOLOGIQUE ==================== -->
+            <div id="panel-techno" class="cycle-panel hidden space-y-8">
+                <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+                    <!-- STMG -->
+                    <div class="bg-white rounded-3xl p-7 shadow-inst border border-slate-200 flex flex-col justify-between">
+                        <div>
+                            <span class="px-3 py-1 rounded-full bg-acad-azure text-white text-xs font-extrabold">2 div. 1ère • 2 div. Terminale</span>
+                            <h3 class="font-display font-extrabold text-2xl text-acad-navy mt-3">Bac Technologique STMG</h3>
+                            <p class="text-xs font-semibold text-acad-azure mt-1">Sciences et Technologies du Management et de la Gestion</p>
+                            <p class="text-sm text-slate-600 mt-3 leading-relaxed">
+                                Droit et économie, management, sciences de gestion et numérique. <strong>4 enseignements spécifiques en Terminale :</strong> Gestion et Finance, Mercatique (Marketing), Ressources Humaines et Communication, Systèmes d'Information et de Gestion.
+                            </p>
+                            <div class="mt-4 p-3.5 rounded-2xl bg-acad-slate text-xs text-slate-600">
+                                <strong>Poursuites d'études :</strong> BTS (+ de 25 spécialités dont SIO, NDRC, GPME), BUT, CPGE ECT, DCG, Écoles de commerce.
+                            </div>
+                        </div>
+                        <div class="mt-6 pt-4 border-t border-slate-100">
+                            <a href="Plaquette%20STMG%20R2024.pdf"
+                               target="_blank"
+                               rel="noopener"
+                               download="Plaquette STMG R2024.pdf"
+                               class="inline-flex items-center justify-center gap-2 w-full px-4 py-3 rounded-xl bg-acad-navy hover:bg-acad-azure text-white text-xs font-bold shadow-sm transition-colors">
+                                <i data-lucide="file-down" class="w-4 h-4"></i>
+                                <span>Télécharger la plaquette STMG (PDF)</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- STI2D -->
+                    <div class="bg-white rounded-3xl p-7 shadow-inst border border-slate-200 flex flex-col justify-between">
+                        <div>
+                            <span class="px-3 py-1 rounded-full bg-emerald-600 text-white text-xs font-extrabold">100 % de réussite au Bac 2024</span>
+                            <h3 class="font-display font-extrabold text-2xl text-acad-navy mt-3">Bac Technologique STI2D</h3>
+                            <p class="text-xs font-semibold text-emerald-700 mt-1">Spécialité SIN — Systèmes d'Information et Numérique</p>
+                            <p class="text-sm text-slate-600 mt-3 leading-relaxed">
+                                Innovation technologique, conception de produits communicants, prototypage rapide et virtualisation logicielle au sein du <strong>Bâtiment F (FabLab)</strong>. Participation aux Olympiades des Sciences de l'Ingénieur.
+                            </p>
+                            <div class="mt-4 p-3.5 rounded-2xl bg-acad-slate text-xs text-slate-600">
+                                <strong>Poursuites d'études :</strong> BTS (CIEL, SIO, Électrotechnique…), BUT 3 ans, Classes préparatoires TSI, Écoles d'ingénieurs.
+                            </div>
+                        </div>
+                        <div class="mt-6 pt-4 border-t border-slate-100 text-xs font-bold text-acad-navy flex items-center justify-between">
+                            <span>1 div. 1ère • 1 div. Terminale</span>
+                            <span class="text-emerald-700">19 admis / 19 (2024)</span>
+                        </div>
+                    </div>
+
+                    <!-- STL -->
+                    <div class="bg-white rounded-3xl p-7 shadow-inst border border-slate-200 flex flex-col justify-between">
+                        <div>
+                            <span class="px-3 py-1 rounded-full bg-acad-navy text-white text-xs font-extrabold">1 div. 1ère • 1 div. Terminale</span>
+                            <h3 class="font-display font-extrabold text-2xl text-acad-navy mt-3">Bac Technologique STL</h3>
+                            <p class="text-xs font-semibold text-acad-azure mt-1">Spécialité SPCL — Sciences Physiques et Chimiques en Laboratoire</p>
+                            <p class="text-sm text-slate-600 mt-3 leading-relaxed">
+                                Pour les élèves attirés par les sciences expérimentales et la manipulation en laboratoire : dosages, analyses sur appareils de mesure, synthèses chimiques et utilisation des ondes pour mesurer et contrôler.
+                            </p>
+                            <div class="mt-4 p-3.5 rounded-2xl bg-acad-slate text-xs text-slate-600">
+                                <strong>Débouchés :</strong> Technicien supérieur de laboratoire, assistant ingénieur, manipulateur radio, métiers de l'eau, de l'environnement et du paramédical.
+                            </div>
+                        </div>
+                        <div class="mt-6 pt-4 border-t border-slate-100 text-xs font-bold text-acad-navy flex items-center justify-between">
+                            <span>Laboratoires Bâtiment F</span>
+                            <span class="text-acad-azure">BTS • BUT • CPGE TB/TPC</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tableau récapitulatif des taux de réussite au Baccalauréat (Session 2024 — Brochure p. 25) -->
+                <div class="bg-white rounded-3xl p-6 sm:p-8 shadow-inst border border-slate-200">
+                    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-5">
+                        <div>
+                            <span class="text-xs font-extrabold uppercase tracking-wider text-acad-azure">Résultats officiels (Brochure 2026)</span>
+                            <h4 class="font-display font-extrabold text-xl text-acad-navy">Taux de réussite au Baccalauréat (Session 2024)</h4>
+                        </div>
+                        <span class="px-3.5 py-1.5 rounded-full bg-acad-navy text-white text-xs font-extrabold">
+                            Total tous Bacs : 94,9 % (280 admis / 295 présents)
+                        </span>
+                    </div>
+                    <div class="overflow-x-auto">
+                        <table class="w-full text-left border-collapse text-sm">
+                            <thead>
+                                <tr class="border-b-2 border-slate-200 text-xs uppercase text-slate-500">
+                                    <th class="py-3 px-4">Série / Voie</th>
+                                    <th class="py-3 px-4">Présents</th>
+                                    <th class="py-3 px-4">Admis</th>
+                                    <th class="py-3 px-4">% reçus</th>
+                                    <th class="py-3 px-4">Mentions</th>
+                                </tr>
+                            </thead>
+                            <tbody class="divide-y divide-slate-100">
+                                <tr class="font-semibold text-acad-navy">
+                                    <td class="py-3 px-4">Baccalauréat Général</td>
+                                    <td class="py-3 px-4">183</td>
+                                    <td class="py-3 px-4">179</td>
+                                    <td class="py-3 px-4 text-acad-azure font-extrabold">97,8 %</td>
+                                    <td class="py-3 px-4 text-xs text-slate-600">129 mentions dont 28 « Très Bien » et 2 félicitations du jury</td>
+                                </tr>
+                                <tr class="font-semibold text-acad-navy bg-slate-50/70">
+                                    <td class="py-3 px-4">Baccalauréat Technologique (Global)</td>
+                                    <td class="py-3 px-4">112</td>
+                                    <td class="py-3 px-4">101</td>
+                                    <td class="py-3 px-4 text-acad-azure font-extrabold">90,18 %</td>
+                                    <td class="py-3 px-4 text-xs text-slate-600">48 mentions dont 1 mention « Très Bien »</td>
+                                </tr>
+                                <tr>
+                                    <td class="py-2.5 px-4 pl-8 text-slate-600">• Série STI2D</td>
+                                    <td class="py-2.5 px-4">19</td>
+                                    <td class="py-2.5 px-4">19</td>
+                                    <td class="py-2.5 px-4 font-bold text-emerald-700">100 %</td>
+                                    <td class="py-2.5 px-4 text-xs text-slate-500">Réussite intégrale</td>
+                                </tr>
+                                <tr>
+                                    <td class="py-2.5 px-4 pl-8 text-slate-600">• Série STMG</td>
+                                    <td class="py-2.5 px-4">77</td>
+                                    <td class="py-2.5 px-4">69</td>
+                                    <td class="py-2.5 px-4 font-bold text-acad-navy">89,6 %</td>
+                                    <td class="py-2.5 px-4 text-xs text-slate-500">Gestion, Mercatique, RH, SIG</td>
+                                </tr>
+                                <tr>
+                                    <td class="py-2.5 px-4 pl-8 text-slate-600">• Série STL</td>
+                                    <td class="py-2.5 px-4">16</td>
+                                    <td class="py-2.5 px-4">13</td>
+                                    <td class="py-2.5 px-4 font-bold text-acad-navy">81,3 %</td>
+                                    <td class="py-2.5 px-4 text-xs text-slate-500">Spécialité SPCL</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ==================== CONTENU ONGLET 4 : ENSEIGNEMENT SUPÉRIEUR & ALTERNANCE ==================== -->
+            <div id="panel-superieur" class="cycle-panel hidden space-y-8">
+                <!-- Bandeau synthèse BTS & Taux de réussite -->
+                <div class="bg-white rounded-3xl p-6 sm:p-8 shadow-inst border border-slate-200">
+                    <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4 pb-6 border-b border-slate-100">
+                        <div>
+                            <span class="px-3 py-1 rounded-full bg-acad-marianne text-white text-xs font-extrabold uppercase">03 • L'Enseignement Supérieur Raymond Poincaré</span>
+                            <h3 class="font-display font-extrabold text-2xl sm:text-3xl text-acad-navy mt-2">
+                                4 BTS (Initial & Apprentissage) & 1 Bachelor Banque-Assurance
+                            </h3>
+                            <p class="text-sm text-slate-600 mt-1">
+                                80 étudiants dont 35 apprentis • En partenariat avec le <strong>GRETA-CFA Lorraine Ouest</strong> et le <strong>CFA DIFCAM Est / IFCAM</strong>.
+                            </p>
+                        </div>
+                        <div class="bg-acad-navy text-white rounded-2xl p-4 sm:p-5 flex-shrink-0">
+                            <div class="text-[11px] font-bold uppercase tracking-wider text-sky-300">Réussite aux BTS (Session 2024)</div>
+                            <div class="flex items-baseline gap-3 mt-1">
+                                <span class="font-display font-extrabold text-3xl text-white">91,67 %</span>
+                                <span class="text-xs text-white/85">(44 admis / 48 présents)</span>
+                            </div>
+                            <div class="text-[11px] text-sky-200 mt-1">
+                                NDRC : 92,8 % • SN/CIEL : 92,3 % • SIO : 90,4 % (SISR 90 %, SLAM 90,5 %)
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Grille des 5 formations Post-Bac avec leurs 5 plaquettes PDF réelles -->
+                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 pt-6">
+                        
+                        <!-- 1. BTS SIO -->
+                        <div class="p-6 rounded-2xl bg-acad-slate border border-slate-200 flex flex-col justify-between">
+                            <div>
+                                <div class="flex items-center justify-between gap-2 mb-3">
+                                    <span class="px-2.5 py-1 rounded-lg bg-acad-navy text-white text-[11px] font-extrabold">Bac+2 • Initial & Apprentissage</span>
+                                    <span class="text-xs font-bold text-acad-azure">Bâtiment E</span>
+                                </div>
+                                <h4 class="font-display font-extrabold text-xl text-acad-navy">BTS SIO</h4>
+                                <p class="text-xs font-semibold text-acad-azure mb-2">Services Informatiques aux Organisations</p>
+                                <p class="text-xs text-slate-600 leading-relaxed">
+                                    Deux spécialités au choix : <strong>SISR</strong> (Solutions d'Infrastructure, Systèmes et Réseaux, cybersécurité) et <strong>SLAM</strong> (Solutions Logicielles et Applications Métiers, développement web/applicatif).
+                                </p>
+                            </div>
+                            <div class="mt-5 pt-4 border-t border-slate-200">
+                                <a href="plaquette%20bts%20sio%20oct%202025.pdf"
+                                   target="_blank"
+                                   rel="noopener"
+                                   download="plaquette bts sio oct 2025.pdf"
+                                   class="inline-flex items-center justify-center gap-2 w-full px-4 py-2.5 rounded-xl bg-acad-navy hover:bg-acad-azure text-white text-xs font-bold transition-colors">
+                                    <i data-lucide="file-down" class="w-4 h-4"></i>
+                                    <span>Télécharger Plaquette BTS SIO</span>
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- 2. BTS CIEL -->
+                        <div class="p-6 rounded-2xl bg-acad-slate border border-slate-200 flex flex-col justify-between">
+                            <div>
+                                <div class="flex items-center justify-between gap-2 mb-3">
+                                    <span class="px-2.5 py-1 rounded-lg bg-acad-navy text-white text-[11px] font-extrabold">Bac+2 • Initial & Apprentissage</span>
+                                    <span class="text-xs font-bold text-acad-azure">Bâtiment E</span>
+                                </div>
+                                <h4 class="font-display font-extrabold text-xl text-acad-navy">BTS CIEL (Option A : IR)</h4>
+                                <p class="text-xs font-semibold text-acad-azure mb-2">Cybersécurité, Informatique et Réseaux, Électronique</p>
+                                <p class="text-xs text-slate-600 leading-relaxed">
+                                    Option A <em>Informatique & Réseaux</em> : cybersécurité, Internet des objets (IoT), robotique, télécoms, réseaux industriels et systèmes embarqués. Poursuites vers BUT, Licences Pro et Écoles d'ingénieurs.
+                                </p>
+                            </div>
+                            <div class="mt-5 pt-4 border-t border-slate-200">
+                                <a href="plaquette%20bts%20ciel%20oct%202025.pdf"
+                                   target="_blank"
+                                   rel="noopener"
+                                   download="plaquette bts ciel oct 2025.pdf"
+                                   class="inline-flex items-center justify-center gap-2 w-full px-4 py-2.5 rounded-xl bg-acad-navy hover:bg-acad-azure text-white text-xs font-bold transition-colors">
+                                    <i data-lucide="file-down" class="w-4 h-4"></i>
+                                    <span>Télécharger Plaquette BTS CIEL</span>
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- 3. BTS NDRC -->
+                        <div class="p-6 rounded-2xl bg-acad-slate border border-slate-200 flex flex-col justify-between">
+                            <div>
+                                <div class="flex items-center justify-between gap-2 mb-3">
+                                    <span class="px-2.5 py-1 rounded-lg bg-acad-navy text-white text-[11px] font-extrabold">Bac+2 • Initial & Apprentissage</span>
+                                    <span class="text-xs font-bold text-acad-azure">Bâtiment E</span>
+                                </div>
+                                <h4 class="font-display font-extrabold text-xl text-acad-navy">BTS NDRC</h4>
+                                <p class="text-xs font-semibold text-acad-azure mb-2">Négociation et Digitalisation de la Relation Client</p>
+                                <p class="text-xs text-slate-600 leading-relaxed">
+                                    Commercial terrain ou sédentaire, conseiller clientèle, attaché commercial, animateur e-commerce et réseaux (banque, assurance, automobile, télécoms).
+                                </p>
+                            </div>
+                            <div class="mt-5 pt-4 border-t border-slate-200">
+                                <a href="plaquette%20bts%20ndrc%202025.%20oct2025.pdf"
+                                   target="_blank"
+                                   rel="noopener"
+                                   download="plaquette bts ndrc 2025. oct2025.pdf"
+                                   class="inline-flex items-center justify-center gap-2 w-full px-4 py-2.5 rounded-xl bg-acad-navy hover:bg-acad-azure text-white text-xs font-bold transition-colors">
+                                    <i data-lucide="file-down" class="w-4 h-4"></i>
+                                    <span>Télécharger Plaquette BTS NDRC</span>
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- 4. BTS GPME (GRETA-CFA) -->
+                        <div class="p-6 rounded-2xl bg-acad-slate border border-slate-200 flex flex-col justify-between">
+                            <div>
+                                <div class="flex items-center justify-between gap-2 mb-3">
+                                    <span class="px-2.5 py-1 rounded-lg bg-acad-azure text-white text-[11px] font-extrabold">Alternance • GRETA-CFA</span>
+                                    <span class="text-xs font-bold text-acad-navy">Bac+2</span>
+                                </div>
+                                <h4 class="font-display font-extrabold text-xl text-acad-navy">BTS GPME</h4>
+                                <p class="text-xs font-semibold text-acad-azure mb-2">Gestion de la Petite et Moyenne Entreprise</p>
+                                <p class="text-xs text-slate-600 leading-relaxed">
+                                    En partenariat avec le <strong>GRETA Lorraine Ouest</strong> : seconder le dirigeant de PME dans les domaines administratif, commercial, comptable et de gestion des ressources humaines.
+                                </p>
+                            </div>
+                            <div class="mt-5 pt-4 border-t border-slate-200">
+                                <a href="plaquette%20bts%20gpme.pdf"
+                                   target="_blank"
+                                   rel="noopener"
+                                   download="plaquette bts gpme.pdf"
+                                   class="inline-flex items-center justify-center gap-2 w-full px-4 py-2.5 rounded-xl bg-acad-azure hover:bg-acad-navy text-white text-xs font-bold transition-colors">
+                                    <i data-lucide="file-down" class="w-4 h-4"></i>
+                                    <span>Télécharger Plaquette BTS GPME</span>
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- 5. Bachelor Banque-Assurance (CFA DIFCAM Est / IFCAM) -->
+                        <div class="p-6 rounded-2xl bg-gradient-to-br from-acad-sky to-white border-2 border-acad-azure/40 flex flex-col justify-between md:col-span-2">
+                            <div>
+                                <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                                    <span class="px-3 py-1 rounded-lg bg-acad-marianne text-white text-[11px] font-extrabold">Bac+3 • Alternance • CFA DIFCAM Est / IFCAM</span>
+                                    <span class="text-xs font-bold text-acad-navy">Contact : est@difcam.com</span>
+                                </div>
+                                <h4 class="font-display font-extrabold text-xl sm:text-2xl text-acad-navy">
+                                    Bachelor Conseiller Clientèle des Particuliers en Banque-Assurance
+                                </h4>
+                                <p class="text-xs sm:text-sm text-slate-600 mt-2 leading-relaxed">
+                                    Accessible après un Bac+2 (BTS, DUT, L2) en contrat d'apprentissage (moins de 30 ans) ou contrat de professionnalisation, en partenariat avec le <strong>GRETA Lorraine Ouest</strong> et <strong>IFCAM / CFA DIFCAM Est</strong>. Maîtrise de la banque au quotidien, environnement multicanal, fiscalité des particuliers, épargne, financements et conseil en assurances.
+                                </p>
+                            </div>
+                            <div class="mt-5 pt-4 border-t border-slate-200 flex flex-wrap items-center justify-between gap-3">
+                                <span class="text-xs font-bold text-acad-navy">Débouchés : Conseiller Clientèle Particuliers, Conseiller Assurance, Chargé de Clientèle</span>
+                                <a href="plaquette%20bachelor.pdf"
+                                   target="_blank"
+                                   rel="noopener"
+                                   download="plaquette bachelor.pdf"
+                                   class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-acad-marianne hover:bg-red-700 text-white text-xs font-bold shadow-sm transition-colors">
+                                    <i data-lucide="file-down" class="w-4 h-4"></i>
+                                    <span>Télécharger Plaquette Bachelor (PDF)</span>
+                                </a>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <!-- Partenaires Formation Continue & Enseignement Supérieur de Proximité -->
+                    <div class="mt-8 pt-6 border-t border-slate-100 grid grid-cols-1 md:grid-cols-2 gap-5">
+                        <div class="p-5 rounded-2xl bg-acad-navy text-white flex flex-col justify-between">
+                            <div>
+                                <span class="text-[11px] font-extrabold uppercase tracking-wider text-sky-300">Alternance & Formation Continue</span>
+                                <h4 class="font-display font-bold text-lg mt-1">GRETA-CFA Lorraine Ouest • Agence de Bar-le-Duc</h4>
+                                <p class="text-xs text-white/85 mt-2 leading-relaxed">
+                                    <strong>120 formations continues et en apprentissage</strong> réparties dans <strong>20 domaines de formation</strong> (Industrie, Commerce, Énergie, BTP, Services à la personne, Petite Enfance, Gestion & Comptabilité, Langues).
+                                </p>
+                            </div>
+                            <div class="mt-4 pt-3 border-t border-white/15 text-xs text-sky-200 font-semibold">
+                                77 Boulevard Raymond Poincaré, 55000 Bar-le-Duc • Tél. 03 29 76 24 76
+                            </div>
+                        </div>
+
+                        <div class="p-5 rounded-2xl bg-acad-sky border border-blue-200 flex flex-col justify-between">
+                            <div>
+                                <span class="text-[11px] font-extrabold uppercase tracking-wider text-acad-azure">Enseignement Supérieur à Distance</span>
+                                <h4 class="font-display font-bold text-lg text-acad-navy mt-1">Campus Connecté Bar-le-Duc</h4>
+                                <p class="text-xs text-slate-700 mt-2 leading-relaxed">
+                                    Réussir ses études supérieures à distance (Université de Lorraine, diplômes nationaux) avec une salle connectée équipée d'ordinateurs, un coaching personnalisé et un soutien méthodologique.
+                                </p>
+                            </div>
+                            <div class="mt-4 pt-3 border-t border-blue-200 text-xs text-acad-navy font-semibold">
+                                Place de l'École Normale, 55000 Bar-le-Duc • Tél. 07 50 65 57 92 • campusbarleduc@meusegrandsud.fr
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ==================== CALENDRIER PARCOURSUP 2027 ==================== -->
+    <section id="parcoursup-2027" class="py-16 lg:py-20 bg-white border-t border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10">
+                <div>
+                    <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-acad-sky text-acad-azure text-xs font-extrabold uppercase tracking-wider">
+                        <i data-lucide="calendar-range" class="w-3.5 h-3.5"></i>
+                        <span>Orientation Post-Bac • Session 2027</span>
+                    </span>
+                    <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-acad-navy mt-2">
+                        Calendrier Parcoursup 2027
+                    </h2>
+                    <p class="text-sm sm:text-base text-slate-600 mt-2 max-w-3xl">
+                        Les grandes étapes de la procédure nationale d'admission pour nos élèves de Terminale ainsi que pour les candidats souhaitant rejoindre nos <strong>BTS (SIO, CIEL, NDRC, GPME)</strong> ou notre <strong>Bachelor Banque-Assurance</strong> à la Cité scolaire Raymond Poincaré.
+                    </p>
+                </div>
+
+                <div class="flex flex-wrap gap-2.5 flex-shrink-0">
+                    <a href="https://www.parcoursup.gouv.fr"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-acad-navy hover:bg-acad-azure text-white text-xs sm:text-sm font-bold shadow-sm transition-colors">
+                        <span>Portail officiel Parcoursup</span>
+                        <i data-lucide="external-link" class="w-4 h-4"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Frise des 5 étapes clés Parcoursup 2027 -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-4">
+                <!-- Étape 1 -->
+                <div class="p-5 rounded-3xl bg-acad-slate border border-slate-200 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-3">
+                            <span class="w-8 h-8 rounded-xl bg-acad-navy text-white font-display font-extrabold text-sm flex items-center justify-center">1</span>
+                            <span class="text-xs font-extrabold text-acad-azure">Décembre 2026</span>
+                        </div>
+                        <h3 class="font-display font-bold text-base text-acad-navy mb-2">Découvrir les formations</h3>
+                        <p class="text-xs text-slate-600 leading-relaxed">
+                            Ouverture de la carte des formations sur <strong>parcoursup.gouv.fr</strong> : consultation des attendus, des critères d'examen des vœux et des fiches de nos BTS et Bachelor.
+                        </p>
+                    </div>
+                    <div class="mt-4 pt-3 border-t border-slate-200/80 text-[11px] font-semibold text-slate-500">
+                        Préparation du projet d'orientation
+                    </div>
+                </div>
+
+                <!-- Étape 2 -->
+                <div class="p-5 rounded-3xl bg-acad-slate border-2 border-acad-azure/30 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-3">
+                            <span class="w-8 h-8 rounded-xl bg-acad-azure text-white font-display font-extrabold text-sm flex items-center justify-center">2</span>
+                            <span class="text-xs font-extrabold text-acad-azure">Mi-janvier → Mi-mars 2027</span>
+                        </div>
+                        <h3 class="font-display font-bold text-base text-acad-navy mb-2">S'inscrire & formuler ses vœux</h3>
+                        <p class="text-xs text-slate-600 leading-relaxed">
+                            Création du dossier candidat et saisie jusqu'à <strong>10 vœux</strong> (hors apprentissage) + vœux en apprentissage. Profitez des <strong>Portes Ouvertes le samedi 13 février 2027 (9h–12h30)</strong> pour affiner vos choix.
+                        </p>
+                    </div>
+                    <div class="mt-4 pt-3 border-t border-slate-200/80 text-[11px] font-bold text-acad-marianne">
+                        JPO Poincaré : 13 février 2027
+                    </div>
+                </div>
+
+                <!-- Étape 3 -->
+                <div class="p-5 rounded-3xl bg-acad-slate border border-slate-200 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-3">
+                            <span class="w-8 h-8 rounded-xl bg-acad-navy text-white font-display font-extrabold text-sm flex items-center justify-center">3</span>
+                            <span class="text-xs font-extrabold text-acad-azure">Fin mars / Début avril 2027</span>
+                        </div>
+                        <h3 class="font-display font-bold text-base text-acad-navy mb-2">Finaliser & confirmer les vœux</h3>
+                        <p class="text-xs text-slate-600 leading-relaxed">
+                            Date limite pour compléter le dossier (projet de formation motivé, rubrique activités et centres d'intérêt) et confirmer définitivement chaque vœu formulé.
+                        </p>
+                    </div>
+                    <div class="mt-4 pt-3 border-t border-slate-200/80 text-[11px] font-semibold text-slate-500">
+                        Transmission de la fiche Avenir
+                    </div>
+                </div>
+
+                <!-- Étape 4 -->
+                <div class="p-5 rounded-3xl bg-acad-slate border border-slate-200 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-3">
+                            <span class="w-8 h-8 rounded-xl bg-acad-marianne text-white font-display font-extrabold text-sm flex items-center justify-center">4</span>
+                            <span class="text-xs font-extrabold text-acad-marianne">Fin mai / Début juin → Juillet 2027</span>
+                        </div>
+                        <h3 class="font-display font-bold text-base text-acad-navy mb-2">Phase principale d'admission</h3>
+                        <p class="text-xs text-slate-600 leading-relaxed">
+                            Réception des premières propositions d'admission au fil de l'eau, réponses obligatoires dans les délais indiqués et classement des vœux en attente.
+                        </p>
+                    </div>
+                    <div class="mt-4 pt-3 border-t border-slate-200/80 text-[11px] font-semibold text-slate-500">
+                        Inscription administrative en juillet
+                    </div>
+                </div>
+
+                <!-- Étape 5 -->
+                <div class="p-5 rounded-3xl bg-acad-slate border border-slate-200 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-3">
+                            <span class="w-8 h-8 rounded-xl bg-acad-navy text-white font-display font-extrabold text-sm flex items-center justify-center">5</span>
+                            <span class="text-xs font-extrabold text-acad-azure">Mi-juin → Septembre 2027</span>
+                        </div>
+                        <h3 class="font-display font-bold text-base text-acad-navy mb-2">Phase complémentaire</h3>
+                        <p class="text-xs text-slate-600 leading-relaxed">
+                            Possibilité de formuler jusqu'à 10 nouveaux vœux dans les formations disposant encore de places vacantes (et toute l'année pour les contrats d'apprentissage).
+                        </p>
+                    </div>
+                    <div class="mt-4 pt-3 border-t border-slate-200/80 text-[11px] font-semibold text-slate-500">
+                        Accompagnement personnalisé CAES
+                    </div>
+                </div>
+            </div>
+
+            <div class="mt-6 p-4 rounded-2xl bg-acad-sky/60 border border-blue-200/80 flex flex-col sm:flex-row sm:items-center justify-between gap-3 text-xs text-acad-navy">
+                <div class="flex items-start sm:items-center gap-2.5">
+                    <i data-lucide="info" class="w-4 h-4 text-acad-azure flex-shrink-0 mt-0.5 sm:mt-0"></i>
+                    <span>
+                        <strong>Repère officiel :</strong> les dates exactes au jour près de la session 2027 sont arrêtées par le ministère de l'Enseignement supérieur et publiées directement sur <a href="https://www.parcoursup.gouv.fr" target="_blank" rel="noopener noreferrer" class="underline font-bold text-acad-azure">parcoursup.gouv.fr</a>. Nos professeurs principaux et les Psy-EN accompagnent chaque élève de Terminale à chaque étape.
+                    </span>
+                </div>
+                <a href="#formations" class="flex-shrink-0 font-extrabold text-acad-azure hover:underline">
+                    Voir nos BTS & Bachelor →
+                </a>
             </div>
         </div>
     </section>
 
-    <!-- ==================== DÉCOUVRIR BAR-LE-DUC & NOTRE ENVIRONNEMENT (VIDÉO LORÀNT DEUTSCH) ==================== -->
+    <!-- ==================== VIE DE LA CITÉ, INTERNAT (VIDÉO) & RESTAURATION ==================== -->
+    <section id="vie-cite" class="py-16 lg:py-24 bg-acad-slate border-t border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
+            <div>
+                <span class="text-xs font-extrabold uppercase tracking-wider text-acad-azure">Cadre de vie & Engagement</span>
+                <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-acad-navy mt-1">
+                    La Vie de la Cité Scolaire & L'Internat
+                </h2>
+                <p class="text-sm sm:text-base text-slate-600 mt-2 max-w-3xl">
+                    Un environnement pensé pour le bien-être, la réussite scolaire et la citoyenneté des collégiens, lycéens et étudiants.
+                </p>
+            </div>
+
+            <!-- Bloc Principal Internat + Vidéo Officielle -->
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center bg-white rounded-3xl p-6 sm:p-9 shadow-inst border border-slate-200">
+                <div class="lg:col-span-6 space-y-4">
+                    <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-acad-sky text-acad-navy text-xs font-extrabold uppercase">
+                        <i data-lucide="home" class="w-3.5 h-3.5 text-acad-azure"></i>
+                        <span>77 Bd Raymond Poincaré • Parc arboré</span>
+                    </div>
+                    <h3 class="font-display font-extrabold text-2xl sm:text-3xl text-acad-navy">
+                        L'Internat « Le Château »
+                    </h3>
+                    <p class="text-sm sm:text-base text-slate-600 leading-relaxed">
+                        L'internat accueille <strong>environ 100 élèves</strong> dans des <strong>chambres de 3 à 4 lits</strong> dotées d'une partie jour et d'une partie nuit séparées. Situé dans un parc agréable et surnommé <em>« le château »</em> (construit en 1962 et rénové jusqu'en 1997), il comprend également une infirmerie, un foyer et des études encadrées, offrant un cadre sûr et propice au travail.
+                    </p>
+                    <ul class="space-y-2 text-sm text-acad-navy font-medium">
+                        <li class="flex items-center gap-2">
+                            <span class="w-2 h-2 rounded-full bg-acad-marianne"></span>
+                            Chambres rénovées de 3 à 4 lits (espaces travail & repos distincts)
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <span class="w-2 h-2 rounded-full bg-acad-marianne"></span>
+                            Foyer des internes, infirmerie et accompagnement éducatif
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <span class="w-2 h-2 rounded-full bg-acad-marianne"></span>
+                            Visite possible lors de la Journée Portes Ouvertes (13 février 2027)
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Lecteur Vidéo Officielle de l'Internat -->
+                <div class="lg:col-span-6">
+                    <div class="rounded-2xl overflow-hidden border border-slate-200 bg-slate-900 shadow-lg">
+                        <div class="relative aspect-video">
+                            <iframe class="w-full h-full"
+                                    src="https://www.youtube-nocookie.com/embed/aFFkK2haKzE"
+                                    title="Présentation de l'internat du lycée Raymond Poincaré"
+                                    frameborder="0"
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                    referrerpolicy="strict-origin-when-cross-origin"
+                                    allowfullscreen>
+                            </iframe>
+                        </div>
+                    </div>
+                    <div class="mt-2.5 flex items-center justify-between gap-2 px-1">
+                        <span class="text-xs font-semibold text-slate-600">Présentation officielle de l'internat (2 min 34)</span>
+                        <a href="https://www.youtube.com/watch?v=aFFkK2haKzE"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="inline-flex items-center gap-1.5 px-3 py-1 rounded-lg bg-acad-marianne hover:bg-red-700 text-white text-xs font-bold transition-colors">
+                            <i data-lucide="play" class="w-3 h-3"></i>
+                            <span>Voir sur YouTube</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 5 Cartes complémentaires issues de la brochure (Restaurant, CDI, MDL/CVL, Anciens Élèves, Parents d'Élèves) -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                
+                <!-- Restaurant Scolaire -->
+                <div class="bg-white rounded-3xl p-6 shadow-inst border border-slate-200">
+                    <div class="w-11 h-11 rounded-2xl bg-acad-navy text-white flex items-center justify-center mb-4">
+                        <i data-lucide="utensils" class="w-5 h-5"></i>
+                    </div>
+                    <h4 class="font-display font-bold text-xl text-acad-navy mb-2">Le Restaurant Scolaire</h4>
+                    <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                        Accueille chaque jour <strong>près de 1 100 convives</strong> avec des menus variés et équilibrés préparés sur place, servis sur deux chaînes de self-service (accès par carte magnétique). Produits biologiques, plats à thème et engagement contre le gaspillage alimentaire avec la <strong>Région Grand Est</strong>.
+                    </p>
+                </div>
+
+                <!-- Les CDI -->
+                <div class="bg-white rounded-3xl p-6 shadow-inst border border-slate-200">
+                    <div class="w-11 h-11 rounded-2xl bg-acad-azure text-white flex items-center justify-center mb-4">
+                        <i data-lucide="book-marked" class="w-5 h-5"></i>
+                    </div>
+                    <h4 class="font-display font-bold text-xl text-acad-navy mb-2">Les CDI & Démarche E3D</h4>
+                    <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                        Animés par les professeurs documentalistes (1er étage du Bâtiment D), les CDI offrent ressources imprimées et numériques, accompagnement à la recherche documentaire, expositions culturelles et participation active au projet <strong>E3D (développement durable)</strong>.
+                    </p>
+                </div>
+
+                <!-- MDL, CVL & Cérémonie des diplômes -->
+                <div class="bg-white rounded-3xl p-6 shadow-inst border border-slate-200">
+                    <div class="w-11 h-11 rounded-2xl bg-acad-marianne text-white flex items-center justify-center mb-4">
+                        <i data-lucide="sparkles" class="w-5 h-5"></i>
+                    </div>
+                    <h4 class="font-display font-bold text-xl text-acad-navy mb-2">MDL, CVL & Vie Associative</h4>
+                    <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                        La <strong>Maison des Lycéens (MDL)</strong>, gérée par les élèves, anime clubs culturels, sportifs et projets citoyens aux côtés du <strong>CVL</strong>, de l'<strong>Association Sportive (UNSS)</strong> et de la traditionnelle <strong>Cérémonie de remise des diplômes</strong> dans la cour impériale.
+                    </p>
+                </div>
+
+                <!-- Association des Anciens Élèves (fondée en 1869) -->
+                <div class="bg-white rounded-3xl p-6 shadow-inst border border-slate-200">
+                    <div class="w-11 h-11 rounded-2xl bg-slate-800 text-white flex items-center justify-center mb-4">
+                        <i data-lucide="award" class="w-5 h-5"></i>
+                    </div>
+                    <h4 class="font-display font-bold text-xl text-acad-navy mb-2">Association des Anciens Élèves</h4>
+                    <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                        <strong>Fondée en 1869</strong>, elle entretient les liens entre générations, récompense les élèves méritants par le <em>« Prix du lycée »</em>, soutient l'insertion professionnelle et valorise les archives et le patrimoine lors des Journées du Patrimoine et des Portes Ouvertes.
+                    </p>
+                </div>
+
+                <!-- Associations de Parents d'Élèves (FCPE & Parents Autonomes) -->
+                <div class="bg-white rounded-3xl p-6 shadow-inst border border-slate-200 md:col-span-2">
+                    <div class="w-11 h-11 rounded-2xl bg-acad-sky text-acad-navy flex items-center justify-center mb-4">
+                        <i data-lucide="users-round" class="w-5 h-5"></i>
+                    </div>
+                    <h4 class="font-display font-bold text-xl text-acad-navy mb-2">Les Associations de Parents d'Élèves</h4>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs sm:text-sm text-slate-600 leading-relaxed">
+                        <div>
+                            <strong class="text-acad-navy">La FCPE (Fédération des Conseils de Parents d'Élèves) :</strong> informe et accompagne les familles, représente les parents dans les instances (conseils d'administration, conseils de classe, commissions) et agit pour la sécurité et la qualité des conditions d'enseignement.
+                        </div>
+                        <div>
+                            <strong class="text-acad-navy">L'Association des Parents Autonomes :</strong> indépendante et apolitique, elle siège aux conseils d'administration, de discipline et de classe, écoute et relaie les préoccupations des familles au service du bien-être et de la réussite des élèves.
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== DÉCOUVRIR BAR-LE-DUC (VIDÉO LORÀNT DEUTSCH) ==================== -->
     <section id="decouvrir-barleduc" class="py-16 lg:py-20 bg-white border-t border-slate-200">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center bg-gradient-to-br from-acad-sky/70 via-white to-slate-50 rounded-3xl p-6 sm:p-10 border border-slate-200 shadow-inst">
@@ -383,250 +1334,128 @@
         </div>
     </section>
 
-    <!-- ==================== L'ÉTABLISSEMENT, VIE LYCÉENNE & ENTREPRISES ==================== -->
-    <section id="etablissement" class="py-16 lg:py-20 bg-white border-y border-slate-200">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
-                
-                <!-- Bloc 1 : L'Établissement -->
-                <div class="bg-acad-slate rounded-3xl p-7 border border-slate-200 flex flex-col justify-between">
-                    <div>
-                        <div class="w-12 h-12 rounded-2xl bg-acad-navy text-white flex items-center justify-center mb-5">
-                            <i data-lucide="landmark" class="w-6 h-6"></i>
-                        </div>
-                        <h3 class="font-display font-bold text-2xl text-acad-navy mb-3">L'Établissement</h3>
-                        <p class="text-sm text-slate-600 leading-relaxed mb-4">
-                            Située au cœur de Bar-le-Duc, la Cité scolaire Raymond Poincaré réunit collège, lycée et enseignement supérieur en associant patrimoine architectural et équipements pédagogiques modernes : laboratoires scientifiques, salles informatiques spécialisées et ateliers artistiques.
-                        </p>
-                        <ul class="space-y-2 text-sm text-acad-navy font-medium">
-                            <li class="flex items-center gap-2">
-                                <span class="w-2 h-2 rounded-full bg-acad-azure"></span>
-                                Sections Européennes (Anglais & Allemand)
-                            </li>
-                            <li class="flex items-center gap-2">
-                                <span class="w-2 h-2 rounded-full bg-acad-azure"></span>
-                                Option & Spécialité Arts Plastiques
-                            </li>
-                            <li class="flex items-center gap-2">
-                                <span class="w-2 h-2 rounded-full bg-acad-azure"></span>
-                                Restauration scolaire sur place & accessibilité PMR
-                            </li>
-                        </ul>
-                    </div>
-                    <button onclick="openInfoModal('Projet d’Établissement Poincaré', 'La Cité scolaire Raymond Poincaré accompagne chaque élève et étudiant vers la réussite scolaire, citoyenne et professionnelle, grâce à un suivi personnalisé et une ouverture culturelle et internationale affirmée.')" class="mt-6 inline-flex items-center gap-2 text-sm font-bold text-acad-azure hover:underline">
-                        <span>Consulter le projet d'établissement</span>
-                        <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
-                    </button>
-                </div>
-
-                <!-- Bloc 2 : Vie Lycéenne -->
-                <div id="vie-lyceenne" class="bg-acad-slate rounded-3xl p-7 border border-slate-200 flex flex-col justify-between">
-                    <div>
-                        <div class="w-12 h-12 rounded-2xl bg-acad-azure text-white flex items-center justify-center mb-5">
-                            <i data-lucide="users" class="w-6 h-6"></i>
-                        </div>
-                        <h3 class="font-display font-bold text-2xl text-acad-navy mb-3">Vie Lycéenne & Internat</h3>
-                        <p class="text-sm text-slate-600 leading-relaxed mb-4">
-                            Un cadre de vie dynamique porté par la Maison des Lycéens (MDL), le Conseil de la Vie Lycéenne (CVL), l'Association Sportive (UNSS), le Centre de Documentation (CDI) et un internat accueillant.
-                        </p>
-                        <ul class="space-y-2 text-sm text-acad-navy font-medium">
-                            <li class="flex items-center gap-2">
-                                <span class="w-2 h-2 rounded-full bg-acad-marianne"></span>
-                                Internat rénové avec études encadrées
-                            </li>
-                            <li class="flex items-center gap-2">
-                                <span class="w-2 h-2 rounded-full bg-acad-marianne"></span>
-                                Clubs culturels, sportifs et engagement éco-délégués
-                            </li>
-                            <li class="flex items-center gap-2">
-                                <span class="w-2 h-2 rounded-full bg-acad-marianne"></span>
-                                Pôle médico-social et accompagnement individualisé
-                            </li>
-                        </ul>
-                    </div>
-                    <button onclick="openInfoModal('Internat & Vie Lycéenne', 'Notre internat accueille les élèves de toute la Meuse et des départements voisins dans des conditions propices au travail et à l’épanouissement, avec des activités culturelles et sportives proposées en soirée.')" class="mt-6 inline-flex items-center gap-2 text-sm font-bold text-acad-azure hover:underline">
-                        <span>Découvrir l'internat & la MDL</span>
-                        <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
-                    </button>
-                </div>
-
-                <!-- Bloc 3 : Orientation & Entreprises -->
-                <div id="entreprises" class="bg-acad-slate rounded-3xl p-7 border border-slate-200 flex flex-col justify-between">
-                    <div>
-                        <div class="w-12 h-12 rounded-2xl bg-acad-marianne text-white flex items-center justify-center mb-5">
-                            <i data-lucide="briefcase" class="w-6 h-6"></i>
-                        </div>
-                        <h3 class="font-display font-bold text-2xl text-acad-navy mb-3">Orientation & Entreprises</h3>
-                        <p class="text-sm text-slate-600 leading-relaxed mb-4">
-                            Partenaire privilégié des entreprises et collectivités meusiennes, l'établissement développe l'alternance, les périodes de formation en milieu professionnel et la préparation à l'enseignement supérieur.
-                        </p>
-                        <ul class="space-y-2 text-sm text-acad-navy font-medium">
-                            <li class="flex items-center gap-2">
-                                <span class="w-2 h-2 rounded-full bg-acad-navy"></span>
-                                Versement de la Taxe d'Apprentissage (SoltéA)
-                            </li>
-                            <li class="flex items-center gap-2">
-                                <span class="w-2 h-2 rounded-full bg-acad-navy"></span>
-                                Stages & Alternance (BTS SIO, NDRC, CIEL, GPME & Bachelor)
-                            </li>
-                            <li class="flex items-center gap-2">
-                                <span class="w-2 h-2 rounded-full bg-acad-navy"></span>
-                                Accompagnement Parcoursup & Forum des Métiers
-                            </li>
-                        </ul>
-                    </div>
-                    <button onclick="openInfoModal('Partenaires & Taxe d’Apprentissage', 'Soutenez l’équipement technologique et numérique de nos filières via la plateforme SoltéA (Code UAI : 0550002D). Pour proposer une offre de stage ou d’alternance en BTS ou Bachelor, contactez notre Bureau des Entreprises.')" class="mt-6 inline-flex items-center gap-2 text-sm font-bold text-acad-azure hover:underline">
-                        <span>Soutenir le lycée (Taxe d'apprentissage)</span>
-                        <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
-                    </button>
-                </div>
-
-            </div>
-        </div>
-    </section>
-
-    <!-- ==================== ACTUALITÉS DE LA CITÉ SCOLAIRE ==================== -->
-    <section id="actualites" class="py-16 lg:py-24 bg-acad-slate">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-12">
+    <!-- ==================== PLAN DES BÂTIMENTS (A À F) & LOCALISATION ==================== -->
+    <section id="plan-localisation" class="py-16 lg:py-20 bg-acad-slate border-t border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
                 <div>
-                    <span class="text-xs font-extrabold uppercase tracking-wider text-acad-azure">Vie de l'établissement</span>
+                    <span class="text-xs font-extrabold uppercase tracking-wider text-acad-azure">Repères sur le site</span>
                     <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-acad-navy mt-1">
-                        Actualités & Événements
+                        Plan des Bâtiments & Localisation
                     </h2>
+                    <p class="text-sm text-slate-600 mt-1">
+                        <strong>Cité Scolaire :</strong> 1 Place Paul Lemagny, 55000 Bar-le-Duc • <strong>Internat & GRETA-CFA :</strong> 77 Boulevard Raymond Poincaré, 55000 Bar-le-Duc.
+                    </p>
                 </div>
-                <span class="text-sm font-semibold text-slate-500">Année scolaire 2026-2027</span>
+                <span class="text-xs font-bold px-3.5 py-2 rounded-xl bg-white border border-slate-200 text-acad-navy">
+                    Accueil principal : Parc du fer à cheval (Grille Étienne / Grille Picasso)
+                </span>
             </div>
 
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-                <!-- Actu 1 : Journée Portes Ouvertes Samedi 13 février 2027 de 9h à 12h30 -->
-                <article class="bg-white rounded-3xl overflow-hidden shadow-inst border-2 border-acad-marianne/30 flex flex-col group">
-                    <div class="h-44 bg-gradient-to-br from-acad-marianne to-acad-navy p-6 flex flex-col justify-between">
-                        <span class="self-start px-3 py-1 rounded-full bg-white text-acad-marianne text-xs font-extrabold">
-                            Portes Ouvertes • Date officielle
-                        </span>
-                        <div class="text-white font-display font-bold text-lg leading-snug">
-                            Journée Portes Ouvertes<br>Samedi 13 février 2027
-                        </div>
-                    </div>
-                    <div class="p-6 flex-1 flex flex-col justify-between">
-                        <div>
-                            <div class="text-xs text-acad-marianne font-extrabold mb-2">Samedi 13 février 2027 • 9h00 – 12h30</div>
-                            <p class="text-sm text-slate-600 leading-relaxed">
-                                Rencontrez nos enseignants et étudiants, visitez l'internat, les laboratoires scientifiques, les ateliers artistiques et découvrez toutes nos filières (Collège, Lycée général & technologique, BTS et Bachelor).
-                            </p>
-                        </div>
-                        <div class="mt-5 flex flex-wrap items-center justify-between gap-2">
-                            <button onclick="openInfoModal('Journée Portes Ouvertes — Samedi 13 février 2027', 'La Cité scolaire Raymond Poincaré vous ouvre ses portes le samedi 13 février 2027 de 9h00 à 12h30 (accueil dans le hall principal). Au programme : présentation de la 6e à la Terminale, filières STMG / STI2D / STL, pôle supérieur (BTS SIO, CIEL, NDRC, GPME et Bachelor Bancassurance), visite des laboratoires, ateliers d’Arts Plastiques et visite de l’internat.')" class="text-sm font-bold text-acad-azure inline-flex items-center gap-1.5 group-hover:translate-x-1 transition-transform">
-                                <span>Lire le programme</span>
-                                <i data-lucide="arrow-right" class="w-4 h-4"></i>
-                            </button>
-                            <button onclick="downloadJpoIcs()" class="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg bg-acad-sky hover:bg-blue-100 text-acad-navy text-xs font-bold transition-colors">
-                                <i data-lucide="calendar-plus" class="w-3.5 h-3.5"></i>
-                                <span>Agenda</span>
-                            </button>
-                        </div>
-                    </div>
-                </article>
+            <!-- Répartition des 6 bâtiments issue de la page 5 de la brochure -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+                <div class="bg-white rounded-2xl p-5 border-l-4 border-rose-600 shadow-sm">
+                    <div class="font-display font-extrabold text-lg text-acad-navy">Bâtiment A — Lycée</div>
+                    <ul class="text-xs text-slate-600 space-y-1.5 mt-2.5 leading-relaxed">
+                        <li><strong>RDC :</strong> Vie scolaire, CPE</li>
+                        <li><strong>1er étage :</strong> Sciences physiques, SVT</li>
+                        <li><strong>2e étage :</strong> Langues vivantes, mathématiques</li>
+                        <li><strong>3e étage :</strong> Mathématiques, français, histoire-géographie</li>
+                    </ul>
+                </div>
 
-                <!-- Actu 2 -->
-                <article class="bg-white rounded-3xl overflow-hidden shadow-inst border border-slate-200 flex flex-col group">
-                    <div class="h-44 bg-gradient-to-br from-acad-azure to-sky-700 p-6 flex flex-col justify-between">
-                        <span class="self-start px-3 py-1 rounded-full bg-white text-acad-azure text-xs font-extrabold">
-                            Enseignement Supérieur
-                        </span>
-                        <div class="text-white font-display font-bold text-lg">
-                            Ouverture des vœux Parcoursup : BTS & Bachelor
-                        </div>
-                    </div>
-                    <div class="p-6 flex-1 flex flex-col justify-between">
-                        <div>
-                            <div class="text-xs text-slate-400 font-semibold mb-2">Janvier - Mars 2027 • Pôle Post-Bac</div>
-                            <p class="text-sm text-slate-600 leading-relaxed">
-                                Candidatez sur Parcoursup aux BTS SIO, CIEL, NDRC, GPME ainsi qu'au Bachelor Bancassurance. Téléchargez nos plaquettes détaillées directement dans la rubrique Formations.
-                            </p>
-                        </div>
-                        <a href="#formations" class="mt-5 text-sm font-bold text-acad-azure inline-flex items-center gap-1.5 group-hover:translate-x-1 transition-transform">
-                            <span>Télécharger les plaquettes</span>
-                            <i data-lucide="arrow-right" class="w-4 h-4"></i>
-                        </a>
-                    </div>
-                </article>
+                <div class="bg-white rounded-2xl p-5 border-l-4 border-emerald-600 shadow-sm">
+                    <div class="font-display font-extrabold text-lg text-acad-navy">Bâtiment B — Sciences & Préau</div>
+                    <ul class="text-xs text-slate-600 space-y-1.5 mt-2.5 leading-relaxed">
+                        <li><strong>RDC :</strong> Préau, sanitaires collège et lycée</li>
+                        <li><strong>1er étage :</strong> Sciences physiques lycée</li>
+                        <li><strong>Abords :</strong> Cour du saule, Cour du cèdre, Gymnase</li>
+                    </ul>
+                </div>
 
-                <!-- Actu 3 -->
-                <article class="bg-white rounded-3xl overflow-hidden shadow-inst border border-slate-200 flex flex-col group">
-                    <div class="h-44 bg-gradient-to-br from-slate-800 to-acad-navy p-6 flex flex-col justify-between">
-                        <span class="self-start px-3 py-1 rounded-full bg-acad-marianne text-white text-xs font-extrabold">
-                            Culture & Citoyenneté
-                        </span>
-                        <div class="text-white font-display font-bold text-lg">
-                            Expositions & Projets Européens
-                        </div>
-                    </div>
-                    <div class="p-6 flex-1 flex flex-col justify-between">
-                        <div>
-                            <div class="text-xs text-slate-400 font-semibold mb-2">Année scolaire 2026-2027</div>
-                            <p class="text-sm text-slate-600 leading-relaxed">
-                                Retrouvez l'actualité quotidienne de nos élèves, les mobilités Erasmus+, les expositions d'Arts Plastiques et les événements sportifs sur nos réseaux sociaux officiels.
-                            </p>
-                        </div>
-                        <a href="#footer-reseaux" class="mt-5 text-sm font-bold text-acad-azure inline-flex items-center gap-1.5 group-hover:translate-x-1 transition-transform">
-                            <span>Suivre nos réseaux sociaux</span>
-                            <i data-lucide="arrow-right" class="w-4 h-4"></i>
-                        </a>
-                    </div>
-                </article>
+                <div class="bg-white rounded-2xl p-5 border-l-4 border-sky-500 shadow-sm">
+                    <div class="font-display font-extrabold text-lg text-acad-navy">Bâtiment C — Collège</div>
+                    <ul class="text-xs text-slate-600 space-y-1.5 mt-2.5 leading-relaxed">
+                        <li><strong>RDC :</strong> Vie scolaire collège, CPE, infirmerie, assistante sociale</li>
+                        <li><strong>1er étage :</strong> Sciences physiques, SVT</li>
+                        <li><strong>2e étage :</strong> Langues vivantes, histoire-géographie</li>
+                        <li><strong>3e étage :</strong> Mathématiques, français</li>
+                    </ul>
+                </div>
+
+                <div class="bg-white rounded-2xl p-5 border-l-4 border-amber-500 shadow-sm">
+                    <div class="font-display font-extrabold text-lg text-acad-navy">Bâtiment D — Administration, CDI & Arts</div>
+                    <ul class="text-xs text-slate-600 space-y-1.5 mt-2.5 leading-relaxed">
+                        <li><strong>RDC :</strong> Proviseur, Proviseur adjoint, Principal adjoint, secrétariat élèves, salle de réunion, dispositifs ULIS, salle des professeurs</li>
+                        <li><strong>1er étage :</strong> Intendance, CDI, langues vivantes</li>
+                        <li><strong>2e étage :</strong> Arts plastiques, salle de musique</li>
+                    </ul>
+                </div>
+
+                <div class="bg-white rounded-2xl p-5 border-l-4 border-orange-500 shadow-sm">
+                    <div class="font-display font-extrabold text-lg text-acad-navy">Bâtiment E — Tertiaire & BTS</div>
+                    <ul class="text-xs text-slate-600 space-y-1.5 mt-2.5 leading-relaxed">
+                        <li><strong>RDC :</strong> Technologie collège, BTS CIEL</li>
+                        <li><strong>1er & 2e étages :</strong> Sections tertiaires (STMG), DDFPT, BTS SIO, BTS NDRC</li>
+                        <li><strong>Patrimoine attenant :</strong> Cour impériale, Chapelle, Ancien gymnase</li>
+                    </ul>
+                </div>
+
+                <div class="bg-white rounded-2xl p-5 border-l-4 border-purple-600 shadow-sm">
+                    <div class="font-display font-extrabold text-lg text-acad-navy">Bâtiment F — Pôle Scientifique & FabLab</div>
+                    <ul class="text-xs text-slate-600 space-y-1.5 mt-2.5 leading-relaxed">
+                        <li><strong>Filières :</strong> STI2D, STL (SPCL), NSI, CITEC-SI</li>
+                        <li><strong>Équipements :</strong> Ateliers numériques, laboratoires spécialisés et <strong>FABLAB</strong></li>
+                    </ul>
+                </div>
             </div>
-        </div>
-    </section>
 
-    <!-- ==================== CONTACT & PLAN D'ACCÈS ==================== -->
-    <section id="contact-acces" class="py-14 bg-white border-t border-slate-200">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center bg-acad-slate rounded-3xl p-6 sm:p-10 border border-slate-200">
+            <!-- Coordonnées & Accès Transports -->
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center bg-white rounded-3xl p-6 sm:p-10 border border-slate-200 shadow-inst">
                 <div class="lg:col-span-7 space-y-4">
                     <span class="inline-flex items-center gap-1.5 text-xs font-extrabold uppercase tracking-wider text-acad-azure">
-                        <i data-lucide="map-pin" class="w-4 h-4"></i>
-                        <span>Nous rejoindre à Bar-le-Duc</span>
+                        <i data-lucide="phone-call" class="w-4 h-4"></i>
+                        <span>Contact & Secrétariat</span>
                     </span>
-                    <h2 class="font-display font-extrabold text-2xl sm:text-3xl text-acad-navy">
+                    <h3 class="font-display font-extrabold text-2xl text-acad-navy">
                         Cité Scolaire Raymond Poincaré
-                    </h2>
-                    <p class="text-sm sm:text-base text-slate-600">
-                        <strong>Adresse :</strong> Place Saint-Pierre / Boulevard Raymond Poincaré, 55000 Bar-le-Duc<br>
-                        <strong>Téléphone :</strong> 03 29 79 15 40 • <strong>Code UAI :</strong> 0550002D
+                    </h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                        <strong>Adresse principale :</strong> 1 Place Paul Lemagny, 55000 Bar-le-Duc<br>
+                        <strong>Internat & GRETA-CFA :</strong> 77 Boulevard Raymond Poincaré, 55000 Bar-le-Duc<br>
+                        <strong>Téléphone :</strong> 03 29 45 32 00 • <strong>Code UAI :</strong> 0550002D<br>
+                        <strong>Site ENT :</strong> <a href="https://cite-poincare.monbureaunumerique.fr" target="_blank" rel="noopener noreferrer" class="text-acad-azure font-semibold hover:underline">cite-poincare.monbureaunumerique.fr</a>
                     </p>
-                    <div class="flex flex-wrap gap-3 pt-2">
+                    <div class="flex flex-wrap gap-3 pt-1">
                         <button onclick="openPortalModal('Espace PRONOTE')" class="px-5 py-2.5 rounded-xl bg-acad-marianne text-white font-bold text-sm hover:bg-red-700 transition-colors">
                             Accès PRONOTE
                         </button>
-                        <button onclick="openPortalModal('Mon Bureau Numérique (ENT)')" class="px-5 py-2.5 rounded-xl bg-acad-navy text-white font-bold text-sm hover:bg-acad-azure transition-colors">
-                            ENT Mon Bureau Numérique
-                        </button>
-                        <button onclick="openInfoModal('Secrétariat & Admissions', 'Le secrétariat de scolarité vous accueille du lundi au vendredi de 8h00 à 17h30. Courriel officiel : ce.0550002d@ac-nancy-metz.fr.')" class="px-5 py-2.5 rounded-xl bg-white border border-slate-300 text-acad-navy font-bold text-sm hover:bg-slate-50 transition-colors">
-                            Contacter le secrétariat
+                        <a href="https://cite-poincare.monbureaunumerique.fr" target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 rounded-xl bg-acad-navy text-white font-bold text-sm hover:bg-acad-azure transition-colors">
+                            Mon Bureau Numérique
+                        </a>
+                        <button onclick="openInfoModal('Secrétariat & Admissions', 'Le secrétariat de la Cité scolaire vous accueille au rez-de-chaussée du Bâtiment D (1 Place Paul Lemagny, 55000 Bar-le-Duc) du lundi au vendredi. Téléphone : 03 29 45 32 00 — Courriel : ce.0550002d@ac-nancy-metz.fr.')" class="px-5 py-2.5 rounded-xl bg-slate-100 text-acad-navy font-bold text-sm hover:bg-slate-200 transition-colors">
+                            Horaires & Admissions
                         </button>
                     </div>
                 </div>
 
-                <!-- Repères d'accès -->
                 <div class="lg:col-span-5 bg-acad-navy text-white rounded-2xl p-6">
                     <div class="flex items-center justify-between mb-4">
-                        <span class="text-xs font-bold uppercase tracking-wider text-sky-300">Accès & Transports</span>
+                        <span class="text-xs font-bold uppercase tracking-wider text-sky-300">Accès & Proximité</span>
                         <i data-lucide="navigation" class="w-5 h-5 text-sky-300"></i>
                     </div>
                     <ul class="space-y-3 text-sm text-white/90">
                         <li class="flex items-start gap-2.5">
                             <span class="w-2 h-2 rounded-full bg-sky-400 mt-1.5 flex-shrink-0"></span>
-                            <span><strong>Gare SNCF de Bar-le-Duc :</strong> à 10 minutes à pied (liaisons directes Nancy, Metz, Reims, Paris-Est).</span>
+                            <span><strong>Gare SNCF & Gare routière de Bar-le-Duc :</strong> situées à proximité immédiate (liaisons directes Nancy, Metz, Reims, Paris-Est).</span>
                         </li>
                         <li class="flex items-start gap-2.5">
                             <span class="w-2 h-2 rounded-full bg-sky-400 mt-1.5 flex-shrink-0"></span>
-                            <span><strong>Réseau urbain TUB :</strong> Arrêt « Poincaré / Saint-Pierre » au pied de la cité scolaire.</span>
+                            <span><strong>Hyper-centre & Berges de l'Ornain :</strong> accès direct au centre-ville de Bar-le-Duc et aux lignes urbaines TUB.</span>
                         </li>
                         <li class="flex items-start gap-2.5">
                             <span class="w-2 h-2 rounded-full bg-sky-400 mt-1.5 flex-shrink-0"></span>
-                            <span><strong>Internat :</strong> Accueil des élèves internes dès le lundi matin jusqu'au vendredi soir.</span>
+                            <span><strong>Taxe d'Apprentissage (SoltéA) :</strong> soutenez nos plateaux techniques et numériques (Code UAI : 0550002D).</span>
                         </li>
                     </ul>
                 </div>
@@ -651,16 +1480,17 @@
                         </div>
                         <div>
                             <div class="font-display font-extrabold text-base leading-tight text-white">Cité Scolaire Raymond Poincaré</div>
-                            <div class="text-xs text-sky-300 font-semibold mt-1">Bar-le-Duc • UAI 0550002D</div>
+                            <div class="text-xs text-sky-300 font-semibold mt-1">1 Pl. Paul Lemagny • 55000 Bar-le-Duc</div>
                         </div>
                     </div>
                     <p class="text-xs text-white/75 leading-relaxed">
-                        Établissement Public Local d'Enseignement (EPLE) relevant de l'Académie de Nancy-Metz et de la Région Grand Est.
+                        Tél. 03 29 45 32 00 • Code UAI : 0550002D<br>
+                        Établissement Public Local d'Enseignement — Académie de Nancy-Metz & Région Grand Est.
                     </p>
 
                     <!-- Boutons officiels Facebook & Instagram -->
                     <div class="pt-1">
-                        <span class="block text-[11px] font-bold uppercase tracking-wider text-sky-300 mb-2.5">Suivre l'actualité du lycée</span>
+                        <span class="block text-[11px] font-bold uppercase tracking-wider text-sky-300 mb-2.5">Réseaux sociaux officiels</span>
                         <div class="flex flex-wrap items-center gap-2.5">
                             <a href="https://www.facebook.com/CiteScolaireRaymondPoincareBarLeDuc/"
                                target="_blank"
@@ -689,8 +1519,9 @@
 
                 <!-- Colonne 2 : Plaquettes PDF directes -->
                 <div>
-                    <h4 class="font-display font-bold text-sm uppercase tracking-wider text-sky-300 mb-4">Plaquettes à télécharger</h4>
+                    <h4 class="font-display font-bold text-sm uppercase tracking-wider text-sky-300 mb-4">Plaquettes PDF à télécharger</h4>
                     <ul class="space-y-2 text-sm text-white/80">
+                        <li><a href="Brochure_Lycee_Raymond_Poincarre_BAR_LE_DUC_2026.pdf" target="_blank" rel="noopener" class="font-semibold text-sky-200 hover:text-white transition-colors">Brochure Générale 2026 (PDF)</a></li>
                         <li><a href="Plaquette%20STMG%20R2024.pdf" target="_blank" rel="noopener" class="hover:text-white transition-colors">Bac Technologique STMG (PDF)</a></li>
                         <li><a href="plaquette%20bts%20sio%20oct%202025.pdf" target="_blank" rel="noopener" class="hover:text-white transition-colors">BTS SIO (PDF)</a></li>
                         <li><a href="plaquette%20bts%20ndrc%202025.%20oct2025.pdf" target="_blank" rel="noopener" class="hover:text-white transition-colors">BTS NDRC (PDF)</a></li>
@@ -704,10 +1535,10 @@
                 <div>
                     <h4 class="font-display font-bold text-sm uppercase tracking-wider text-sky-300 mb-4">Services & Portails</h4>
                     <ul class="space-y-2 text-sm text-white/80">
-                        <li><button onclick="openPortalModal('Mon Bureau Numérique (ENT)')" class="hover:text-white transition-colors">ENT Mon Bureau Numérique</button></li>
+                        <li><a href="https://cite-poincare.monbureaunumerique.fr" target="_blank" rel="noopener noreferrer" class="hover:text-white transition-colors">ENT Mon Bureau Numérique</a></li>
                         <li><button onclick="openPortalModal('Espace PRONOTE')" class="hover:text-white transition-colors">PRONOTE Élèves & Parents</button></li>
-                        <li><a href="#vie-lyceenne" class="hover:text-white transition-colors">Internat & Vie scolaire</a></li>
-                        <li><a href="#entreprises" class="hover:text-white transition-colors">Taxe d'apprentissage (SoltéA)</a></li>
+                        <li><a href="#parcoursup-2027" class="hover:text-white transition-colors">Calendrier Parcoursup 2027</a></li>
+                        <li><a href="#vie-cite" class="hover:text-white transition-colors">Internat & Restaurant scolaire</a></li>
                     </ul>
 
                     <!-- Rappel JPO dans le footer -->
@@ -717,17 +1548,17 @@
                     </div>
                 </div>
 
-                <!-- Colonne 4 : Tutelles Institutionnelles -->
+                <!-- Colonne 4 : Tutelles & Partenaires -->
                 <div>
-                    <h4 class="font-display font-bold text-sm uppercase tracking-wider text-sky-300 mb-4">Tutelles & Partenaires</h4>
+                    <h4 class="font-display font-bold text-sm uppercase tracking-wider text-sky-300 mb-4">Tutelles & Réseau</h4>
                     <div class="space-y-2.5 text-xs text-white/85">
                         <div class="p-3 rounded-xl bg-white/5 border border-white/10">
-                            <div class="font-bold text-white">Ministère de l'Éducation Nationale</div>
-                            <div class="text-white/65">Académie de Nancy-Metz • DSDEN de la Meuse</div>
+                            <div class="font-bold text-white">Académie de Nancy-Metz</div>
+                            <div class="text-white/65">Région Académique Grand Est • DSDEN de la Meuse</div>
                         </div>
                         <div class="p-3 rounded-xl bg-white/5 border border-white/10">
-                            <div class="font-bold text-white">Région Grand Est</div>
-                            <div class="text-white/65">Lycée numérique, internat & plateaux techniques</div>
+                            <div class="font-bold text-white">GRETA-CFA Lorraine Ouest & CFA DIFCAM</div>
+                            <div class="text-white/65">77 Bd Poincaré, 55000 Bar-le-Duc • 03 29 76 24 76</div>
                         </div>
                     </div>
                 </div>
@@ -736,8 +1567,8 @@
             <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-white/65">
                 <div>© 2026-2027 Cité Scolaire Raymond Poincaré - Bar-le-Duc (UAI 0550002D). Tous droits réservés.</div>
                 <div class="flex flex-wrap gap-4">
-                    <button onclick="openInfoModal('Mentions Légales', 'Éditeur : Cité Scolaire Raymond Poincaré, 55000 Bar-le-Duc (UAI : 0550002D). Directeur de la publication : Le Proviseur de la Cité scolaire.')" class="hover:text-white">Mentions légales</button>
-                    <button onclick="openInfoModal('Protection des données (RGPD)', 'Les données personnelles traitées via l’ENT Mon Bureau Numérique et Pronote respectent strictement le Règlement Général sur la Protection des Données (RGPD).')" class="hover:text-white">RGPD & Cookies</button>
+                    <button onclick="openInfoModal('Mentions Légales', 'Éditeur : Cité Scolaire Raymond Poincaré, 1 Place Paul Lemagny, 55000 Bar-le-Duc (UAI : 0550002D — Tél. 03 29 45 32 00). Directeur de la publication : Julien PISSELET, Proviseur de la Cité scolaire.')" class="hover:text-white">Mentions légales</button>
+                    <button onclick="openInfoModal('Protection des données (RGPD)', 'Les données personnelles traitées via l’ENT Mon Bureau Numérique (cite-poincare.monbureaunumerique.fr) et Pronote respectent strictement le Règlement Général sur la Protection des Données (RGPD).')" class="hover:text-white">RGPD & Cookies</button>
                     <span>Accessibilité : conforme RGAA</span>
                 </div>
             </div>
@@ -785,29 +1616,22 @@
             if (container) {
                 container.innerHTML = `
                     <svg viewBox="0 0 260 250" class="w-full h-full" role="img" aria-label="Logo Cité Scolaire Raymond Poincaré Bar le Duc">
-                        <!-- Cercle rose saumon derrière l'arche -->
                         <circle cx="108" cy="105" r="76" fill="#F8C4B4" />
-                        <!-- Pilier gauche cannelé -->
                         <rect x="44" y="54" width="16" height="156" fill="#FFFFFF" stroke="#111827" stroke-width="2.5" />
                         <line x1="49" y1="62" x2="49" y2="196" stroke="#111827" stroke-width="1.3" />
                         <line x1="55" y1="62" x2="55" y2="196" stroke="#111827" stroke-width="1.3" />
                         <rect x="40" y="196" width="24" height="18" fill="#FFFFFF" stroke="#111827" stroke-width="2.5" />
-                        <!-- Entablement supérieur -->
                         <line x1="42" y1="44" x2="188" y2="44" stroke="#111827" stroke-width="2.5" />
                         <line x1="44" y1="56" x2="184" y2="56" stroke="#111827" stroke-width="2.5" />
-                        <!-- Arche du porche -->
                         <path d="M 60 132 A 54 54 0 0 1 168 132" fill="none" stroke="#111827" stroke-width="3" />
                         <path d="M 70 132 A 44 44 0 0 1 158 132" fill="none" stroke="#111827" stroke-width="2" />
-                        <!-- Imposte rayonnante -->
                         <line x1="70" y1="132" x2="158" y2="132" stroke="#111827" stroke-width="2" />
                         <line x1="114" y1="132" x2="114" y2="88" stroke="#111827" stroke-width="1.5" />
                         <line x1="114" y1="132" x2="84" y2="100" stroke="#111827" stroke-width="1.5" />
                         <line x1="114" y1="132" x2="144" y2="100" stroke="#111827" stroke-width="1.5" />
                         <line x1="114" y1="132" x2="98" y2="91" stroke="#111827" stroke-width="1.5" />
                         <line x1="114" y1="132" x2="130" y2="91" stroke="#111827" stroke-width="1.5" />
-                        <!-- Lanterne centrale -->
                         <rect x="108" y="64" width="12" height="16" rx="2" fill="#FFFFFF" stroke="#111827" stroke-width="2" />
-                        <!-- Carré bleu ciel avec typographie -->
                         <rect x="118" y="114" width="124" height="122" fill="#A6E1FA" fill-opacity="0.92" />
                         <text x="180" y="136" text-anchor="middle" font-family="monospace" font-size="11.5" fill="#111827">Cité Scolaire</text>
                         <text x="180" y="168" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-weight="800" font-size="25" fill="#0F172A">Raymond</text>
@@ -832,8 +1656,8 @@
                 'DTSTART:20270213T090000',
                 'DTEND:20270213T123000',
                 'SUMMARY:Journée Portes Ouvertes — Cité Scolaire Raymond Poincaré (Bar-le-Duc)',
-                'LOCATION:Cité Scolaire Raymond Poincaré, Place Saint-Pierre / Boulevard Raymond Poincaré, 55000 Bar-le-Duc',
-                'DESCRIPTION:Découverte des formations (Collège, Seconde GT, Bac Général, STMG, STI2D, STL, BTS SIO, NDRC, CIEL, GPME et Bachelor Bancassurance), visite des laboratoires, ateliers et internat.',
+                'LOCATION:Cité Scolaire Raymond Poincaré, 1 Place Paul Lemagny, 55000 Bar-le-Duc',
+                'DESCRIPTION:Découverte des formations (Collège, Seconde GT, Bac Général, STMG, STI2D, STL, BTS SIO, NDRC, CIEL, GPME et Bachelor Bancassurance), visite des bâtiments A à F, laboratoires, FabLab et internat.',
                 'END:VEVENT',
                 'END:VCALENDAR'
             ].join('\r\n');
@@ -849,9 +1673,31 @@
             URL.revokeObjectURL(url);
         }
 
+        // Navigation par onglets des 4 grands cycles de formation
+        function switchFormationCycle(cycleId) {
+            document.querySelectorAll('.cycle-panel').forEach(panel => {
+                panel.classList.add('hidden');
+            });
+            const activePanel = document.getElementById('panel-' + cycleId);
+            if (activePanel) {
+                activePanel.classList.remove('hidden');
+            }
+
+            document.querySelectorAll('.cycle-tab').forEach(tab => {
+                tab.classList.remove('bg-acad-navy', 'text-white', 'border-acad-navy', 'shadow-inst');
+                tab.classList.add('bg-white', 'text-acad-navy', 'border-slate-200');
+            });
+            const activeTab = document.getElementById('tab-' + cycleId);
+            if (activeTab) {
+                activeTab.classList.remove('bg-white', 'text-acad-navy', 'border-slate-200');
+                activeTab.classList.add('bg-acad-navy', 'text-white', 'border-acad-navy', 'shadow-inst');
+            }
+            lucide.createIcons();
+        }
+
         document.addEventListener('DOMContentLoaded', () => {
             lucide.createIcons();
-            renderFormations('all');
+            switchFormationCycle('college');
         });
 
         // Menu mobile
@@ -864,117 +1710,6 @@
             link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
         });
 
-        // Données des formations avec liens vers les 6 plaquettes PDF à la racine
-        const formations = [
-            {
-                title: "Collège & Seconde Générale et Technologique",
-                cat: "general",
-                badge: "Cycle Détermination",
-                badgeStyle: "bg-acad-navy text-white",
-                desc: "Parcours du Collège (6e à 3e) et Seconde GT : tronc commun enrichi par des enseignements optionnels (Arts Plastiques 3h, Sections Européennes Anglais / Allemand, Sciences de l'Ingénieur, Création & Innovation Technologique)."
-            },
-            {
-                title: "Baccalauréat Général",
-                cat: "general",
-                badge: "Cycle Terminal",
-                badgeStyle: "bg-acad-navy text-white",
-                desc: "Large choix d'enseignements de spécialité : Mathématiques, Physique-Chimie, SVT, Sciences de l'Ingénieur (SI), NSI, SES, HGGSP, HLP, LLCE et Arts Plastiques."
-            },
-            {
-                title: "Bac Technologique STMG",
-                cat: "techno",
-                badge: "Management & Gestion",
-                badgeStyle: "bg-acad-azure text-white",
-                desc: "Sciences et Technologies du Management et de la Gestion : Mercatique, Gestion et Finance, Ressources Humaines et Communication, Systèmes d'Information de Gestion.",
-                docs: [
-                    { url: "Plaquette%20STMG%20R2024.pdf", file: "Plaquette STMG R2024.pdf", label: "Plaquette STMG (PDF)" }
-                ]
-            },
-            {
-                title: "Bac Technologique STI2D & STL",
-                cat: "techno",
-                badge: "Sciences & Technologies",
-                badgeStyle: "bg-acad-azure text-white",
-                desc: "Sciences et Technologies de l'Industrie et du Développement Durable (STI2D) ainsi que Sciences et Technologies de Laboratoire (STL - Biotechnologies & SPCL)."
-            },
-            {
-                title: "BTS SIO, CIEL & NDRC",
-                cat: "postbac",
-                badge: "Post-Bac • Bac+2",
-                badgeStyle: "bg-acad-marianne text-white",
-                desc: "Services Informatiques aux Organisations (SIO - SLAM & SISR), Cybersécurité, Informatique et Réseaux (CIEL) et Négociation et Digitalisation de la Relation Client (NDRC).",
-                docs: [
-                    { url: "plaquette%20bts%20sio%20oct%202025.pdf", file: "plaquette bts sio oct 2025.pdf", label: "BTS SIO" },
-                    { url: "plaquette%20bts%20ciel%20oct%202025.pdf", file: "plaquette bts ciel oct 2025.pdf", label: "BTS CIEL" },
-                    { url: "plaquette%20bts%20ndrc%202025.%20oct2025.pdf", file: "plaquette bts ndrc 2025. oct2025.pdf", label: "BTS NDRC" }
-                ]
-            },
-            {
-                title: "BTS GPME & Bachelor Bancassurance",
-                cat: "postbac",
-                badge: "Post-Bac • Bac+2 / Bac+3",
-                badgeStyle: "bg-acad-marianne text-white",
-                desc: "Gestion de la PME (BTS GPME) et Bachelor Conseil & Bancassurance : téléchargez directement les plaquettes officielles de ces deux cursus.",
-                docs: [
-                    { url: "plaquette%20bts%20gpme.pdf", file: "plaquette bts gpme.pdf", label: "BTS GPME" },
-                    { url: "plaquette%20bachelor.pdf", file: "plaquette bachelor.pdf", label: "Bachelor Bancassurance" }
-                ]
-            }
-        ];
-
-        function renderFormations(cat) {
-            const grid = document.getElementById('formations-grid');
-            const list = cat === 'all' ? formations : formations.filter(f => f.cat === cat);
-
-            grid.innerHTML = list.map(f => {
-                const encodedTitle = encodeURIComponent(f.title);
-                const encodedDesc = encodeURIComponent(f.desc);
-
-                const docsHtml = Array.isArray(f.docs) && f.docs.length > 0
-                    ? `<div class="mt-4 flex flex-wrap gap-2">
-                        ${f.docs.map(d => `
-                            <a href="${d.url}" target="_blank" rel="noopener" download="${d.file}" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-acad-navy hover:bg-acad-azure text-white text-xs font-bold transition-colors shadow-sm">
-                                <i data-lucide="file-down" class="w-3.5 h-3.5"></i>
-                                <span>${d.label}</span>
-                            </a>
-                        `).join('')}
-                       </div>`
-                    : '';
-
-                return `
-                    <div class="bg-white rounded-3xl p-6 sm:p-7 shadow-inst border border-slate-200 flex flex-col justify-between hover:-translate-y-1 transition-transform duration-300">
-                        <div>
-                            <div class="mb-4">
-                                <span class="px-3 py-1 rounded-full ${f.badgeStyle} text-xs font-extrabold">
-                                    ${f.badge}
-                                </span>
-                            </div>
-                            <h3 class="font-display font-bold text-xl text-acad-navy mb-2.5">${f.title}</h3>
-                            <p class="text-sm text-slate-600 leading-relaxed">${f.desc}</p>
-                            ${docsHtml}
-                        </div>
-                        <button onclick="openInfoModal(decodeURIComponent('${encodedTitle}'), decodeURIComponent('${encodedDesc}'))" class="mt-6 pt-4 border-t border-slate-100 flex items-center justify-between text-xs font-extrabold uppercase tracking-wider text-acad-navy hover:text-acad-azure transition-colors">
-                            <span>Présentation & débouchés</span>
-                            <i data-lucide="chevron-right" class="w-4 h-4"></i>
-                        </button>
-                    </div>
-                `;
-            }).join('');
-            lucide.createIcons();
-        }
-
-        document.querySelectorAll('.formation-tab-btn').forEach(btn => {
-            btn.addEventListener('click', () => {
-                document.querySelectorAll('.formation-tab-btn').forEach(b => {
-                    b.classList.remove('bg-acad-navy', 'text-white');
-                    b.classList.add('bg-white', 'text-acad-navy');
-                });
-                btn.classList.remove('bg-white', 'text-acad-navy');
-                btn.classList.add('bg-acad-navy', 'text-white');
-                renderFormations(btn.dataset.cat);
-            });
-        });
-
         // Modales personnalisées
         const modal = document.getElementById('custom-modal');
         function openPortalModal(portalName) {
@@ -982,6 +1717,7 @@
             document.getElementById('modal-title').textContent = portalName;
             document.getElementById('modal-body').innerHTML = `
                 Vous accédez au portail sécurisé <strong>${portalName}</strong> de l'Académie de Nancy-Metz (Cité Scolaire Raymond Poincaré - Bar-le-Duc, UAI 0550002D).<br><br>
+                Adresse ENT officielle : <a href="https://cite-poincare.monbureaunumerique.fr" target="_blank" rel="noopener noreferrer" class="text-acad-azure font-bold underline">cite-poincare.monbureaunumerique.fr</a><br><br>
                 <span class="text-xs text-slate-500">Connectez-vous avec vos identifiants EduConnect (élèves et responsables légaux) ou votre compte académique (personnels).</span>
             `;
             modal.classList.remove('hidden');
